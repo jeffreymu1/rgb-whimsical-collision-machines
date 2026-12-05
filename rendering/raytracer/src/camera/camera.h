@@ -1,0 +1,51 @@
+#pragma once
+
+#include <glm/glm.hpp>
+#include <array>
+#include "raytracer/ray.h"
+#include "utils/scenedata.h"
+
+// A class representing a virtual camera.
+
+// Feel free to make your own design choices for Camera class, the functions below are all optional / for your convenience.
+// You can either implement and use these getters, or make your own design.
+// If you decide to make your own design, feel free to delete these as TAs won't rely on them to grade your assignments.
+
+class Camera {
+public:
+    // Returns the view matrix for the current camera settings.
+    // You might also want to define another function that return the inverse of the view matrix.
+    glm::mat4 getViewMatrix() const;
+
+    // Returns the aspect ratio of the camera.
+    float getAspectRatio() const;
+
+    // Returns the height angle of the camera in RADIANS.
+    float getHeightAngle() const;
+
+    // Returns the focal length of this camera.
+    // This is for the depth of field extra-credit feature only;
+    // You can ignore if you are not attempting to implement depth of field.
+    float getFocalLength() const;
+
+    // Returns the focal length of this camera.
+    // This is for the depth of field extra-credit feature only;
+    // You can ignore if you are not attempting to implement depth of field.
+    float getAperture() const;
+
+    Camera(const SceneCameraData &cameraData, int width, int height);
+
+    Ray generateRay(float col, float row) const;
+    std::array<glm::vec3, 2> directionDerivatives(const Ray &ray) const;
+
+    // extra credit depth of field
+    Ray generateDOFRay(const Ray &pinholeRay, float diskX, float diskY) const;
+
+private:
+    SceneCameraData m_data;
+    int m_width;
+    int m_height;
+
+    glm::mat4 m_viewMatrix;
+    glm::mat4 m_iviewMatrix;
+};

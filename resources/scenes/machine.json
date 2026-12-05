@@ -1,0 +1,581 @@
+{
+  "name": "Marble to bell",
+  "globalData": {"ambientCoeff": 0.34, "diffuseCoeff": 0.79, "specularCoeff": 0.48},
+  "cameraData": {"position": [5.3, 4.8, 11.7], "focus": [0, 0.52, 0], "up": [0, 1, 0], "heightAngle": 36},
+  "templateGroups": [
+    {
+      "name": "Bench",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.31, 0.38, 0.39],
+          "diffuse": [0.31, 0.38, 0.39],
+          "specular": [0.03, 0.03, 0.03],
+          "shininess": 14
+        }
+      ]
+    },
+    {
+      "name": "Cork feet",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.22, 0.15, 0.1],
+          "diffuse": [0.22, 0.15, 0.1],
+          "specular": [0.02, 0.02, 0.02],
+          "shininess": 12
+        }
+      ]
+    },
+    {
+      "name": "Plywood edge",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.6, 0.4, 0.23],
+          "diffuse": [0.6, 0.4, 0.23],
+          "specular": [0.1, 0.1, 0.1],
+          "shininess": 28
+        }
+      ]
+    },
+    {
+      "name": "Glue line",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.34, 0.22, 0.15],
+          "diffuse": [0.34, 0.22, 0.15],
+          "specular": [0.03, 0.03, 0.03],
+          "shininess": 12
+        }
+      ]
+    },
+    {
+      "name": "Ash",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.7, 0.55, 0.37],
+          "diffuse": [0.7, 0.55, 0.37],
+          "specular": [0.1, 0.1, 0.1],
+          "shininess": 24
+        }
+      ]
+    },
+    {
+      "name": "Oxide red",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.47, 0.13, 0.075],
+          "diffuse": [0.47, 0.13, 0.075],
+          "specular": [0.2, 0.2, 0.2],
+          "shininess": 32
+        }
+      ]
+    },
+    {
+      "name": "Iron",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.23, 0.26, 0.26],
+          "diffuse": [0.23, 0.26, 0.26],
+          "specular": [0.32, 0.32, 0.32],
+          "shininess": 54
+        }
+      ]
+    },
+    {
+      "name": "Axle",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.39, 0.42, 0.4],
+          "diffuse": [0.39, 0.42, 0.4],
+          "specular": [0.5, 0.5, 0.5],
+          "shininess": 64
+        }
+      ]
+    },
+    {
+      "name": "Brass rod",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.68, 0.48, 0.23],
+          "diffuse": [0.68, 0.48, 0.23],
+          "specular": [0.55, 0.55, 0.55],
+          "shininess": 64
+        }
+      ]
+    },
+    {
+      "name": "Screw",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.34, 0.32, 0.27],
+          "diffuse": [0.34, 0.32, 0.27],
+          "specular": [0.4, 0.4, 0.4],
+          "shininess": 60
+        }
+      ]
+    },
+    {
+      "name": "Marble",
+      "primitives": [
+        {
+          "type": "sphere",
+          "ambient": [0.67, 0.112, 0.055],
+          "diffuse": [0.67, 0.112, 0.055],
+          "specular": [0.8, 0.8, 0.8],
+          "shininess": 78
+        }
+      ]
+    },
+    {
+      "name": "Bakelite",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.28, 0.32, 0.29],
+          "diffuse": [0.28, 0.32, 0.29],
+          "specular": [0.18, 0.18, 0.18],
+          "shininess": 38
+        }
+      ]
+    },
+    {
+      "name": "Ivory mark",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.76, 0.7, 0.56],
+          "diffuse": [0.76, 0.7, 0.56],
+          "specular": [0.08, 0.08, 0.08],
+          "shininess": 18
+        }
+      ]
+    },
+    {
+      "name": "Ivory pip",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.87, 0.81, 0.65],
+          "diffuse": [0.87, 0.81, 0.65],
+          "specular": [0.12, 0.12, 0.12],
+          "shininess": 25
+        }
+      ]
+    },
+    {
+      "name": "Bell dome",
+      "primitives": [
+        {
+          "type": "sphere",
+          "ambient": [0.78, 0.56, 0.28],
+          "diffuse": [0.78, 0.56, 0.28],
+          "specular": [0.75, 0.75, 0.75],
+          "shininess": 80
+        }
+      ]
+    },
+    {
+      "name": "Bell skirt",
+      "primitives": [
+        {
+          "type": "cone",
+          "ambient": [0.78, 0.56, 0.28],
+          "diffuse": [0.78, 0.56, 0.28],
+          "specular": [0.65, 0.65, 0.65],
+          "shininess": 72
+        }
+      ]
+    },
+    {
+      "name": "Bell lip",
+      "primitives": [
+        {
+          "type": "cylinder",
+          "ambient": [0.78, 0.56, 0.28],
+          "diffuse": [0.78, 0.56, 0.28],
+          "specular": [0.68, 0.68, 0.68],
+          "shininess": 72
+        }
+      ]
+    },
+    {
+      "name": "Mallet",
+      "primitives": [
+        {
+          "type": "sphere",
+          "ambient": [0.34, 0.2, 0.11],
+          "diffuse": [0.34, 0.2, 0.11],
+          "specular": [0.18, 0.18, 0.18],
+          "shininess": 30
+        }
+      ]
+    },
+    {
+      "name": "Birch face",
+      "primitives": [
+        {
+          "type": "cube",
+          "ambient": [0.74, 0.63, 0.46],
+          "diffuse": [0.74, 0.63, 0.46],
+          "specular": [0.05, 0.05, 0.05],
+          "shininess": 20,
+          "textureFile": "textures/bark.png",
+          "textureU": 4,
+          "textureV": 1.15,
+          "blend": 0.12
+        }
+      ]
+    },
+    {
+      "name": "Domino blank",
+      "groups": [
+        {"translate": [0, 0.52, 0], "scale": [0.16, 1.04, 0.54], "groups": [{"name": "Bakelite"}]},
+        {"translate": [-0.081, 0.52, 0], "scale": [0.005, 0.014, 0.43], "groups": [{"name": "Ivory mark"}]},
+        {"translate": [0.081, 0.52, 0], "scale": [0.005, 0.014, 0.43], "groups": [{"name": "Ivory mark"}]}
+      ]
+    },
+    {
+      "name": "Pips 1",
+      "groups": [
+        {
+          "translate": [-0.081, 0, 0],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0, 0],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        }
+      ]
+    },
+    {
+      "name": "Pips 2",
+      "groups": [
+        {
+          "translate": [-0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        }
+      ]
+    },
+    {
+      "name": "Pips 3",
+      "groups": [
+        {
+          "translate": [-0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, 0, 0],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0, 0],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        }
+      ]
+    },
+    {
+      "name": "Pips 4",
+      "groups": [
+        {
+          "translate": [-0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, -0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, 0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [-0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, -0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, -0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0.09, -0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        },
+        {
+          "translate": [0.081, 0.09, 0.085],
+          "rotate": [0, 0, 1, 90],
+          "scale": [0.068, 0.008, 0.068],
+          "groups": [{"name": "Ivory pip"}]
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "lights": [
+        {"type": "directional", "direction": [0.8, -1, -0.48], "color": [1, 0.94, 0.84]},
+        {"type": "directional", "direction": [-0.65, -0.56, 0.62], "color": [0.31, 0.37, 0.41]}
+      ]
+    },
+    {"name": "Workbench", "groups": [{"translate": [0, -0.56, 0], "scale": [32, 0.26, 22], "groups": [{"name": "Bench"}]}]},
+    {
+      "name": "Laminated board",
+      "groups": [
+        {"translate": [-4.95, -0.31, -1.13], "scale": [0.46, 0.24, 0.46], "groups": [{"name": "Cork feet"}]},
+        {"translate": [-4.95, -0.31, 1.13], "scale": [0.46, 0.24, 0.46], "groups": [{"name": "Cork feet"}]},
+        {"translate": [4.95, -0.31, -1.13], "scale": [0.46, 0.24, 0.46], "groups": [{"name": "Cork feet"}]},
+        {"translate": [4.95, -0.31, 1.13], "scale": [0.46, 0.24, 0.46], "groups": [{"name": "Cork feet"}]},
+        {"translate": [0, -0.125, 0], "scale": [11.6, 0.19, 3.16], "groups": [{"name": "Plywood edge"}]},
+        {"translate": [0, -0.113, 0], "scale": [11.605, 0.014, 3.165], "groups": [{"name": "Glue line"}]},
+        {"translate": [0, -0.0275, 0], "scale": [11.62, 0.055, 3.18], "groups": [{"name": "Birch face"}]}
+      ]
+    },
+    {
+      "name": "Ramp trestle",
+      "groups": [
+        {
+          "name": "Twin brass rails",
+          "groups": [
+            {
+              "translate": [0, 0.13, -0.19],
+              "rotate": [0, 0, 1, 90],
+              "scale": [0.06, 4.05, 0.06],
+              "groups": [{"name": "Brass rod"}]
+            },
+            {
+              "translate": [0, 0.13, 0.19],
+              "rotate": [0, 0, 1, 90],
+              "scale": [0.06, 4.05, 0.06],
+              "groups": [{"name": "Brass rod"}]
+            },
+            {"translate": [-1.87, 0.005, 0], "scale": [0.19, 0.18, 0.65], "groups": [{"name": "Ash"}]},
+            {"translate": [-0.95, 0.005, 0], "scale": [0.19, 0.18, 0.65], "groups": [{"name": "Ash"}]},
+            {"translate": [0, 0.005, 0], "scale": [0.19, 0.18, 0.65], "groups": [{"name": "Ash"}]},
+            {"translate": [0.95, 0.005, 0], "scale": [0.19, 0.18, 0.65], "groups": [{"name": "Ash"}]},
+            {"translate": [1.87, 0.005, 0], "scale": [0.19, 0.18, 0.65], "groups": [{"name": "Ash"}]},
+            {"translate": [0, -0.084, -0.255], "scale": [4.08, 0.14, 0.08], "groups": [{"name": "Oxide red"}]},
+            {"translate": [0, -0.084, 0.255], "scale": [4.08, 0.14, 0.08], "groups": [{"name": "Oxide red"}]},
+            {"translate": [-1.42, 0.4239, 0], "scale": [0.64, 0.64, 0.64], "groups": [{"name": "Marble"}]}
+          ],
+          "translate": [-3.16, 0.8, -0.3],
+          "rotate": [0, 0, 1, -17]
+        },
+        {"translate": [-4.89, 0.5945, -0.54], "scale": [0.16, 1.1889140789234824, 0.11], "groups": [{"name": "Ash"}]},
+        {
+          "translate": [-4.89, 1.0989, -0.477],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.079, 0.022, 0.079],
+          "groups": [{"name": "Screw"}]
+        },
+        {"translate": [-4.89, 0.5945, -0.06], "scale": [0.16, 1.1889140789234824, 0.11], "groups": [{"name": "Ash"}]},
+        {
+          "translate": [-4.89, 1.0989, 0.003],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.079, 0.022, 0.079],
+          "groups": [{"name": "Screw"}]
+        },
+        {"translate": [-4.89, 0.045, -0.3], "scale": [0.36, 0.09, 0.75], "groups": [{"name": "Iron"}]},
+        {"translate": [-1.48, 0.0732, -0.54], "scale": [0.16, 0.14637245514945052, 0.11], "groups": [{"name": "Ash"}]},
+        {
+          "translate": [-1.48, 0.0564, -0.477],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.079, 0.022, 0.079],
+          "groups": [{"name": "Screw"}]
+        },
+        {"translate": [-1.48, 0.0732, -0.06], "scale": [0.16, 0.14637245514945052, 0.11], "groups": [{"name": "Ash"}]},
+        {
+          "translate": [-1.48, 0.0564, 0.003],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.079, 0.022, 0.079],
+          "groups": [{"name": "Screw"}]
+        },
+        {"translate": [-1.48, 0.045, -0.3], "scale": [0.36, 0.09, 0.75], "groups": [{"name": "Iron"}]},
+        {
+          "translate": [-4.11, 0.44, -0.05],
+          "rotate": [0, 0, 1, 18.658],
+          "scale": [1.625423021862309, 0.1, 0.085],
+          "groups": [{"name": "Ash"}]
+        },
+        {
+          "translate": [-4.11, 0.44, -0.55],
+          "rotate": [0, 0, 1, 18.658],
+          "scale": [1.625423021862309, 0.1, 0.085],
+          "groups": [{"name": "Ash"}]
+        }
+      ]
+    },
+    {
+      "name": "Domino run",
+      "groups": [
+        {
+          "translate": [-0.29, 0, -0.3],
+          "rotate": [0, 1, 0, -1.64],
+          "groups": [
+            {"name": "Domino blank"},
+            {"translate": [0, 0.265, 0], "groups": [{"name": "Pips 1"}]},
+            {"translate": [0, 0.775, 0], "groups": [{"name": "Pips 2"}]}
+          ]
+        },
+        {
+          "translate": [0.41, 0, -0.28],
+          "rotate": [0, 1, 0, -5.31],
+          "groups": [
+            {"name": "Domino blank"},
+            {"translate": [0, 0.265, 0], "groups": [{"name": "Pips 3"}]},
+            {"translate": [0, 0.775, 0], "groups": [{"name": "Pips 1"}]}
+          ]
+        },
+        {
+          "translate": [1.11, 0, -0.17],
+          "rotate": [0, 1, 0, -11.31],
+          "groups": [
+            {"name": "Domino blank"},
+            {"translate": [0, 0.265, 0], "groups": [{"name": "Pips 2"}]},
+            {"translate": [0, 0.775, 0], "groups": [{"name": "Pips 4"}]}
+          ]
+        },
+        {
+          "translate": [1.81, 0, 0.0],
+          "rotate": [0, 1, 0, -14.04],
+          "groups": [
+            {"name": "Domino blank"},
+            {"translate": [0, 0.265, 0], "groups": [{"name": "Pips 4"}]},
+            {"translate": [0, 0.775, 0], "groups": [{"name": "Pips 2"}]}
+          ]
+        },
+        {
+          "translate": [2.51, 0, 0.18],
+          "rotate": [0, 1, 0, -14.42],
+          "groups": [
+            {"name": "Domino blank"},
+            {"translate": [0, 0.265, 0], "groups": [{"name": "Pips 1"}]},
+            {"translate": [0, 0.775, 0], "groups": [{"name": "Pips 3"}]}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Striker",
+      "groups": [
+        {"translate": [3.65, 0.05, 0.22], "scale": [0.72, 0.1, 0.83], "groups": [{"name": "Iron"}]},
+        {"translate": [3.65, 0.245, -0.1], "scale": [0.32, 0.4, 0.09], "groups": [{"name": "Oxide red"}]},
+        {"translate": [3.65, 0.245, 0.54], "scale": [0.32, 0.4, 0.09], "groups": [{"name": "Oxide red"}]},
+        {"translate": [3.65, 0.38, 0.22], "rotate": [1, 0, 0, 90], "scale": [0.14, 0.82, 0.14], "groups": [{"name": "Axle"}]},
+        {
+          "translate": [3.65, 0.38, -0.2],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.19, 0.034, 0.19],
+          "groups": [{"name": "Brass rod"}]
+        },
+        {
+          "translate": [3.65, 0.38, 0.64],
+          "rotate": [1, 0, 0, 90],
+          "scale": [0.19, 0.034, 0.19],
+          "groups": [{"name": "Brass rod"}]
+        },
+        {
+          "translate": [3.895, 0.405, 0.22],
+          "rotate": [0, 0, 1, -8.318],
+          "scale": [1.7281782315490495, 0.15, 0.37],
+          "groups": [{"name": "Ash"}]
+        },
+        {
+          "translate": [3.13, 0.595, 0.22],
+          "rotate": [0, 0, 1, -7],
+          "scale": [0.28, 0.055, 0.48],
+          "groups": [{"name": "Iron"}]
+        },
+        {"translate": [4.7, 0.43, 0.22], "scale": [0.33, 0.34, 0.33], "groups": [{"name": "Mallet"}]}
+      ]
+    },
+    {
+      "name": "Hanging bell",
+      "groups": [
+        {"translate": [5.06, 0.05, -0.24], "scale": [0.54, 0.1, 0.48], "groups": [{"name": "Iron"}]},
+        {"translate": [5.06, 0.75, -0.24], "scale": [0.145, 1.46, 0.145], "groups": [{"name": "Oxide red"}]},
+        {"translate": [4.91, 1.49, -0.02], "scale": [0.45, 0.12, 0.63], "groups": [{"name": "Ash"}]},
+        {"translate": [4.73, 1.52, 0.2], "scale": [0.11, 0.14, 0.11], "groups": [{"name": "Screw"}]},
+        {"translate": [4.73, 1.29, 0.2], "scale": [0.065, 0.28, 0.065], "groups": [{"name": "Brass rod"}]},
+        {"translate": [4.73, 1.13, 0.2], "scale": [0.48, 0.29, 0.48], "groups": [{"name": "Bell dome"}]},
+        {"translate": [4.73, 0.975, 0.2], "scale": [0.48, 0.28, 0.48], "groups": [{"name": "Bell lip"}]},
+        {"translate": [4.73, 0.9, 0.2], "scale": [0.8, 0.3, 0.8], "groups": [{"name": "Bell skirt"}]},
+        {"translate": [4.73, 0.773, 0.2], "scale": [0.81, 0.068, 0.81], "groups": [{"name": "Bell lip"}]},
+        {"translate": [4.73, 0.72, 0.2], "scale": [0.12, 0.14, 0.12], "groups": [{"name": "Mallet"}]}
+      ]
+    }
+  ]
+}
