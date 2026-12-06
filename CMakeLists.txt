@@ -16,6 +16,11 @@ add_executable(RubeGoldberg
     src/sim/force.h src/sim/force.cpp
     src/sim/RigidBody.h
     src/sim/RigidBody.cpp
+    src/sim/CollisionDetection.h
+    src/sim/CollisionDetection.cpp
+
+    src/sim/simulation.h
+    src/sim/simulation.cpp
 )
 target_include_directories(RubeGoldberg PRIVATE src third_party)
 target_link_libraries(RubeGoldberg PRIVATE Qt6::OpenGLWidgets)

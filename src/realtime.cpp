@@ -7,6 +7,8 @@
 #include "shapes/Cylinder.h"
 #include "shapes/Sphere.h"
 
+#include "sim/simulation.h"
+
 #include <QTimer>
 #include <QDebug>
 #include <QImage>
@@ -428,4 +430,8 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     glBindTexture(GL_TEXTURE_2D, 0);
     glBindVertexArray(0);
     m_focus->release();
+}
+
+void Realtime::stepSimulation() {
+    stepSolver(m_scene.shapes, simT, stepsPerSecond);
 }

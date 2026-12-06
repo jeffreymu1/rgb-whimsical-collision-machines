@@ -50,6 +50,10 @@ private:
 
     // Add rigid body dynamics to primitives
     void addRigidBodyDynamics();
-    // Extract effective TRS from ctm
+    // Extract effective T, R, S matrices from ctm
     std::tuple<glm::vec3, glm::mat4, glm::mat4> extractTRS(const glm::mat4 &ctm);
+    // Simulation variables
+    int stepsPerSecond = 120;
+    float simT = 0.0f;
+    void stepSimulation();
 };
