@@ -5,6 +5,8 @@
 
 #include <glm/glm.hpp>
 
+#include "sim/force.h"
+
 // Enum of the types of virtual lights that might be in the scene
 enum class LightType {
     LIGHT_POINT,
@@ -147,6 +149,8 @@ struct ScenePrimitive {
     PrimitiveType type;
     SceneMaterial material;
     std::string meshfile; // Used for triangle meshes
+    float mass;
+    std::vector<Force> forces{};
 };
 
 // Struct which contains data for a transformation.

@@ -13,6 +13,8 @@ add_executable(RubeGoldberg
     src/shapes/Cylinder.cpp src/shapes/Cone.cpp
     src/utils/mipmaps.cpp src/utils/mipmaps.h
     src/utils/sceneparser.cpp src/utils/scenefilereader.cpp
+    src/sim/force.h src/sim/force.cpp
+    src/sim/RigidBody.h
 )
 target_include_directories(RubeGoldberg PRIVATE src third_party)
 target_link_libraries(RubeGoldberg PRIVATE Qt6::OpenGLWidgets)

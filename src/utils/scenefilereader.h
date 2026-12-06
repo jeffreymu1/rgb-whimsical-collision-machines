@@ -38,6 +38,9 @@ private:
     bool parsePrimitive(const QJsonObject &prim, SceneNode *node);
     bool parseLightData(const QJsonObject &lightData, SceneNode *node);
 
+    // RIGID BODY SIMULATION
+    bool parseForce(const QJsonObject &forces, ScenePrimitive *primitive);
+
     std::string file_name;
 
     mutable std::map<std::string, SceneNode *> m_templates;

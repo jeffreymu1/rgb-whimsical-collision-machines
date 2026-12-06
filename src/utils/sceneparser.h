@@ -1,6 +1,7 @@
 #pragma once
 
 #include "scenedata.h"
+#include "sim/RigidBody.h"
 #include <vector>
 #include <string>
 
@@ -10,6 +11,8 @@ struct RenderShapeData {
     glm::mat4 ctm; // the cumulative transformation matrix
     glm::mat4 ictm{1.0f};
     glm::mat3 normalM{1.0f};
+    RigidBody dynamics;
+    glm::mat4 scaleTransform;
 };
 
 // Struct which contains all the data needed to render a scene

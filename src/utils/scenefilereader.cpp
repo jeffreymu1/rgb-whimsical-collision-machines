@@ -3,6 +3,8 @@
 
 #include "glm/gtc/type_ptr.hpp"
 
+#include "sim/force.h"
+
 #include <cassert>
 #include <cstring>
 #include <iostream>
@@ -802,6 +804,90 @@ bool ScenefileReader::parseGroups(const QJsonValue &groups, SceneNode *parent) {
     return true;
 }
 
+bool ScenefileReader::parseForce(const QJsonObject &force, ScenePrimitive *primitive) {
+    QStringList requiredFields = {"type", "f(t)", "pos(t)", "t", "isField"};
+    for (auto field : requiredFields) {
+        if (!force.contains(field)) {
+            std::cout << "missing required field \"" << field.toStdString() << "\" in forces" << std::endl;
+            return false;
+        }
+    }
+
+    // Type
+    ForceType type;
+    if (!force["type"].isString()) {
+        std::cout << "primitive type must be of type string" << std::endl;
+        return false;
+    }
+    std::string forceType = force["type"].toString().toStdString();
+    if (forceType == "constant") {
+        type = ForceType::FORCE_CONSTANT;
+    }
+    else if (forceType == "impulse") {
+        type = ForceType::FORCE_IMPULSE;
+    }
+    else {
+        std::cout << "unknown force type \"" << forceType << "\"" << std::endl;
+        return false;
+    }
+
+    // F(t), the force (world space)
+    if (!force["f(t)"].isArray()) {
+        std::cout << "force f(t) must be of type array" << std::endl;
+        return false;
+    }
+    QJsonArray fArray = force["f(t)"].toArray();
+    if (fArray.size() != 3) {
+        std::cout << "force f(t) array must be of size 3" << std::endl;
+        return false;
+    }
+    glm::vec3 ft;
+    for (int i = 0; i < 3; i++) {
+        if (!fArray[i].isDouble()) {
+            std::cout << "force pos(t) must contain floating-point values" << std::endl;
+            return false;
+        }
+        ft[i] = fArray[i].toDouble();
+    }
+
+    // Pos(t), where it is applied (body space)
+    if (!force["pos(t)"].isArray()) {
+        std::cout << "force pos(t) must be of type array" << std::endl;
+        return false;
+    }
+    QJsonArray pArray = force["pos(t)"].toArray();
+    if (pArray.size() != 3) {
+        std::cout << "force pos(t) array must be of size 3" << std::endl;
+        return false;
+    }
+    glm::vec3 pt;
+    for (int i = 0; i < 3; i++) {
+        if (!pArray[i].isDouble()) {
+            std::cout << "force pos(t) must contain floating-point values" << std::endl;
+            return false;
+        }
+        pt[i] = pArray[i].toDouble();
+    }
+
+    // t
+    if (!force["t"].isDouble()) {
+        std::cout << "t in force must be of floating point type" << std::endl;
+        return false;
+    }
+    float t = force["t"].toDouble();
+
+    // Is a field force (override pos(t))
+    if (!force["isField"].isBool()) {
+        std::cout << "field in force must be of type bool" << std::endl;
+        return false;
+    }
+    bool isField = force["isField"].toBool();
+
+    primitive->forces.push_back(Force(ft, pt, type, t, isField));
+
+    return true;
+}
+
 /**
  * Parse an <object type="primitive"> tag into node.
  */
@@ -809,7 +895,10 @@ bool ScenefileReader::parsePrimitive(const QJsonObject &prim, SceneNode *node) {
     QStringList requiredFields = {"type"};
     QStringList optionalFields = {
         "meshFile", "ambient", "diffuse", "specular", "reflective", "transparent", "shininess", "ior",
-        "blend", "textureFile", "textureU", "textureV", "bumpMapFile", "bumpMapU", "bumpMapV"};
+        "blend", "textureFile", "textureU", "textureV", "bumpMapFile", "bumpMapU", "bumpMapV",
+        // RIGID BODY SIMULATION FIELDS
+        "mass", "forces",
+    };
 
     QStringList allFields = requiredFields + optionalFields;
     for (auto field : prim.keys()) {
@@ -840,6 +929,36 @@ bool ScenefileReader::parsePrimitive(const QJsonObject &prim, SceneNode *node) {
     mat.bumpMap.isUsed = false;
     mat.cDiffuse.r = mat.cDiffuse.g = mat.cDiffuse.b = 1;
     node->primitives.push_back(primitive);
+
+    // RIGID BODY SIMULATION
+    // Default mass and no forces
+    primitive->mass = 1.f;
+    primitive->forces = std::vector<Force>{};
+
+    if (prim.contains("mass")) {
+        if (!prim["mass"].isDouble()) {
+            std::cout << "mass must contain floating point values" << std::endl;
+            return false;
+        }
+        primitive->mass = prim["mass"].toDouble();
+    }
+
+    if (prim.contains("forces")) {
+        if (!prim["forces"].isArray()) {
+            std::cout << "forces must be of type array" << std::endl;
+            return false;
+        }
+        QJsonArray forcesArray = prim["forces"].toArray();
+        for (int i = 0; i < forcesArray.size(); i++) {
+            if (!forcesArray[i].isObject()) {
+                std::cout << "force in forces must be of tyoe object" << std::endl;
+                return false;
+            }
+            if (!parseForce(forcesArray[i].toObject(), primitive)) {
+                return false;
+            }
+        }
+    }
 
     std::filesystem::path basepath = std::filesystem::path(file_name).parent_path().parent_path();
     if (primType == "sphere")
