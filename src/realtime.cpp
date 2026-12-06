@@ -144,6 +144,56 @@ void Realtime::uploadMeshes() {
     glBindBuffer(GL_ARRAY_BUFFER, 0);
 }
 
+std::tuple<glm::vec3, glm::mat4, glm::mat4> extractTRS(const glm::mat4 &ctm) {
+    glm::vec3 t;
+    glm::mat4 r;
+    glm::mat4 s;
+
+    // Extract translation vector
+    t = glm::vec3{ctm[3][0], ctm[3][1], ctm[3][2]};
+
+    // Subtract T to get just RS
+    glm::mat4 rs = ctm;
+    rs[3][0] = 0.f;
+    rs[3][1] = 0.f;
+    rs[3][2] = 0.f;
+
+    // Assuming scale was applied before any rotations, no shearing
+    // Columns of RS matrix should be sx, sy, sz times the local axes, which are normalized
+    // Referencing Depaul handout
+    s = glm::mat4(1);
+    s[0][0] = glm::length(rs[0]);
+    s[1][1] = glm::length(rs[1]);
+    s[2][2] = glm::length(rs[2]);
+
+    r = rs * glm::inverse(s);
+
+    return std::tuple<glm::vec3, glm::mat4, glm::mat4>{t,r,s};
+}
+
+void Realtime::addRigidBodyDynamics() {
+    for (auto &p : m_scene.shapes) {
+        // Extract TRS
+        std::tuple<glm::vec3, glm::mat4, glm::mat4> trs = extractTRS(p.ctm);
+        glm::vec3 t = std::get<0>(trs);
+        glm::mat4 r = std::get<1>(trs);
+        glm::mat4 s = std::get<2>(trs);
+
+        // Set simulation state
+        p.dynamics.x = t;
+        p.dynamics.R_quat = glm::quat_cast(r);
+        p.dynamics.P = glm::vec3(0);
+        p.dynamics.L = glm::vec3(0);
+        p.scaleTransform = s;
+
+        // Set mass, inertia tensors, forces
+        p.dynamics.mass = p.primitive.mass;
+        p.dynamics.Ibody = getIBody(p.primitive.type, p.primitive.mass, s);
+        p.dynamics.Ibody_inv = glm::inverse(p.dynamics.Ibody);
+        p.dynamics.allForces = p.primitive.forces;
+    }
+}
+
 void Realtime::uploadMaterialTextures() {
     for (const auto &shape : m_scene.shapes) {
         const auto &map = shape.primitive.material.textureMap;

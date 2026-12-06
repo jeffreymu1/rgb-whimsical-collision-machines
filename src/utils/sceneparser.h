@@ -11,8 +11,8 @@ struct RenderShapeData {
     glm::mat4 ctm; // the cumulative transformation matrix
     glm::mat4 ictm{1.0f};
     glm::mat3 normalM{1.0f};
-    RigidBody dynamics;
-    glm::mat4 scaleTransform;
+    RigidBody dynamics; // handles rigid body dynamics
+    glm::mat4 scaleTransform; // cache scaling to recreate ctm with new rotation and translation
 };
 
 // Struct which contains all the data needed to render a scene

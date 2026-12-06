@@ -15,6 +15,7 @@ add_executable(RubeGoldberg
     src/utils/sceneparser.cpp src/utils/scenefilereader.cpp
     src/sim/force.h src/sim/force.cpp
     src/sim/RigidBody.h
+    src/sim/RigidBody.cpp
 )
 target_include_directories(RubeGoldberg PRIVATE src third_party)
 target_link_libraries(RubeGoldberg PRIVATE Qt6::OpenGLWidgets)

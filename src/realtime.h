@@ -47,4 +47,9 @@ private:
     GLint m_model{}, m_normal{}, m_ambient{}, m_diffuse{}, m_specular{}, m_shininess{};
     GLint m_shadowModel{}, m_blend{}, m_repeat{}, m_shapeType{};
     QElapsedTimer m_tourClock;
+
+    // Add rigid body dynamics to primitives
+    void addRigidBodyDynamics();
+    // Extract effective TRS from ctm
+    std::tuple<glm::vec3, glm::mat4, glm::mat4> extractTRS(const glm::mat4 &ctm);
 };

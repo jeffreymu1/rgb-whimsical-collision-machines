@@ -3,6 +3,7 @@
 
 #include <glm/glm.hpp>
 #include "sim/force.h"
+#include "utils/scenedata.h"
 
 struct RigidBody {
     float mass;
@@ -33,5 +34,7 @@ struct RigidBody {
     std::vector<Force> allForces;
 
 };
+
+glm::mat3 getIBody(PrimitiveType type, float mass, glm::mat4 scale);
 
 #endif // RIGIDBODY_H
