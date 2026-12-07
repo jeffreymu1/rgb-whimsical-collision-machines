@@ -174,10 +174,7 @@ void Realtime::finish() {
     glDeleteTextures(1, &m_depth);
     glDeleteFramebuffers(1, &m_shadowFbo);
     glDeleteFramebuffers(1, &m_sceneFbo);
-    glDeleteFramebuffers(1, &m_msFbo);
-    glDeleteRenderbuffers(1, &m_msColor);
-    glDeleteRenderbuffers(1, &m_msDepth);
-    m_msFbo = m_msColor = m_msDepth = 0;
+
     for (const auto &[file, texture] : m_textures) glDeleteTextures(1, &texture);
     m_textures.clear();
     glDeleteBuffers(1, &m_vbo);
@@ -221,13 +218,7 @@ void Realtime::initializeGL() {
     if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
         qFatal("Shadow framebuffer is incomplete");
     glGenFramebuffers(1, &m_sceneFbo);
-    glGetIntegerv(GL_MAX_SAMPLES, &m_samples);
-    m_samples = std::min(4, m_samples);
-    if (m_samples > 1) {
-        glGenFramebuffers(1, &m_msFbo);
-        glGenRenderbuffers(1, &m_msColor);
-        glGenRenderbuffers(1, &m_msDepth);
-    }
+
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
 
 }
@@ -422,19 +413,7 @@ void Realtime::resizeSceneTarget(QSize size) {
     glFramebufferTexture2D(GL_FRAMEBUFFER, GL_DEPTH_ATTACHMENT, GL_TEXTURE_2D, m_depth, 0);
     if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
         qFatal("Scene framebuffer is incomplete");
-    if (m_msFbo) {
-        glBindFramebuffer(GL_FRAMEBUFFER, m_msFbo);
-        auto attach = [&](GLuint buffer, GLenum format, GLenum attachment) {
-            glBindRenderbuffer(GL_RENDERBUFFER, buffer);
-            glRenderbufferStorageMultisample(GL_RENDERBUFFER, m_samples, format, size.width(), size.height());
-            glFramebufferRenderbuffer(GL_FRAMEBUFFER, attachment, GL_RENDERBUFFER, buffer);
-        };
-        attach(m_msColor, GL_RGBA8, GL_COLOR_ATTACHMENT0);
-        attach(m_msDepth, GL_DEPTH_COMPONENT24, GL_DEPTH_ATTACHMENT);
-        glBindRenderbuffer(GL_RENDERBUFFER, 0);
-        if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
-            qFatal("Multisample framebuffer is incomplete");
-    }
+
     m_targetSize = size;
 }
 
@@ -552,10 +531,9 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     glEnable(GL_DEPTH_TEST);
     glEnable(GL_CULL_FACE);
     glViewport(0, 0, pixels.width(), pixels.height());
-    // send multisample framebuffer/regular scene framebuffer
-    const bool multisample = settings.extraCredit4 && m_msFbo;
-    glBindFramebuffer(GL_FRAMEBUFFER, multisample ? m_msFbo : m_sceneFbo);
-    glEnable(GL_MULTISAMPLE);
+
+    glBindFramebuffer(GL_FRAMEBUFFER, m_sceneFbo);
+
     glClearColor(0.f, 0.f, 0.f, 1.f);
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
     m_lit->bind();
@@ -573,12 +551,6 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     drawShapes(false);
     glBindTexture(GL_TEXTURE_2D, 0);
     glActiveTexture(GL_TEXTURE0);
-
-    if (multisample) {
-        glBindFramebuffer(GL_READ_FRAMEBUFFER, m_msFbo);
-        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, m_sceneFbo);
-        glBlitFramebuffer(0, 0, pixels.width(), pixels.height(), 0, 0, pixels.width(), pixels.height(), GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT, GL_NEAREST);
-    }
 
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
     glDisable(GL_DEPTH_TEST);

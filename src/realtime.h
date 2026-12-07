@@ -62,8 +62,6 @@ private:
     GLuint m_vao = 0, m_vbo = 0;
     GLuint m_shadowFbo = 0, m_shadowDepth = 0;
     GLuint m_sceneFbo = 0, m_color = 0, m_depth = 0;
-    GLuint m_msFbo = 0, m_msColor = 0, m_msDepth = 0;
-    GLint m_samples = 1;
     std::map<std::string, GLuint> m_textures;
     QSize m_targetSize;
     std::array<GLint, 5> m_first{};
