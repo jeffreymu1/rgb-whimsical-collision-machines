@@ -114,6 +114,11 @@ void Realtime::initializeGL() {
         glGenRenderbuffers(1, &m_msDepth);
     }
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
+
+    // Initialize rigid body simulation
+    simT = 0.0f;
+    addRigidBodyDynamics();
+    simTimer.start();
 }
 
 void Realtime::uploadMeshes() {
@@ -373,6 +378,10 @@ void Realtime::paintGL() {
     camera.look = glm::vec4(shot.target - shot.eye, 0);
     camera.up = glm::vec4(0, 1, 0, 0);
     const float distance = glm::length(shot.target - shot.eye);
+
+    // Step simulation
+    stepSimulation();
+
     renderFrame(camera, distance, tourFocusHalfWidth(distance));
 }
 
@@ -433,5 +442,18 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 }
 
 void Realtime::stepSimulation() {
-    stepSolver(m_scene.shapes, simT, stepsPerSecond);
+    // Time since last step
+    int elapsedmsSim = simTimer.elapsed();
+    float deltaSimTime = elapsedmsSim * 0.001f;
+
+    // Step simulation if enough time has passed irl
+    if (deltaSimTime > 1.f / float(stepsPerSecond)) {
+        int numSteps = std::floor(deltaSimTime / float(stepsPerSecond));
+        for (int i = 0; i < numSteps; i++) {
+            stepSolver(m_scene.shapes, simT, stepsPerSecond);
+            simT = simT + 1.f/ float(stepsPerSecond);
+        }
+        // Restart timer
+        simTimer.restart();
+    }
 }
