@@ -3,9 +3,9 @@
 glm::mat3 getIBody(PrimitiveType type, float m, glm::mat4 s) {
 
     // non uniform scaling not allowed for all except Cube
-    if (type == PrimitiveType::PRIMITIVE_CUBE) {
+    if (!(type == PrimitiveType::PRIMITIVE_CUBE)) {
         if (s[0][0] != s[1][1] || s[0][0] != s[2][2]) {
-            std::cout << "SPHERE: NON UNIFORM SCALING, MOMENT OF INERTIA WILL BE INCORRECT" << std::endl;
+            std::cout << "NOT CUBE: NON UNIFORM SCALING, MOMENT OF INERTIA WILL BE INCORRECT" << std::endl;
             std::cout << glm::to_string(s) << std::endl;
         }
     }

@@ -22,7 +22,7 @@ static void visit(const SceneNode &node, glm::mat4 ctm, RenderData &scene) {
     if (!node.primitives.empty()) {
         const glm::mat4 ictm = glm::inverse(ctm);
         const glm::mat3 normalM = glm::transpose(glm::mat3(ictm));
-        for (const auto *p : node.primitives) scene.shapes.push_back({*p, ctm, ictm, normalM});
+        for (const auto *p : node.primitives) scene.shapes.push_back({*p, ctm, ictm, normalM, ctm});
         // Special case for cones not included, since we're not using them in the final scene
     }
     for (const auto *l : node.lights) scene.lights.push_back({l->id, l->type, l->color, l->function, ctm[3], ctm * l->dir, l->penumbra, l->angle});

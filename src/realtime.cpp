@@ -44,9 +44,17 @@ Realtime::Realtime(QWidget *parent) : QOpenGLWidget(parent) {
         const float seconds = m_movementClock.restart() / 1000.f;
         if (!m_scene.shapes.empty() && !m_keys.isEmpty()) moveCamera(seconds);
         // update path playback repaint wo keyboard input, this needs to happen
-        if (m_path != CameraPath::Fixed) update();
+        // if (m_path != CameraPath::Fixed) update();
+
+        // always update, for simulation
+        update();
     });
     frameTimer->start(16);
+
+    auto *simTimer = new QTimer(this);
+    simTimer->setTimerType(Qt::PreciseTimer);
+    connect(simTimer, &QTimer::timeout, this, &Realtime::stepSimulation);
+    simTimer->start(int(1000/stepsPerSecond));
 }
 
 void Realtime::setScene(RenderData scene) { // entry point for upload
@@ -91,6 +99,11 @@ void Realtime::moveCamera(float seconds) {
 
 // invoked when the widget receives key pres
 void Realtime::keyPressEvent(QKeyEvent *event) {
+    // Restart simulation
+    if (event->key() == Qt::Key_R) {
+        addRigidBodyDynamics();
+        simT = 0.0f;
+    }
     switch (event->key()) {
     case Qt::Key_W: case Qt::Key_A: case Qt::Key_S: case Qt::Key_D:
     case Qt::Key_Space: case Qt::Key_Control: case Qt::Key_Meta:
@@ -170,6 +183,7 @@ void Realtime::finish() {
 }
 
 void Realtime::initializeGL() {
+
     if (!initializeOpenGLFunctions()) qFatal("OpenGL 3.3 core is required");
     connect(context(), &QOpenGLContext::aboutToBeDestroyed, this, &Realtime::finish);
     m_lit = loadProgram("default");
@@ -208,10 +222,6 @@ void Realtime::initializeGL() {
     }
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
 
-    // Initialize rigid body simulation
-    simT = 0.0f;
-    addRigidBodyDynamics();
-    simTimer.start();
 }
 
 void Realtime::uploadMeshes() {
@@ -244,7 +254,7 @@ void Realtime::uploadMeshes() {
     glBindBuffer(GL_ARRAY_BUFFER, 0);
 }
 
-std::tuple<glm::vec3, glm::mat4, glm::mat4> extractTRS(const glm::mat4 &ctm) {
+std::tuple<glm::vec3, glm::mat4, glm::mat4> Realtime::extractTRS(glm::mat4 ctm) {
     glm::vec3 t;
     glm::mat4 r;
     glm::mat4 s;
@@ -273,6 +283,12 @@ std::tuple<glm::vec3, glm::mat4, glm::mat4> extractTRS(const glm::mat4 &ctm) {
 
 void Realtime::addRigidBodyDynamics() {
     for (auto &p : m_scene.shapes) {
+
+        // Reset CTM (handles resetting scene dynamics without reloading)
+        p.ctm = p.initial_ctm;
+        p.ictm = glm::inverse(p.ctm);
+        p.normalM = glm::transpose(glm::mat3(p.ictm));
+
         // Extract TRS
         std::tuple<glm::vec3, glm::mat4, glm::mat4> trs = extractTRS(p.ctm);
         glm::vec3 t = std::get<0>(trs);
@@ -291,6 +307,12 @@ void Realtime::addRigidBodyDynamics() {
         p.dynamics.Ibody = getIBody(p.primitive.type, p.primitive.mass, s);
         p.dynamics.Ibody_inv = glm::inverse(p.dynamics.Ibody);
         p.dynamics.allForces = p.primitive.forces;
+
+        // Stationary bodies
+        if (p.dynamics.mass <= 0) {
+            // p->dynamics.Ibody = glm::mat3(0);
+            p.dynamics.Ibody_inv = glm::mat3(0);
+        }
     }
 }
 
@@ -483,6 +505,16 @@ void Realtime::paintGL() {
     const bool meshesChanged = m_rows != settings.shapeParameter1 || m_wedges != settings.shapeParameter2;
     if (meshesChanged) uploadMeshes();
     if (m_sceneChanged || meshesChanged) renderShadowMap();
+
+    // Initialize rigid body simulation
+    if (m_sceneChanged) {
+        simT = 0.0f;
+        addRigidBodyDynamics();
+        std::cout << "initialized dynamics" << std::endl;
+        // simTimer.restart();
+    }
+
+
     m_sceneChanged = false;
 
     // this selects the widget's display framebuffer to make the empty frame clear surface
@@ -500,6 +532,7 @@ void Realtime::paintGL() {
 }
 
 void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, float focusHalfWidth) {
+
     QSize pixels = size() * devicePixelRatioF();
     if (pixels.isEmpty()) {
 
@@ -561,18 +594,6 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 }
 
 void Realtime::stepSimulation() {
-    // Time since last step
-    int elapsedmsSim = simTimer.elapsed();
-    float deltaSimTime = elapsedmsSim * 0.001f;
-
-    // Step simulation if enough time has passed irl
-    if (deltaSimTime > 1.f / float(stepsPerSecond)) {
-        int numSteps = std::floor(deltaSimTime / float(stepsPerSecond));
-        for (int i = 0; i < numSteps; i++) {
-            stepSolver(m_scene.shapes, simT, stepsPerSecond);
-            simT = simT + 1.f/ float(stepsPerSecond);
-        }
-        // Restart timer
-        simTimer.restart();
-    }
+    stepSolver(m_scene.shapes, simT, stepsPerSecond);
+    // simT = simT + 1.f/ float(stepsPerSecond);
 }

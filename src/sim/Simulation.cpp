@@ -57,7 +57,8 @@ void ode_per_body(RenderShapeData& p, double t_0, float h) {
     glm::mat3 R_h = glm::mat3_cast(glm::normalize(rb.next_R_quat));
     glm::mat4 rotate = glm::mat4(R_h);
     p.dynamics.nextCTM = translate * rotate * p.scaleTransform;
-    p.dynamics.nextInvCTM = glm::inverse(p.ctm);
+    // p.dynamics.nextInvCTM = glm::inverse(p.ctm);
+    p.dynamics.nextInvCTM = glm::inverse(p.dynamics.nextCTM);
 };
 
 void updateFromODE(RenderShapeData& p) {

@@ -206,7 +206,7 @@ glm::vec3 getClosestPoint(RenderShapeData& p1, RenderShapeData& p2) {
         glm::vec3 x2 = p2.dynamics.x;
         float r1 = p1.scaleTransform[0][0] * 0.5f;
 
-        glm::vec3 dirToP2 = x2 - x1;
+        glm::vec3 dirToP2 = glm::normalize(x2 - x1);
         glm::vec3 closestPoint = x1 + r1 * dirToP2;
         return closestPoint;
     }
@@ -233,7 +233,7 @@ glm::vec3 getClosestPoint(RenderShapeData& p1, RenderShapeData& p2) {
             );
         // Transform point back to world space --> closest point now
         glm::vec4 closestPointCube = p2.dynamics.nextCTM * projected; //TODO: nextCTM or CTM?
-        glm::vec4 dirToCube = closestPointCube - sphereCOM;
+        glm::vec4 dirToCube = glm::normalize(closestPointCube - sphereCOM);
         glm::vec4 closestPointSphere = sphereCOM + r1*dirToCube;
 
         return glm::vec3(closestPointSphere);
