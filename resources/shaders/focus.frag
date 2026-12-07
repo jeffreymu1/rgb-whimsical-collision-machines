@@ -16,7 +16,8 @@ void main() {
     vec2 size = vec2(textureSize(sceneColor, 0));
     float defocus = max(abs(center - focusDistance) - focusHalfWidth, 0.0);
     float radius = min(0.009, 0.014 * defocus / center) * size.y;
-    if (radius < 0.5) {
+    // ret the original pixel as it would send zero focus distance
+    if (focusDistance <= 0.0 || radius < 0.5) {
         fragColor = vec4(sum, 1.0);
 
         return;

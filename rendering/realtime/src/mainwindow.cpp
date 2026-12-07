@@ -197,6 +197,9 @@ void MainWindow::initialize() {
     // Set default values for near and far planes
     onValChangeNearBox(0.1f);
     onValChangeFarBox(10.f);
+#ifdef RUBE_GOLDBERG_VIEWER
+    init_rgb_view(vLayout);
+#endif
 }
 
 void MainWindow::finish() {
@@ -275,6 +278,7 @@ void MainWindow::connectExtraCredit() {
 //     realtime->settingsChanged();
 // }
 
+#ifndef RUBE_GOLDBERG_VIEWER
 void MainWindow::onUploadFile() {
     // Get abs path of scene file
     QString configFilePath = QFileDialog::getOpenFileName(this, tr("Upload File"),
@@ -317,6 +321,8 @@ void MainWindow::onSaveImage() {
     std::cout << "Saving image to: \"" << filePath.toStdString() << "\"." << std::endl;
     realtime->saveViewportImage(filePath.toStdString());
 }
+
+#endif
 
 void MainWindow::onValChangeP1(int newValue) {
     p1Slider->setValue(newValue);
