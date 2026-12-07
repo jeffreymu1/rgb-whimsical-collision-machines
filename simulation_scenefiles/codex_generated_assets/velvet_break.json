@@ -1,0 +1,32 @@
+{
+  "name": "Velvet Break",
+  "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
+  "cameraData": {"position": [0.9, 13, 7.5], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.04},
+  "groups": [
+    {"name": "Slate", "translate": [0, -1.18, 0], "scale": [10.9, 0.35, 8.25], "primitives": [{"type": "cube", "diffuse": [0.082, 0.239, 0.227], "ambient": [0.082, 0.239, 0.227], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [0, 0, -4], "scale": [10.7, 0.65, 0.26], "primitives": [{"type": "cube", "diffuse": [0.686, 0.459, 0.282], "ambient": [0.686, 0.459, 0.282], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [0, 0, 4], "scale": [10.7, 0.65, 0.26], "primitives": [{"type": "cube", "diffuse": [0.686, 0.459, 0.282], "ambient": [0.686, 0.459, 0.282], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [-5.25, 0, 0], "scale": [0.26, 0.65, 8], "primitives": [{"type": "cube", "diffuse": [0.686, 0.459, 0.282], "ambient": [0.686, 0.459, 0.282], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [5.25, 0, 0], "scale": [0.26, 0.65, 8], "primitives": [{"type": "cube", "diffuse": [0.686, 0.459, 0.282], "ambient": [0.686, 0.459, 0.282], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [-4, -0.94, -3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [-4, -0.94, 3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [-2, -0.94, -3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [-2, -0.94, 3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [0, -0.94, -3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [0, -0.94, 3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [2, -0.94, -3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [2, -0.94, 3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [4, -0.94, -3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Sight", "translate": [4, -0.94, 3.58], "scale": [0.16, 0.05, 0.16], "primitives": [{"type": "cube", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cue", "translate": [-4, 0, 0], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [3.3, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Rack", "translate": [0.45, 0, 0.08], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.925, 0.376, 0.361], "ambient": [0.925, 0.376, 0.361], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Rack", "translate": [1.1, 0, -0.285], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.914, 0.686, 0.275], "ambient": [0.914, 0.686, 0.275], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Rack", "translate": [1.1, 0, 0.445], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.357, 0.808, 0.808], "ambient": [0.357, 0.808, 0.808], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Rack", "translate": [1.75, 0, -0.65], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.776, 0.471, 0.792], "ambient": [0.776, 0.471, 0.792], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Rack", "translate": [1.75, 0, 0.08], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.996, 0.953, 0.773], "ambient": [0.996, 0.953, 0.773], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Rack", "translate": [1.75, 0, 0.81], "scale": [0.68, 0.68, 0.68], "primitives": [{"type": "sphere", "diffuse": [0.341, 0.51, 0.918], "ambient": [0.341, 0.51, 0.918], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"lights": [{"type": "directional", "color": [0.84, 0.82, 0.74], "direction": [-0.55, -1.2, -0.8]}]},
+    {"translate": [-4, 5, 5], "lights": [{"type": "point", "color": [0.76, 0.89, 1], "attenuationCoeff": [1, 0.06, 0.018]}]},
+    {"translate": [4, 2, 4], "lights": [{"type": "point", "color": [1, 0.68, 0.48], "attenuationCoeff": [1, 0.1, 0.03]}]}
+  ]
+}

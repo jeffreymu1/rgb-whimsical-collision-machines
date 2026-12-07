@@ -1,0 +1,28 @@
+{
+  "name": "Depth Charges",
+  "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
+  "cameraData": {"position": [0.9, 13, 7.5], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.04},
+  "groups": [
+    {"name": "Slate", "translate": [0, -1.18, 0], "scale": [10.9, 0.35, 8.25], "primitives": [{"type": "cube", "diffuse": [0.078, 0.173, 0.275], "ambient": [0.078, 0.173, 0.275], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [0, 0, -4], "scale": [10.7, 0.65, 0.26], "primitives": [{"type": "cube", "diffuse": [0.286, 0.467, 0.529], "ambient": [0.286, 0.467, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [0, 0, 4], "scale": [10.7, 0.65, 0.26], "primitives": [{"type": "cube", "diffuse": [0.286, 0.467, 0.529], "ambient": [0.286, 0.467, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [-5.25, 0, 0], "scale": [0.26, 0.65, 8], "primitives": [{"type": "cube", "diffuse": [0.286, 0.467, 0.529], "ambient": [0.286, 0.467, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Cushion", "translate": [5.25, 0, 0], "scale": [0.26, 0.65, 8], "primitives": [{"type": "cube", "diffuse": [0.286, 0.467, 0.529], "ambient": [0.286, 0.467, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, -3], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, -2], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, -1], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, 0], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, 1], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, 2], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Depth stripe", "translate": [0, -0.94, 3], "scale": [9.7, 0.05, 0.05], "primitives": [{"type": "cube", "diffuse": [0.153, 0.333, 0.4], "ambient": [0.153, 0.333, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Reef", "translate": [-2.5, 0, -0.8], "scale": [0.98, 0.98, 0.98], "primitives": [{"type": "sphere", "diffuse": [0.392, 0.686, 0.718], "ambient": [0.392, 0.686, 0.718], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Reef", "translate": [0.1, 0, 1.6], "scale": [0.98, 0.98, 0.98], "primitives": [{"type": "sphere", "diffuse": [0.392, 0.686, 0.718], "ambient": [0.392, 0.686, 0.718], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Reef", "translate": [2.5, 0, -1.5], "scale": [0.98, 0.98, 0.98], "primitives": [{"type": "sphere", "diffuse": [0.392, 0.686, 0.718], "ambient": [0.392, 0.686, 0.718], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Skipper", "translate": [-3.9, 0, 2.9], "scale": [0.66, 0.66, 0.66], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.667, 0.322], "ambient": [1.0, 0.667, 0.322], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.8, 0, -2.8], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Skipper", "translate": [3.15, 0, -3.1], "scale": [0.66, 0.66, 0.66], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [-1.7, 0, 2.4], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Skipper", "translate": [-0.5, 0, -2.7], "scale": [0.66, 0.66, 0.66], "primitives": [{"type": "sphere", "diffuse": [0.98, 0.51, 0.459], "ambient": [0.98, 0.51, 0.459], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [1, 0, 2], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"lights": [{"type": "directional", "color": [0.84, 0.82, 0.74], "direction": [-0.55, -1.2, -0.8]}]},
+    {"translate": [-4, 5, 5], "lights": [{"type": "point", "color": [0.76, 0.89, 1], "attenuationCoeff": [1, 0.06, 0.018]}]},
+    {"translate": [4, 2, 4], "lights": [{"type": "point", "color": [1, 0.68, 0.48], "attenuationCoeff": [1, 0.1, 0.03]}]}
+  ]
+}

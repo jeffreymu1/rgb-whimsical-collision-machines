@@ -1,0 +1,23 @@
+{
+  "name": "Prism Split",
+  "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
+  "cameraData": {"position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
+  "groups": [
+    {"name": "Back panel", "translate": [0, 0, -1.16], "scale": [10.9, 8.25, 0.3], "primitives": [{"type": "cube", "diffuse": [0.141, 0.137, 0.243], "ambient": [0.141, 0.137, 0.243], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [0, -3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [0, 3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [-5.24, 0, 0], "scale": [0.2, 8.0, 0.66], "primitives": [{"type": "cube", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [5.24, 0, 0], "scale": [0.2, 8.0, 0.66], "primitives": [{"type": "cube", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Inlay", "translate": [-2.6, 0, -0.96], "scale": [3.65, 0.07, 0.05], "primitives": [{"type": "cube", "diffuse": [0.302, 0.271, 0.459], "ambient": [0.302, 0.271, 0.459], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Inlay", "translate": [2, -1.37, -0.96], "scale": [4.1, 0.08, 0.05], "primitives": [{"type": "cube", "diffuse": [0.302, 0.271, 0.459], "ambient": [0.302, 0.271, 0.459], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}], "rotate": [0, 0, 1, -30]},
+    {"name": "Corner prism", "translate": [3.35, -2.8, 0], "scale": [0.6, 0.6, 0.6], "primitives": [{"type": "sphere", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Inlay", "translate": [2, 1.37, -0.96], "scale": [4.1, 0.08, 0.05], "primitives": [{"type": "cube", "diffuse": [0.302, 0.271, 0.459], "ambient": [0.302, 0.271, 0.459], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}], "rotate": [0, 0, 1, 30]},
+    {"name": "Corner prism", "translate": [3.35, 2.8, 0], "scale": [0.6, 0.6, 0.6], "primitives": [{"type": "sphere", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "White beam", "translate": [-4.35, 0, 0], "scale": [0.78, 0.78, 0.78], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [3.8, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Split beam", "translate": [0.22, -0.42, 0], "scale": [0.78, 0.78, 0.78], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.475, 0.361], "ambient": [1.0, 0.475, 0.361], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"name": "Split beam", "translate": [0.22, 0.42, 0], "scale": [0.78, 0.78, 0.78], "primitives": [{"type": "sphere", "diffuse": [0.502, 0.827, 0.918], "ambient": [0.502, 0.827, 0.918], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1}]},
+    {"lights": [{"type": "directional", "color": [0.84, 0.82, 0.74], "direction": [-0.55, -1.2, -0.8]}]},
+    {"translate": [-4, 5, 5], "lights": [{"type": "point", "color": [0.76, 0.89, 1], "attenuationCoeff": [1, 0.06, 0.018]}]},
+    {"translate": [4, 2, 4], "lights": [{"type": "point", "color": [1, 0.68, 0.48], "attenuationCoeff": [1, 0.1, 0.03]}]}
+  ]
+}

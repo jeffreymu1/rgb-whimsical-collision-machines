@@ -1,0 +1,22 @@
+{
+  "name": "Carom Compass",
+  "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
+  "cameraData": {"position": [0.1, 14, 7], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 15.6528},
+  "groups": [
+    {"name": "Pool", "translate": [0, -0.96, 0], "scale": [11, 0.45, 8], "primitives": [{"type": "cube", "ambient": [0.22, 0.212, 0.341], "diffuse": [0.22, 0.212, 0.341], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, -3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.22, 0.212, 0.341], "diffuse": [0.22, 0.212, 0.341], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, 3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.22, 0.212, 0.341], "diffuse": [0.22, 0.212, 0.341], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [-5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.22, 0.212, 0.341], "diffuse": [0.22, 0.212, 0.341], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.22, 0.212, 0.341], "diffuse": [0.22, 0.212, 0.341], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Compass rose", "translate": [0, 0, 0], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Compass rose", "translate": [2, 0, 1.75], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Compass rose", "translate": [-2, 0, 1.75], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Compass rose", "translate": [-2, 0, -1.75], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Compass rose", "translate": [2, 0, -1.75], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Traveler", "translate": [-4, 0, -2.9], "scale": [0.66, 0.66, 0.66], "primitives": [{"type": "sphere", "ambient": [0.325, 0.8, 0.827], "diffuse": [0.325, 0.8, 0.827], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [2, 0, 0.8], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Traveler", "translate": [3.8, 0, 2.9], "scale": [0.66, 0.66, 0.66], "primitives": [{"type": "sphere", "ambient": [0.992, 0.506, 0.482], "diffuse": [0.992, 0.506, 0.482], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [-0.8, 0, -2], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"lights": [{"type": "directional", "direction": [-0.65, -1, -0.8], "color": [0.93, 0.87, 0.79]}]},
+    {"translate": [-3, 4, 5], "lights": [{"type": "point", "color": [0.74, 0.91, 1], "attenuationCoeff": [1, 0.05, 0.021]}]},
+    {"translate": [4, 2, 3], "lights": [{"type": "point", "color": [1, 0.7, 0.55], "attenuationCoeff": [1, 0.07, 0.02]}]}
+  ]
+}

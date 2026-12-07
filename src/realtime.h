@@ -20,6 +20,8 @@ public:
     void setScene(RenderData scene);
     void settingsChanged() { update(); }
     void setCameraPath(CameraPath path);
+    void setPaused(bool paused) { m_paused = paused; }
+    void resetAnimation();
 
 signals:
     void manualCameraActivated();
@@ -67,7 +69,8 @@ private:
     std::array<GLint, 5> m_first{};
     GLint m_model{}, m_normal{}, m_ambient{}, m_diffuse{}, m_specular{}, m_shininess{};
     GLint m_shadowModel{}, m_blend{}, m_repeat{}, m_shapeType{};
-    QElapsedTimer m_tourClock;
+    bool m_paused = false;
+    qint64 m_pathSteps = 0;
 
     // Add rigid body dynamics to primitives
     void addRigidBodyDynamics();

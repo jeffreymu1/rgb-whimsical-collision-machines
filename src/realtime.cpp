@@ -59,6 +59,7 @@ Realtime::Realtime(QWidget *parent) : QOpenGLWidget(parent) {
 
 void Realtime::setScene(RenderData scene) { // entry point for upload
     m_scene = std::move(scene);
+    m_paused = false;
     m_sceneChanged = true;
     m_keys.clear();
     setCameraPath(CameraPath::Fixed);
@@ -70,8 +71,15 @@ void Realtime::setCameraPath(CameraPath path) {
     if (m_path == path) return;
     m_path = path;
     // start spline at t=0
-    if (path != CameraPath::Fixed) m_tourClock.start();
+    m_pathSteps = 0;
     
+    update();
+}
+
+void Realtime::resetAnimation() {
+    addRigidBodyDynamics();
+    simT = 0.f;
+    m_pathSteps = 0;
     update();
 }
 
@@ -90,7 +98,7 @@ void Realtime::moveCamera(float seconds) {
     // second line reads a, d from set and adds movement along camera RIGHT
     glm::vec3 move = float(m_keys.contains(Qt::Key_W) - m_keys.contains(Qt::Key_S)) * glm::normalize(glm::vec3(camera.look))
                    + float(m_keys.contains(Qt::Key_D) - m_keys.contains(Qt::Key_A)) * cameraRight(camera);
-    move.y += m_keys.contains(Qt::Key_Space) - (m_keys.contains(Qt::Key_Control) || m_keys.contains(Qt::Key_Meta));
+    move.y += m_keys.contains(Qt::Key_E) - m_keys.contains(Qt::Key_Q);
     if (glm::dot(move, move) > 0) {
         camera.pos += glm::vec4(glm::normalize(move) * (5.f * seconds), 0);
         update();
@@ -101,12 +109,12 @@ void Realtime::moveCamera(float seconds) {
 void Realtime::keyPressEvent(QKeyEvent *event) {
     // Restart simulation
     if (event->key() == Qt::Key_R) {
-        addRigidBodyDynamics();
-        simT = 0.0f;
+        resetAnimation();
+        return;
     }
     switch (event->key()) {
     case Qt::Key_W: case Qt::Key_A: case Qt::Key_S: case Qt::Key_D:
-    case Qt::Key_Space: case Qt::Key_Control: case Qt::Key_Meta:
+    case Qt::Key_E: case Qt::Key_Q:
         m_keys.insert(event->key());
         return;
     default:
@@ -474,16 +482,15 @@ void Realtime::renderShadowMap() {
     m_shadow->release();
     glBindVertexArray(0);
     glCullFace(GL_BACK);
-    qDebug("shadow map: %d x %d", shadowSize, shadowSize);
 }
 
 SceneCameraData Realtime::currentCamera() const {
     auto camera = m_scene.cameraData;
     if (m_path == CameraPath::Fixed) return camera;
-    const double seconds = m_tourClock.elapsed() / 1000.0;
+    const double seconds = double(m_pathSteps) / stepsPerSecond;
     const glm::vec3 eye = camera.pos;
     const glm::vec3 target = camera.pos + camera.look;
-    const CameraShot shot = m_path == CameraPath::Machine ? machineTour(seconds) : primitiveOrbit(eye, target, seconds);
+    const CameraShot shot = primitiveOrbit(eye, target, seconds);
     camera.pos = glm::vec4(shot.eye, 1);
     camera.look = glm::vec4(shot.target - shot.eye, 0);
     // taking care of edge case where vertical direction is parallel to world up
@@ -500,11 +507,13 @@ void Realtime::paintGL() {
         m_shadowLight = -1;
         uploadMaterialTextures();
         uploadLights();
-        fitShadowCamera();
     }
     const bool meshesChanged = m_rows != settings.shapeParameter1 || m_wedges != settings.shapeParameter2;
     if (meshesChanged) uploadMeshes();
-    if (m_sceneChanged || meshesChanged) renderShadowMap();
+    if (settings.extraCredit1 && m_shadowLight >= 0) {
+        fitShadowCamera();
+        renderShadowMap();
+    }
 
     // Initialize rigid body simulation
     if (m_sceneChanged) {
@@ -528,7 +537,7 @@ void Realtime::paintGL() {
     const bool onPath = m_path != CameraPath::Fixed;
     const float distance = onPath ? glm::length(glm::vec3(camera.look)) : camera.focalLength;
     renderFrame(camera, settings.extraCredit3 ? distance : 0.f,
-                onPath ? tourFocusHalfWidth(distance) : 0.f);
+                onPath ? pathFocusHalfWidth(distance) : 0.f);
 }
 
 void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, float focusHalfWidth) {
@@ -594,6 +603,8 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 }
 
 void Realtime::stepSimulation() {
+    if (m_paused || m_sceneChanged) return;
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
+    if (m_path != CameraPath::Fixed) ++m_pathSteps;
     // simT = simT + 1.f/ float(stepsPerSecond);
 }
