@@ -6,8 +6,10 @@
 #include <QSpinBox>
 #include <QDoubleSpinBox>
 #include <QPushButton>
-#include "realtime.h"
+#include <realtime.h>
 #include "utils/aspectratiowidget/aspectratiowidget.hpp"
+
+class QComboBox;
 
 class MainWindow : public QWidget
 {
@@ -18,6 +20,10 @@ public:
     void finish();
 
 private:
+#ifdef RUBE_GOLDBERG_VIEWER
+    void init_rgb_view(QVBoxLayout *sidebar);
+    QComboBox *cameraPath;
+#endif
     void connectUIElements();
     void connectParam1();
     void connectParam2();

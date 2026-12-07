@@ -3,6 +3,7 @@
 #include "utils/sceneparser.h"
 #include "camerapath.h"
 #include <QElapsedTimer>
+#include <QSet>
 #include <QOpenGLFunctions_3_3_Core>
 #include <QOpenGLShaderProgram>
 #include <QOpenGLWidget>
@@ -11,17 +12,32 @@
 #include <map>
 
 class Realtime : public QOpenGLWidget, protected QOpenGLFunctions_3_3_Core {
+    Q_OBJECT
 public:
-    explicit Realtime(RenderData scene, CameraPath path, QWidget *parent = nullptr);
+    explicit Realtime(QWidget *parent = nullptr);
     ~Realtime() override;
+    void finish();
+    void setScene(RenderData scene);
+    void settingsChanged() { update(); }
+    void setCameraPath(CameraPath path);
+
+signals:
+    void manualCameraActivated();
 
 protected:
     void initializeGL() override;
     void paintGL() override;
+    void keyPressEvent(QKeyEvent *event) override;
+    void keyReleaseEvent(QKeyEvent *event) override;
+    void focusOutEvent(QFocusEvent *event) override;
+    void mousePressEvent(QMouseEvent *event) override;
+    void mouseMoveEvent(QMouseEvent *event) override;
 
 private:
     void renderFrame(const SceneCameraData &camera, float focusDistance, float focusHalfWidth);
-    void releaseGL();
+    void moveCamera(float seconds);
+    void takeCameraControl();
+    SceneCameraData currentCamera() const;
     void uploadMeshes();
     void uploadLights();
     void uploadMaterialTextures();
@@ -31,8 +47,13 @@ private:
     GLuint makeTexture(GLint format, GLenum channels, QSize size, GLint filter);
     void resizeSceneTarget(QSize size);
 
-    RenderData m_scene;
-    CameraPath m_path;
+    RenderData m_scene{};
+    bool m_sceneChanged = true;
+    CameraPath m_path = CameraPath::Fixed;
+    QSet<int> m_keys;
+    QPointF m_mousePosition;
+    QElapsedTimer m_movementClock;
+    int m_rows = 0, m_wedges = 0;
     glm::mat4 m_lightVP{1.f};
     int m_shadowLight = -1;
     std::unique_ptr<QOpenGLShaderProgram> m_lit, m_shadow, m_focus;

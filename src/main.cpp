@@ -1,12 +1,59 @@
-#include "realtime.h"
+#include "mainwindow.h"
 
-#include <QActionGroup>
+#include <glm/gtc/constants.hpp>
 #include <QApplication>
-#include <QDebug>
-#include <QMainWindow>
-#include <QMenuBar>
+#include <QComboBox>
+#include <QFileDialog>
+#include <QFileInfo>
+#include <QLabel>
 #include <QSurfaceFormat>
+#include <iostream>
 #include <utility>
+
+void MainWindow::init_rgb_view(QVBoxLayout *sidebar) {
+    // clipping planes init
+    nearBox->setMaximum(9.99);
+    nearSlider->setMaximum(999);
+    onValChangeFarBox(80);
+
+    cameraPath = new QComboBox;
+    cameraPath->addItem("Fixed camera", int(CameraPath::Fixed));
+    cameraPath->addItem("Scene orbiit", int(CameraPath::Orbit));
+    cameraPath->addItem("Machine tour", int(CameraPath::Machine));
+    sidebar->insertWidget(sidebar->indexOf(ec1), new QLabel("Camera path"));
+    sidebar->insertWidget(sidebar->indexOf(ec1), cameraPath);
+    cameraPath->setEnabled(false);
+    saveImage->setEnabled(false);
+    connect(cameraPath, &QComboBox::activated, this, [this] {
+        realtime->setCameraPath(static_cast<CameraPath>(cameraPath->currentData().toInt()));
+    });
+
+    connect(realtime, &Realtime::manualCameraActivated, this, [this] {
+        cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::Fixed)));
+    });
+}
+
+void MainWindow::onUploadFile() {
+    const QString file = QFileDialog::getOpenFileName(this, "Upload Scene File", {}, "Scene files (*.json)");
+    if (file.isEmpty()) return;
+    RenderData scene;
+    if (!SceneParser::parse(file.toStdString(), scene)) return;
+    const auto &camera = scene.cameraData;
+    const glm::vec3 axis = glm::cross(glm::vec3(camera.look), glm::vec3(camera.up));
+    if (!(glm::dot(axis, axis) > 0.f && camera.heightAngle > 0.f && camera.heightAngle < glm::pi<float>())) return;
+    
+    realtime->setScene(std::move(scene));
+    cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::Fixed)));
+    cameraPath->setEnabled(true);
+    saveImage->setEnabled(true);
+    setWindowTitle(QFileInfo(file).fileName());
+}
+
+void MainWindow::onSaveImage() {
+    const QString file = QFileDialog::getSaveFileName(this, "Save Image", {}, "PNG images (*.png)");
+    if (!file.isEmpty() && !realtime->grabFramebuffer().save(file, "PNG"))
+        std::cerr << "Failed to save image to " << file.toStdString() << std::endl;
+}
 
 int main(int argc, char *argv[]) {
     QSurfaceFormat format;
@@ -16,42 +63,10 @@ int main(int argc, char *argv[]) {
     QSurfaceFormat::setDefaultFormat(format);
     QApplication app(argc, argv);
 
-    QMainWindow window;
-    window.menuBar()->setNativeMenuBar(false);
-    auto *menu = window.menuBar()->addMenu("Scenes");
-    QActionGroup choices(&window);
-    const auto addScene = [&](const QString &label, const QString &file, CameraPath path, bool reverseLight = false, float focus = 0.f) {
-        QAction *action = menu->addAction(label);
-        action->setCheckable(true);
-        choices.addAction(action);
-        QObject::connect(action, &QAction::triggered, &window, [&, file, label, path, reverseLight, focus] {
-            RenderData scene;
-            const auto resource = QString(":/resources/scenes/") + file;
-            if (!SceneParser::parse(resource.toStdString(), scene))
-                qFatal("Could not load %s", qPrintable(resource));
-            if (reverseLight) scene.lights.at(0).dir.x *= -1.f;
-            if (focus > 0.f) scene.cameraData.focalLength = focus;
-            qDebug("scene: %s", qPrintable(label));
-            window.setCentralWidget(new Realtime(std::move(scene), path, &window));
-            window.setWindowTitle(label);
-        });
-
-        return action;
-    };
-
-    auto *machine = addScene("Rube Goldberg Machine", "machine.json", CameraPath::Machine);
-    menu->addSeparator();
-    addScene("Primitive Shadows — Light fromR", "primitive_shadows.json", CameraPath::Orbit);
-    addScene("Primitive Shadows — Light fromL", "primitive_shadows.json", CameraPath::Orbit, true);
-    addScene("Primitive Salad — Camera Orbit", "primitive_salad_1.json", CameraPath::Orbit);
-    menu->addSeparator();
-    addScene("Textured Cubes — NearF", "focus_cubes.json", CameraPath::Fixed);
-    addScene("Textured Cubes — FarF", "focus_cubes.json", CameraPath::Fixed, false, 9.5f);
-    addScene("Andy van Dam — NearF", "andy_focus.json", CameraPath::Fixed);
-    addScene("Andy van Dam — FarF", "andy_focus.json", CameraPath::Fixed, false, 9.5f);
-    machine->trigger();
-    window.resize(1100, 640);
+    // use proj 5 window instead
+    MainWindow window;
+    window.initialize();
+    window.resize(800, 600);
     window.show();
-
     return app.exec();
 }
