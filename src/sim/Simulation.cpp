@@ -103,6 +103,14 @@ std::vector<Contact> checkForCollisions(std::vector<RenderShapeData>& primitives
             else if (p.primitive.type == PrimitiveType::PRIMITIVE_CUBE && m.primitive.type == PrimitiveType::PRIMITIVE_CUBE) {
                 continue;
             }
+            // ignore cylinders for collisions
+            else if (p.primitive.type == PrimitiveType::PRIMITIVE_CYLINDER || m.primitive.type == PrimitiveType::PRIMITIVE_CYLINDER) {
+                continue;
+            }
+            // ignore cones for collisions
+            else if (p.primitive.type == PrimitiveType::PRIMITIVE_CONE || m.primitive.type == PrimitiveType::PRIMITIVE_CONE) {
+                continue;
+            }
             else if (isColliding(p, m)) {
                 collisions.push_back(Contact{&p, &m});
             }
