@@ -607,5 +607,5 @@ void Realtime::stepSimulation() {
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
     if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
     if (m_path != CameraPath::Fixed) ++m_pathSteps;
-    // simT = simT + 1.f/ float(stepsPerSecond);
+    simT = simT + 1.f/ float(stepsPerSecond);
 }

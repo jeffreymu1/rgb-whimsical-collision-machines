@@ -10,7 +10,13 @@ Force::Force(glm::vec3 ft, glm::vec3 pt, ForceType type, float t, bool isField) 
 
 glm::vec3 Force::f(float t) {
     if (type_ == ForceType::FORCE_CONSTANT) {
-        return ft_;
+        // turn on constant forces after time step
+        if (t > t_) {
+            return ft_;
+        }
+        else{
+            return glm::vec3(0);
+        }
     }
     else {
         if (abs(t - t_) < 0.001) {
