@@ -8,6 +8,7 @@
     "transparentCoeff": 0
   },
   "cameraData": {
+    "followTarget": "Pinball",
     "position": [
       0,
       0,
@@ -28,6 +29,7 @@
   "groups": [
     {
       
+      "name": "Pinball",
       "translate": [
         0.41,
         2.12,

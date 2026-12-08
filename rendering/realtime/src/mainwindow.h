@@ -23,6 +23,8 @@ private:
 #ifdef RUBE_GOLDBERG_VIEWER
     void init_rgb_view(QVBoxLayout *sidebar);
     QComboBox *cameraPath;
+    QPushButton *pauseAnimation;
+    QPushButton *resetAnimation;
 #endif
     void connectUIElements();
     void connectParam1();

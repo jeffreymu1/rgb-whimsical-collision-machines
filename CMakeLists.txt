@@ -29,9 +29,9 @@ add_executable(RubeGoldberg
 target_include_directories(RubeGoldberg PRIVATE src third_party rendering/realtime/src)
 target_compile_definitions(RubeGoldberg PRIVATE RUBE_GOLDBERG_VIEWER)
 target_link_libraries(RubeGoldberg PRIVATE Qt6::OpenGLWidgets)
-qt_add_resources(RubeGoldberg "machine"
+qt_add_resources(RubeGoldberg "viewer"
     PREFIX "/"
-    FILES resources/scenes/machine.json resources/scenes/primitive_shadows.json
+    FILES resources/scenes/primitive_shadows.json
           resources/scenes/primitive_salad_1.json resources/scenes/focus_cubes.json
           resources/scenes/andy_focus.json
           resources/textures/bark.png resources/textures/marsTexture.png resources/textures/andyVanDam.jpg

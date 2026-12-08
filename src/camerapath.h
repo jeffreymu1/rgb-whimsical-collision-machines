@@ -1,16 +1,17 @@
 #pragma once
 
 #include <glm/glm.hpp>
+#include <array>
 
-enum class CameraPath { Machine, Orbit, Fixed };
+enum class CameraPath { Orbit, Fixed, FollowBall, Bezier };
 
 struct CameraShot {
     glm::vec3 eye;
     glm::vec3 target;
 };
 
-CameraShot machineTour(double seconds);
-
 CameraShot primitiveOrbit(glm::vec3 eye, glm::vec3 target, double seconds);
 
-float tourFocusHalfWidth(float focusDistance);
+glm::vec3 bezierPoint(const std::array<glm::vec3, 4> &points, float t);
+
+float pathFocusHalfWidth(float focusDistance);

@@ -1,0 +1,26 @@
+{
+  "name": "Coral Channel",
+  "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
+  "cameraData": {"followTarget": "Middle pearl", "position": [2.4, 13, 8], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 15.4519},
+  "groups": [
+    {"name": "Pool", "translate": [0, -0.96, 0], "scale": [11, 0.45, 8], "primitives": [{"type": "cube", "ambient": [0.145, 0.388, 0.443], "diffuse": [0.145, 0.388, 0.443], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, -3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.145, 0.388, 0.443], "diffuse": [0.145, 0.388, 0.443], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, 3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.145, 0.388, 0.443], "diffuse": [0.145, 0.388, 0.443], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [-5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.145, 0.388, 0.443], "diffuse": [0.145, 0.388, 0.443], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.145, 0.388, 0.443], "diffuse": [0.145, 0.388, 0.443], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Reef", "translate": [-3, 0, 1], "scale": [1.2, 1.2, 1.2], "primitives": [{"type": "sphere", "ambient": [0.839, 0.51, 0.471], "diffuse": [0.839, 0.51, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Coral bud", "translate": [-2.71, -0.15, 1.47], "scale": [0.57, 0.57, 0.57], "primitives": [{"type": "sphere", "ambient": [0.898, 0.678, 0.529], "diffuse": [0.898, 0.678, 0.529], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Reef", "translate": [-1, 0, -1.15], "scale": [1.5, 1.5, 1.5], "primitives": [{"type": "sphere", "ambient": [0.839, 0.51, 0.471], "diffuse": [0.839, 0.51, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Coral bud", "translate": [-0.71, -0.15, -0.68], "scale": [0.57, 0.57, 0.57], "primitives": [{"type": "sphere", "ambient": [0.898, 0.678, 0.529], "diffuse": [0.898, 0.678, 0.529], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Reef", "translate": [0.8, 0, 1.55], "scale": [1.4, 1.4, 1.4], "primitives": [{"type": "sphere", "ambient": [0.839, 0.51, 0.471], "diffuse": [0.839, 0.51, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Coral bud", "translate": [1.09, -0.15, 2.02], "scale": [0.57, 0.57, 0.57], "primitives": [{"type": "sphere", "ambient": [0.898, 0.678, 0.529], "diffuse": [0.898, 0.678, 0.529], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Reef", "translate": [2.7, 0, -1.2], "scale": [1.25, 1.25, 1.25], "primitives": [{"type": "sphere", "ambient": [0.839, 0.51, 0.471], "diffuse": [0.839, 0.51, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Coral bud", "translate": [2.99, -0.15, -0.73], "scale": [0.57, 0.57, 0.57], "primitives": [{"type": "sphere", "ambient": [0.898, 0.678, 0.529], "diffuse": [0.898, 0.678, 0.529], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Pearl", "translate": [-4.35, 0, -2.6], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.9, 0, 0.28], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Middle pearl", "translate": [-4.2, 0, 0.35], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.9, 0, 0.28], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Pearl", "translate": [-3.7, 0, 2.8], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.9, 0, 0.28], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"lights": [{"type": "directional", "direction": [-0.65, -1, -0.8], "color": [0.93, 0.87, 0.79]}]},
+    {"translate": [-3, 4, 5], "lights": [{"type": "point", "color": [0.74, 0.91, 1], "attenuationCoeff": [1, 0.05, 0.021]}]},
+    {"translate": [4, 2, 3], "lights": [{"type": "point", "color": [1, 0.7, 0.55], "attenuationCoeff": [1, 0.07, 0.02]}]}
+  ]
+}

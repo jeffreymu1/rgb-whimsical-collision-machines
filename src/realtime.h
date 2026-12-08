@@ -19,7 +19,10 @@ public:
     void finish();
     void setScene(RenderData scene);
     void settingsChanged() { update(); }
+    bool hasFollowBall() const { return m_scene.followBallIndex.has_value(); }
     void setCameraPath(CameraPath path);
+    void setPaused(bool paused) { m_paused = paused; }
+    void resetAnimation();
 
 signals:
     void manualCameraActivated();
@@ -38,6 +41,7 @@ private:
     void moveCamera(float seconds);
     void takeCameraControl();
     SceneCameraData currentCamera() const;
+    void updateYaw(glm::vec3 momentum);
     void uploadMeshes();
     void uploadLights();
     void uploadMaterialTextures();
@@ -50,6 +54,7 @@ private:
     RenderData m_scene{};
     bool m_sceneChanged = true;
     CameraPath m_path = CameraPath::Fixed;
+    double m_followYaw = 0;
     QSet<int> m_keys;
     QPointF m_mousePosition;
     QElapsedTimer m_movementClock;
@@ -60,14 +65,13 @@ private:
     GLuint m_vao = 0, m_vbo = 0;
     GLuint m_shadowFbo = 0, m_shadowDepth = 0;
     GLuint m_sceneFbo = 0, m_color = 0, m_depth = 0;
-    GLuint m_msFbo = 0, m_msColor = 0, m_msDepth = 0;
-    GLint m_samples = 1;
     std::map<std::string, GLuint> m_textures;
     QSize m_targetSize;
     std::array<GLint, 5> m_first{};
     GLint m_model{}, m_normal{}, m_ambient{}, m_diffuse{}, m_specular{}, m_shininess{};
     GLint m_shadowModel{}, m_blend{}, m_repeat{}, m_shapeType{};
-    QElapsedTimer m_tourClock;
+    bool m_paused = false;
+    qint64 m_pathSteps = 0;
 
     // Add rigid body dynamics to primitives
     void addRigidBodyDynamics();

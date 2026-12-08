@@ -2,6 +2,7 @@
 
 #include "scenedata.h"
 #include "sim/RigidBody.h"
+#include <optional>
 #include <vector>
 #include <string>
 
@@ -23,6 +24,11 @@ struct RenderData {
 
     std::vector<SceneLightData> lights;
     std::vector<RenderShapeData> shapes;
+    std::optional<std::size_t> followBallIndex;
+
+    const RenderShapeData *followBall() const {
+        return followBallIndex ? &shapes[*followBallIndex] : nullptr;
+    }
 };
 
 class SceneParser {

@@ -7,6 +7,7 @@
 #include <QFileInfo>
 #include <QLabel>
 #include <QSurfaceFormat>
+#include <QStandardItemModel>
 #include <iostream>
 #include <utility>
 
@@ -18,10 +19,25 @@ void MainWindow::init_rgb_view(QVBoxLayout *sidebar) {
 
     cameraPath = new QComboBox;
     cameraPath->addItem("Fixed camera", int(CameraPath::Fixed));
-    cameraPath->addItem("Scene orbiit", int(CameraPath::Orbit));
-    cameraPath->addItem("Machine tour", int(CameraPath::Machine));
+    cameraPath->addItem("Scene orbit", int(CameraPath::Orbit));
+    cameraPath->addItem("follow ball", int(CameraPath::FollowBall));
+    cameraPath->addItem("besier", int(CameraPath::Bezier));
     sidebar->insertWidget(sidebar->indexOf(ec1), new QLabel("Camera path"));
     sidebar->insertWidget(sidebar->indexOf(ec1), cameraPath);
+    auto *playback = new QHBoxLayout;
+    pauseAnimation = new QPushButton("Pause");
+    pauseAnimation->setCheckable(true);
+    resetAnimation = new QPushButton("Reset");
+    playback->addWidget(pauseAnimation);
+    playback->addWidget(resetAnimation);
+    sidebar->insertLayout(sidebar->indexOf(ec1), playback);
+    connect(pauseAnimation, &QPushButton::toggled, this, [this](bool paused) {
+        realtime->setPaused(paused);
+        pauseAnimation->setText(paused ? "Resume" : "Pause");
+    });
+    connect(resetAnimation, &QPushButton::clicked, realtime, &Realtime::resetAnimation);
+    pauseAnimation->setEnabled(false);
+    resetAnimation->setEnabled(false);
     cameraPath->setEnabled(false);
     saveImage->setEnabled(false);
     connect(cameraPath, &QComboBox::activated, this, [this] {
@@ -43,8 +59,13 @@ void MainWindow::onUploadFile() {
     if (!(glm::dot(axis, axis) > 0.f && camera.heightAngle > 0.f && camera.heightAngle < glm::pi<float>())) return;
     
     realtime->setScene(std::move(scene));
+    auto *model = static_cast<QStandardItemModel *>(cameraPath->model());
+    model->item(cameraPath->findData(int(CameraPath::FollowBall)))->setEnabled(realtime->hasFollowBall());
     cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::Fixed)));
     cameraPath->setEnabled(true);
+    pauseAnimation->setChecked(false);
+    pauseAnimation->setEnabled(true);
+    resetAnimation->setEnabled(true);
     saveImage->setEnabled(true);
     setWindowTitle(QFileInfo(file).fileName());
 }

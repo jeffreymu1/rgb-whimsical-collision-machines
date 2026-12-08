@@ -1,0 +1,122 @@
+{
+  "name": "Kingfisher Drop",
+  "globalData": {"ambientCoeff": 0.026, "diffuseCoeff": 0.92, "specularCoeff": 0.52},
+  "cameraData": {"position": [1.16, 1.18, 14.5], "focus": [0, 0, -0.22], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 14.6, "followTarget": "Kingfisher"},
+  "templateGroups": [
+    {"name": "Deep ocean", "primitives": [{"type": "cube", "diffuse": [0.039, 0.135, 0.178], "ambient": [0.039, 0.135, 0.178], "specular": [0.07, 0.11, 0.12], "shininess": 28, "mass": -1}]},
+    {"name": "Petrol enamel", "primitives": [{"type": "cube", "diffuse": [0.052, 0.3, 0.31], "ambient": [0.052, 0.3, 0.31], "specular": [0.14, 0.26, 0.28], "shininess": 46, "mass": -1}]},
+    {"name": "Brushed brass", "primitives": [{"type": "cube", "diffuse": [0.78, 0.51, 0.23], "ambient": [0.78, 0.51, 0.23], "specular": [0.43, 0.32, 0.17], "shininess": 56, "mass": -1}]},
+    {"name": "Sea glass", "primitives": [{"type": "cube", "diffuse": [0.04, 0.66, 0.61], "ambient": [0.04, 0.66, 0.61], "specular": [0.24, 0.42, 0.39], "shininess": 38, "mass": -1}]},
+    {"name": "Brass stud", "primitives": [{"type": "sphere", "diffuse": [0.95, 0.62, 0.26], "ambient": [0.95, 0.62, 0.26], "specular": [0.72, 0.58, 0.36], "shininess": 42, "mass": -1}]},
+    {"name": "Jade stud", "primitives": [{"type": "sphere", "diffuse": [0.13, 0.7, 0.62], "ambient": [0.13, 0.7, 0.62], "specular": [0.48, 0.6, 0.51], "shininess": 44, "mass": -1}]},
+    {"name": "Porcelain dot", "primitives": [{"type": "sphere", "diffuse": [0.91, 0.8, 0.54], "ambient": [0.91, 0.8, 0.54], "specular": [0.32, 0.3, 0.24], "shininess": 32, "mass": -1}]},
+    {"name": "Vermilion", "primitives": [{"type": "sphere", "diffuse": [0.99, 0.27, 0.15], "ambient": [0.99, 0.27, 0.15], "specular": [0.67, 0.69, 0.69], "shininess": 48, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -5.8, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Porcelain", "primitives": [{"type": "sphere", "diffuse": [0.98, 0.91, 0.72], "ambient": [0.98, 0.91, 0.72], "specular": [0.67, 0.69, 0.69], "shininess": 48, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -5.8, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Kingfisher", "primitives": [{"type": "sphere", "diffuse": [0.14, 0.73, 1], "ambient": [0.14, 0.73, 1], "specular": [0.67, 0.69, 0.69], "shininess": 48, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -5.8, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]}
+  ],
+  "groups": [
+    {
+      "name": "Cabinet",
+      "groups": [
+        {"translate": [0, 0, -0.95], "scale": [9.32, 8.5, 0.47], "groups": [{"name": "Deep ocean"}]},
+        {"translate": [0, 0, -0.68], "scale": [8.96, 8.12, 0.15], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [0, -0.15, -0.56], "scale": [8.1, 7.66, 0.13], "groups": [{"name": "Deep ocean"}]},
+        {"translate": [-4.1, -0.1, 0], "scale": [0.14, 7.87, 0.65], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [4.1, -0.1, 0], "scale": [0.14, 7.87, 0.65], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [0, -3.82, 0], "scale": [8.32, 0.19, 0.65], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [0, 3.87, -0.48], "scale": [8.32, 0.065, 0.15], "groups": [{"name": "Brushed brass"}]}
+      ]
+    },
+    {
+      "name": "Sunburst inlay",
+      "groups": [
+        {"translate": [-1.9, 0.39, -0.465], "rotate": [0, 0, 1, 120.007], "scale": [7.5984, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [-1.275, 0.39, -0.465], "rotate": [0, 0, 1, 111.183], "scale": [7.0568, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [-0.65, 0.39, -0.465], "rotate": [0, 0, 1, 101.176], "scale": [6.7072, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [0.0, 0.39, -0.465], "rotate": [0, 0, 1, 90.0], "scale": [6.58, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [0.65, 0.39, -0.465], "rotate": [0, 0, 1, 78.824], "scale": [6.7072, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [1.275, 0.39, -0.465], "rotate": [0, 0, 1, 68.817], "scale": [7.0568, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [1.9, 0.39, -0.465], "rotate": [0, 0, 1, 59.993], "scale": [7.5984, 0.045, 0.036], "groups": [{"name": "Petrol enamel"}]}
+      ]
+    },
+    {
+      "name": "Bumper sockets",
+      "groups": [
+        {"translate": [-2.6, 2.15, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [0, 2.15, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [2.6, 2.15, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-3.75, 1.05, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-1.3, 1.05, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [1.3, 1.05, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [3.75, 1.05, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-2.6, -0.05, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [0, -0.05, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [2.6, -0.05, -0.58], "scale": [0.83, 0.83, 0.83], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-3.75, -1.15, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-1.3, -1.15, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [1.3, -1.15, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [3.75, -1.15, -0.58], "scale": [0.75, 0.75, 0.75], "groups": [{"name": "Porcelain dot"}]}
+      ]
+    },
+    {
+      "name": "Bumper field",
+      "groups": [
+        {"translate": [-2.6, 2.15, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [0, 2.15, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [2.6, 2.15, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [-3.75, 1.05, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [-1.3, 1.05, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [1.3, 1.05, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [3.75, 1.05, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [-2.6, -0.05, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [0, -0.05, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [2.6, -0.05, 0], "scale": [0.61, 0.61, 0.61], "groups": [{"name": "Brass stud"}]},
+        {"translate": [-3.75, -1.15, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [-1.3, -1.15, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [1.3, -1.15, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]},
+        {"translate": [3.75, -1.15, 0], "scale": [0.53, 0.53, 0.53], "groups": [{"name": "Jade stud"}]}
+      ]
+    },
+    {
+      "name": "Escutcheon and edge pins",
+      "groups": [
+        {"translate": [0, -2.49, -0.428], "rotate": [0, 0, 1, 45], "scale": [0.44, 0.44, 0.05], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [0, -2.49, -0.39], "rotate": [0, 0, 1, 45], "scale": [0.29, 0.29, 0.046], "groups": [{"name": "Petrol enamel"}]},
+        {"translate": [0, -2.49, -0.35], "rotate": [0, 0, 1, 45], "scale": [0.125, 0.125, 0.045], "groups": [{"name": "Sea glass"}]},
+        {"translate": [-4.35, -3.77, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-4.35, 0, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-4.35, 3.77, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [4.35, -3.77, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [4.35, 0, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [4.35, 3.77, -0.6], "scale": [0.13, 0.13, 0.13], "groups": [{"name": "Porcelain dot"}]}
+      ]
+    },
+    {
+      "name": "Three catch pockets",
+      "groups": [
+        {"translate": [-1.33, -3.17, 0], "scale": [0.15, 1.15, 0.65], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [1.33, -3.17, 0], "scale": [0.15, 1.15, 0.65], "groups": [{"name": "Brushed brass"}]},
+        {"translate": [-2.67, -3.5, -0.45], "scale": [2.37, 0.15, 0.05], "groups": [{"name": "Sea glass"}]},
+        {"translate": [0, -3.5, -0.45], "scale": [2.37, 0.15, 0.05], "groups": [{"name": "Sea glass"}]},
+        {"translate": [2.67, -3.5, -0.45], "scale": [2.37, 0.15, 0.05], "groups": [{"name": "Sea glass"}]},
+        {"translate": [-2.67, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [-0.12, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [0.12, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [2.43, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [2.67, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]},
+        {"translate": [2.91, -3.12, -0.44], "scale": [0.17, 0.17, 0.17], "groups": [{"name": "Porcelain dot"}]}
+      ]
+    },
+    {
+      "name": "Marbles",
+      "groups": [
+        {"translate": [-2.52, 3.47, 0], "scale": [0.62, 0.62, 0.62], "groups": [{"name": "Vermilion"}]},
+        {"translate": [0.22, 3.17, 0], "scale": [0.62, 0.62, 0.62], "groups": [{"name": "Porcelain"}]},
+        {"translate": [2.26, 3.58, 0], "scale": [0.62, 0.62, 0.62], "groups": [{"name": "Kingfisher"}]}
+      ]
+    },
+    {"lights": [{"type": "directional", "direction": [-0.65, -0.95, -1.3], "color": [0.8, 0.77, 0.67]}]},
+    {"translate": [-3.9, 3.8, 4.5], "lights": [{"type": "point", "color": [0.76, 0.87, 1], "attenuationCoeff": [1, 0.07, 0.025]}]},
+    {"translate": [4.5, -1.6, 3], "lights": [{"type": "point", "color": [1, 0.53, 0.32], "attenuationCoeff": [1, 0.09, 0.028]}]}
+  ]
+}

@@ -6,6 +6,7 @@
 #include "sim/force.h"
 
 #include <cassert>
+#include <cmath>
 #include <cstring>
 #include <iostream>
 #include <filesystem>
@@ -23,7 +24,6 @@
 ScenefileReader::ScenefileReader(const std::string &name) {
     file_name = name;
 
-    memset(&m_cameraData, 0, sizeof(SceneCameraData));
     memset(&m_globalData, 0, sizeof(SceneGlobalData));
 
     m_root = new SceneNode;
@@ -379,7 +379,7 @@ bool ScenefileReader::parseLightData(const QJsonObject &lightData, SceneNode *no
  */
 bool ScenefileReader::parseCameraData(const QJsonObject &cameradata) {
     QStringList requiredFields = {"position", "up", "heightAngle"};
-    QStringList optionalFields = {"aperture", "focalLength", "look", "focus"};
+    QStringList optionalFields = {"aperture", "focalLength", "look", "focus", "bezierPoints", "bezierT", "followTarget", "followBehind", "followAbove", "followAhead", "followTurnT"};
     QStringList allFields = requiredFields + optionalFields;
     for (auto &field : cameradata.keys()) {
         if (!allFields.contains(field)) {
@@ -520,6 +520,48 @@ bool ScenefileReader::parseCameraData(const QJsonObject &cameradata) {
         m_cameraData.look -= m_cameraData.pos;
     }
 
+    const auto target = cameradata.value("followTarget");
+    if (!target.isUndefined() && target.toString().isEmpty()) return false;
+    m_cameraData.followTarget = target.toString().toStdString();
+
+    auto readSetting = [&](const QString &key, auto &setting) {
+        const auto value = cameradata.value(key);
+        if (value.isUndefined()) return true;
+        setting = value.toDouble(-1);
+        
+        
+        return std::isfinite(setting) && setting >= 0;
+    };
+    if (!readSetting("followBehind", m_cameraData.followBehind) ||
+        !readSetting("followAbove", m_cameraData.followAbove) ||
+        !readSetting("followTurnT", m_cameraData.followTurnT) ||
+        !readSetting("bezierT", m_cameraData.bezierT) || m_cameraData.bezierT == 0)
+        
+        
+        return false;
+
+    auto &points = m_cameraData.bezierPoints;
+    if (!cameradata.contains("bezierPts")) {
+        const glm::vec3 eye = m_cameraData.pos, look = m_cameraData.look;
+        const auto side = glm::cross(look, glm::normalize(glm::vec3(m_cameraData.up)));
+        const auto rise = glm::cross(side, glm::normalize(look));
+        points = {eye, eye + rise, eye + side + rise, eye + side};
+        
+        
+        return true;
+    }
+
+    const auto controls = cameradata["bezierPts"].toArray();
+    if (controls.size() != 4) return false;
+    for (int i = 0; i < 4; ++i) {
+        const auto xyz = controls[i].toArray();
+        if (xyz.size() != 3) return false;
+        for (int j = 0; j < 3; ++j) {
+            if (!xyz[j].isDouble()) return false;
+            points[i][j] = xyz[j].toDouble();
+            if (!std::isfinite(points[i][j])) return false;
+        }
+    }
     return true;
 }
 
@@ -589,6 +631,8 @@ bool ScenefileReader::parseGroupData(const QJsonObject &object, SceneNode *node)
             return false;
         }
     }
+
+    node->name = object.value("name").toString().toStdString();
 
     // parse translation if defined
     if (object.contains("translate")) {

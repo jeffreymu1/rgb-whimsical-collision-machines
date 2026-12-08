@@ -1,0 +1,26 @@
+{
+  "name": "Hourglass",
+  "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
+  "cameraData": {"followTarget": "Lower grain", "position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
+  "groups": [
+    {"name": "Back panel", "translate": [0, 0, -1.16], "scale": [10.9, 8.25, 0.3], "primitives": [{"type": "cube", "diffuse": [0.192, 0.137, 0.227], "ambient": [0.192, 0.137, 0.227], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [0, -3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [0, 3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [-5.24, 0, 0], "scale": [0.2, 8.0, 0.66], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Rail", "translate": [5.24, 0, 0], "scale": [0.2, 8.0, 0.66], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Funnel", "translate": [-2.7, 0.46, 0], "scale": [4.75, 0.24, 0.8], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}], "rotate": [0, 0, 1, -29]},
+    {"name": "Funnel", "translate": [2.7, 0.46, 0], "scale": [4.75, 0.24, 0.8], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}], "rotate": [0, 0, 1, 29]},
+    {"name": "Grain", "translate": [-4, 3.3, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.776, 0.427], "ambient": [1.0, 0.776, 0.427], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Grain", "translate": [-2.35, 2.9, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [0.91, 0.529, 0.529], "ambient": [0.91, 0.529, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Lower grain", "translate": [-0.7, 2.35, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Grain", "translate": [0.92, 3.22, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.776, 0.427], "ambient": [1.0, 0.776, 0.427], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Grain", "translate": [2.24, 2.5, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [0.91, 0.529, 0.529], "ambient": [0.91, 0.529, 0.529], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Grain", "translate": [3.73, 3.32, 0], "scale": [0.43, 0.43, 0.43], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.5, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Splitter", "translate": [0.1, -2, 0], "scale": [0.78, 0.78, 0.78], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.776, 0.427], "ambient": [1.0, 0.776, 0.427], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Pocket", "translate": [-2, -3.34, 0], "scale": [0.15, 0.95, 0.8], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"name": "Pocket", "translate": [2, -3.34, 0], "scale": [0.15, 0.95, 0.8], "primitives": [{"type": "cube", "diffuse": [0.643, 0.42, 0.439], "ambient": [0.643, 0.42, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
+    {"lights": [{"type": "directional", "color": [0.84, 0.82, 0.74], "direction": [-0.55, -1.2, -0.8]}]},
+    {"translate": [-4, 5, 5], "lights": [{"type": "point", "color": [0.76, 0.89, 1], "attenuationCoeff": [1, 0.06, 0.018]}]},
+    {"translate": [4, 2, 4], "lights": [{"type": "point", "color": [1, 0.68, 0.48], "attenuationCoeff": [1, 0.1, 0.03]}]}
+  ]
+}

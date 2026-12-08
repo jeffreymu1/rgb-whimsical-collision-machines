@@ -15,6 +15,7 @@
 #include <QMouseEvent>
 #include <QDebug>
 #include <QImage>
+#include <glm/gtc/constants.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/type_ptr.hpp>
 #include <algorithm>
@@ -59,6 +60,7 @@ Realtime::Realtime(QWidget *parent) : QOpenGLWidget(parent) {
 
 void Realtime::setScene(RenderData scene) { // entry point for upload
     m_scene = std::move(scene);
+    m_paused = false;
     m_sceneChanged = true;
     m_keys.clear();
     setCameraPath(CameraPath::Fixed);
@@ -70,8 +72,15 @@ void Realtime::setCameraPath(CameraPath path) {
     if (m_path == path) return;
     m_path = path;
     // start spline at t=0
-    if (path != CameraPath::Fixed) m_tourClock.start();
+    m_pathSteps = 0;
     
+    update();
+}
+
+void Realtime::resetAnimation() {
+    addRigidBodyDynamics();
+    simT = 0.f;
+    m_pathSteps = 0;
     update();
 }
 
@@ -90,7 +99,7 @@ void Realtime::moveCamera(float seconds) {
     // second line reads a, d from set and adds movement along camera RIGHT
     glm::vec3 move = float(m_keys.contains(Qt::Key_W) - m_keys.contains(Qt::Key_S)) * glm::normalize(glm::vec3(camera.look))
                    + float(m_keys.contains(Qt::Key_D) - m_keys.contains(Qt::Key_A)) * cameraRight(camera);
-    move.y += m_keys.contains(Qt::Key_Space) - (m_keys.contains(Qt::Key_Control) || m_keys.contains(Qt::Key_Meta));
+    move.y += m_keys.contains(Qt::Key_E) - m_keys.contains(Qt::Key_Q);
     if (glm::dot(move, move) > 0) {
         camera.pos += glm::vec4(glm::normalize(move) * (5.f * seconds), 0);
         update();
@@ -101,12 +110,12 @@ void Realtime::moveCamera(float seconds) {
 void Realtime::keyPressEvent(QKeyEvent *event) {
     // Restart simulation
     if (event->key() == Qt::Key_R) {
-        addRigidBodyDynamics();
-        simT = 0.0f;
+        resetAnimation();
+        return;
     }
     switch (event->key()) {
     case Qt::Key_W: case Qt::Key_A: case Qt::Key_S: case Qt::Key_D:
-    case Qt::Key_Space: case Qt::Key_Control: case Qt::Key_Meta:
+    case Qt::Key_E: case Qt::Key_Q:
         m_keys.insert(event->key());
         return;
     default:
@@ -166,10 +175,7 @@ void Realtime::finish() {
     glDeleteTextures(1, &m_depth);
     glDeleteFramebuffers(1, &m_shadowFbo);
     glDeleteFramebuffers(1, &m_sceneFbo);
-    glDeleteFramebuffers(1, &m_msFbo);
-    glDeleteRenderbuffers(1, &m_msColor);
-    glDeleteRenderbuffers(1, &m_msDepth);
-    m_msFbo = m_msColor = m_msDepth = 0;
+
     for (const auto &[file, texture] : m_textures) glDeleteTextures(1, &texture);
     m_textures.clear();
     glDeleteBuffers(1, &m_vbo);
@@ -213,13 +219,7 @@ void Realtime::initializeGL() {
     if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
         qFatal("Shadow framebuffer is incomplete");
     glGenFramebuffers(1, &m_sceneFbo);
-    glGetIntegerv(GL_MAX_SAMPLES, &m_samples);
-    m_samples = std::min(4, m_samples);
-    if (m_samples > 1) {
-        glGenFramebuffers(1, &m_msFbo);
-        glGenRenderbuffers(1, &m_msColor);
-        glGenRenderbuffers(1, &m_msDepth);
-    }
+
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
 
 }
@@ -281,7 +281,20 @@ std::tuple<glm::vec3, glm::mat4, glm::mat4> Realtime::extractTRS(glm::mat4 ctm) 
     return std::tuple<glm::vec3, glm::mat4, glm::mat4>{t,r,s};
 }
 
+static double horizontalYaw(glm::dvec3 direction, double fallback) {
+    return direction.x == 0 && direction.z == 0 ? fallback : std::atan2(direction.x, -direction.z);
+}
+
+void Realtime::updateYaw(glm::vec3 momentum) {
+    const double target = horizontalYaw(momentum, m_followYaw);
+    const double turn = std::remainder(target - m_followYaw, glm::two_pi<double>());
+    const double halfLife = m_scene.cameraData.followTurnT;
+    const double blend = halfLife == 0 ? 1.0 : 1.0 - std::exp2(-1.0 / stepsPerSecond / halfLife);
+    m_followYaw += blend * turn;
+}
+
 void Realtime::addRigidBodyDynamics() {
+    m_followYaw = horizontalYaw(m_scene.cameraData.look, 0);
     for (auto &p : m_scene.shapes) {
 
         // Reset CTM (handles resetting scene dynamics without reloading)
@@ -414,19 +427,7 @@ void Realtime::resizeSceneTarget(QSize size) {
     glFramebufferTexture2D(GL_FRAMEBUFFER, GL_DEPTH_ATTACHMENT, GL_TEXTURE_2D, m_depth, 0);
     if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
         qFatal("Scene framebuffer is incomplete");
-    if (m_msFbo) {
-        glBindFramebuffer(GL_FRAMEBUFFER, m_msFbo);
-        auto attach = [&](GLuint buffer, GLenum format, GLenum attachment) {
-            glBindRenderbuffer(GL_RENDERBUFFER, buffer);
-            glRenderbufferStorageMultisample(GL_RENDERBUFFER, m_samples, format, size.width(), size.height());
-            glFramebufferRenderbuffer(GL_FRAMEBUFFER, attachment, GL_RENDERBUFFER, buffer);
-        };
-        attach(m_msColor, GL_RGBA8, GL_COLOR_ATTACHMENT0);
-        attach(m_msDepth, GL_DEPTH_COMPONENT24, GL_DEPTH_ATTACHMENT);
-        glBindRenderbuffer(GL_RENDERBUFFER, 0);
-        if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
-            qFatal("Multisample framebuffer is incomplete");
-    }
+
     m_targetSize = size;
 }
 
@@ -474,21 +475,34 @@ void Realtime::renderShadowMap() {
     m_shadow->release();
     glBindVertexArray(0);
     glCullFace(GL_BACK);
-    qDebug("shadow map: %d x %d", shadowSize, shadowSize);
 }
 
 SceneCameraData Realtime::currentCamera() const {
     auto camera = m_scene.cameraData;
-    if (m_path == CameraPath::Fixed) return camera;
-    const double seconds = m_tourClock.elapsed() / 1000.0;
-    const glm::vec3 eye = camera.pos;
+    const auto *ball = m_scene.followBall();
+    if (m_path == CameraPath::Fixed || (m_path == CameraPath::FollowBall && !ball)) return camera;
+    const double seconds = double(m_pathSteps) / stepsPerSecond;
     const glm::vec3 target = camera.pos + camera.look;
-    const CameraShot shot = m_path == CameraPath::Machine ? machineTour(seconds) : primitiveOrbit(eye, target, seconds);
+    const glm::vec3 subject = ball ? glm::vec3(ball->ctm[3]) : target;
+    CameraShot shot;
+    if (m_path == CameraPath::FollowBall) {
+        const float diameter = glm::length(glm::vec3(ball->initial_ctm[0]));
+        const glm::vec3 heading(std::sin(m_followYaw), 0, -std::cos(m_followYaw));
+        const glm::vec3 offset = glm::vec3(0, camera.followAbove, 0) - camera.followBehind * heading;
+        shot = {subject + diameter * offset, subject};
+    } else if (m_path == CameraPath::Bezier) {
+        const float t = float(std::min(seconds / camera.bezierT, 1.0));
+        shot = {bezierPoint(camera.bezierPoints, t), subject};
+    } else {
+        shot = primitiveOrbit(camera.pos, target, seconds);
+    }
     camera.pos = glm::vec4(shot.eye, 1);
-    camera.look = glm::vec4(shot.target - shot.eye, 0);
+    if (shot.target != shot.eye) camera.look = glm::vec4(shot.target - shot.eye, 0);
     // taking care of edge case where vertical direction is parallel to world up
     if (camera.look.x != 0.f || camera.look.z != 0.f)
         camera.up = glm::vec4(0, 1, 0, 0);
+    else if (camera.up.x == 0.f && camera.up.z == 0.f)
+        camera.up = glm::vec4(0, 0, 1, 0);
     return camera;
 }
 
@@ -500,11 +514,13 @@ void Realtime::paintGL() {
         m_shadowLight = -1;
         uploadMaterialTextures();
         uploadLights();
-        fitShadowCamera();
     }
     const bool meshesChanged = m_rows != settings.shapeParameter1 || m_wedges != settings.shapeParameter2;
     if (meshesChanged) uploadMeshes();
-    if (m_sceneChanged || meshesChanged) renderShadowMap();
+    if (settings.extraCredit1 && m_shadowLight >= 0) {
+        fitShadowCamera();
+        renderShadowMap();
+    }
 
     // Initialize rigid body simulation
     if (m_sceneChanged) {
@@ -528,7 +544,7 @@ void Realtime::paintGL() {
     const bool onPath = m_path != CameraPath::Fixed;
     const float distance = onPath ? glm::length(glm::vec3(camera.look)) : camera.focalLength;
     renderFrame(camera, settings.extraCredit3 ? distance : 0.f,
-                onPath ? tourFocusHalfWidth(distance) : 0.f);
+                onPath ? pathFocusHalfWidth(distance) : 0.f);
 }
 
 void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, float focusHalfWidth) {
@@ -543,10 +559,9 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     glEnable(GL_DEPTH_TEST);
     glEnable(GL_CULL_FACE);
     glViewport(0, 0, pixels.width(), pixels.height());
-    // send multisample framebuffer/regular scene framebuffer
-    const bool multisample = settings.extraCredit4 && m_msFbo;
-    glBindFramebuffer(GL_FRAMEBUFFER, multisample ? m_msFbo : m_sceneFbo);
-    glEnable(GL_MULTISAMPLE);
+
+    glBindFramebuffer(GL_FRAMEBUFFER, m_sceneFbo);
+
     glClearColor(0.f, 0.f, 0.f, 1.f);
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
     m_lit->bind();
@@ -564,12 +579,6 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     drawShapes(false);
     glBindTexture(GL_TEXTURE_2D, 0);
     glActiveTexture(GL_TEXTURE0);
-
-    if (multisample) {
-        glBindFramebuffer(GL_READ_FRAMEBUFFER, m_msFbo);
-        glBindFramebuffer(GL_DRAW_FRAMEBUFFER, m_sceneFbo);
-        glBlitFramebuffer(0, 0, pixels.width(), pixels.height(), 0, 0, pixels.width(), pixels.height(), GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT, GL_NEAREST);
-    }
 
     glBindFramebuffer(GL_FRAMEBUFFER, defaultFramebufferObject());
     glDisable(GL_DEPTH_TEST);
@@ -594,6 +603,9 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 }
 
 void Realtime::stepSimulation() {
+    if (m_paused || m_sceneChanged) return;
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
+    if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
+    if (m_path != CameraPath::Fixed) ++m_pathSteps;
     // simT = simT + 1.f/ float(stepsPerSecond);
 }

@@ -1,0 +1,22 @@
+{
+  "name": "Ice Floes",
+  "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
+  "cameraData": {"followTarget": "Middle drifter", "position": [1, 13, 8.5], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 15.5644},
+  "groups": [
+    {"name": "Pool", "translate": [0, -0.96, 0], "scale": [11, 0.45, 8], "primitives": [{"type": "cube", "ambient": [0.212, 0.353, 0.471], "diffuse": [0.212, 0.353, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, -3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.212, 0.353, 0.471], "diffuse": [0.212, 0.353, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [0, 0, 3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.212, 0.353, 0.471], "diffuse": [0.212, 0.353, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [-5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.212, 0.353, 0.471], "diffuse": [0.212, 0.353, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bank", "translate": [5.15, 0, 0], "scale": [0.25, 0.68, 7.95], "primitives": [{"type": "cube", "ambient": [0.212, 0.353, 0.471], "diffuse": [0.212, 0.353, 0.471], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Floe", "translate": [-2.9, -0.06, -0.9], "scale": [1.85, 0.55, 0.83], "primitives": [{"type": "cube", "ambient": [0.694, 0.886, 0.878], "diffuse": [0.694, 0.886, 0.878], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, 25]},
+    {"name": "Floe", "translate": [-0.4, -0.06, 1.2], "scale": [1.85, 0.55, 0.83], "primitives": [{"type": "cube", "ambient": [0.694, 0.886, 0.878], "diffuse": [0.694, 0.886, 0.878], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, -33]},
+    {"name": "Floe", "translate": [1.1, -0.06, -1.8], "scale": [1.85, 0.55, 0.83], "primitives": [{"type": "cube", "ambient": [0.694, 0.886, 0.878], "diffuse": [0.694, 0.886, 0.878], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, 37]},
+    {"name": "Floe", "translate": [3, -0.06, 1], "scale": [1.85, 0.55, 0.83], "primitives": [{"type": "cube", "ambient": [0.694, 0.886, 0.878], "diffuse": [0.694, 0.886, 0.878], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, 18]},
+    {"name": "Drifter", "translate": [-4.23, 0, -2.85], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [0.992, 0.506, 0.482], "diffuse": [0.992, 0.506, 0.482], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.65, 0, -0.16], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Middle drifter", "translate": [-4.23, 0, 0.82], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.65, 0, 0.0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Drifter", "translate": [-4.23, 0, 2.9], "scale": [0.51, 0.51, 0.51], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.65, 0, 0.16], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"lights": [{"type": "directional", "direction": [-0.65, -1, -0.8], "color": [0.93, 0.87, 0.79]}]},
+    {"translate": [-3, 4, 5], "lights": [{"type": "point", "color": [0.74, 0.91, 1], "attenuationCoeff": [1, 0.05, 0.021]}]},
+    {"translate": [4, 2, 3], "lights": [{"type": "point", "color": [1, 0.7, 0.55], "attenuationCoeff": [1, 0.07, 0.02]}]}
+  ]
+}

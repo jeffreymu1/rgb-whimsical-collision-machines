@@ -1,0 +1,23 @@
+{
+  "name": "Avalanche Shelf",
+  "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
+  "cameraData": {"followTarget": "Summit snowball", "position": [1, 1.9, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.1434},
+  "groups": [
+    {"name": "Painted backdrop", "translate": [0, 0, -1.54], "scale": [11, 8.3, 0.22], "primitives": [{"type": "cube", "ambient": [0.271, 0.255, 0.337], "diffuse": [0.271, 0.255, 0.337], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bookend", "translate": [-5.1, 0, 0], "scale": [0.23, 7.6, 1.25], "primitives": [{"type": "cube", "ambient": [0.271, 0.255, 0.337], "diffuse": [0.271, 0.255, 0.337], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Bookend", "translate": [5.1, 0, 0], "scale": [0.23, 7.6, 1.25], "primitives": [{"type": "cube", "ambient": [0.271, 0.255, 0.337], "diffuse": [0.271, 0.255, 0.337], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Stage", "translate": [0, -3.8, 0], "scale": [10.8, 0.33, 2.2], "primitives": [{"type": "cube", "ambient": [0.271, 0.255, 0.337], "diffuse": [0.271, 0.255, 0.337], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Lintel", "translate": [0, 3.8, 0], "scale": [10, 0.2, 1], "primitives": [{"type": "cube", "ambient": [0.271, 0.255, 0.337], "diffuse": [0.271, 0.255, 0.337], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
+    {"name": "Snow shelf", "translate": [-1.15, 1.2, 0], "scale": [7.1, 0.25, 0.83], "primitives": [{"type": "cube", "ambient": [0.573, 0.718, 0.796], "diffuse": [0.573, 0.718, 0.796], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 0, 1, -15]},
+    {"name": "Return ledge", "translate": [2, -1.8, 0], "scale": [4.85, 0.22, 0.82], "primitives": [{"type": "cube", "ambient": [0.471, 0.612, 0.729], "diffuse": [0.471, 0.612, 0.729], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 0, 1, 24]},
+    {"name": "Summit snowball", "translate": [-4.0, 2.55, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Snowball", "translate": [-3.14, 2.4, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [0.725, 0.882, 0.898], "diffuse": [0.725, 0.882, 0.898], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Snowball", "translate": [-2.28, 2.25, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Snowball", "translate": [-1.42, 2.1, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [0.725, 0.882, 0.898], "diffuse": [0.725, 0.882, 0.898], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Snowball", "translate": [-0.56, 1.95, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Snowball", "translate": [0.3, 1.8, 0], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "ambient": [0.725, 0.882, 0.898], "diffuse": [0.725, 0.882, 0.898], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"lights": [{"type": "directional", "direction": [-0.65, -1, -0.8], "color": [0.93, 0.87, 0.79]}]},
+    {"translate": [-3, 4, 5], "lights": [{"type": "point", "color": [0.74, 0.91, 1], "attenuationCoeff": [1, 0.05, 0.021]}]},
+    {"translate": [4, 2, 3], "lights": [{"type": "point", "color": [1, 0.7, 0.55], "attenuationCoeff": [1, 0.07, 0.02]}]}
+  ]
+}
