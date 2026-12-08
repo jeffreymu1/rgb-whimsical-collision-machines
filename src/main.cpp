@@ -15,9 +15,9 @@ void MainWindow::init_rgb_view(QVBoxLayout *sidebar) {
     // clipping planes init
     nearBox->setMaximum(9.99);
     nearSlider->setMaximum(999);
-    farBox->setMaximum(500.f);
-    farSlider->setMaximum(50000); // slider = box value * 100
-    onValChangeFarBox(80);
+    farBox->setMaximum(2000.f);
+    farSlider->setMaximum(200000); // slider = box value * 100
+    onValChangeFarBox(2000);
 
     cameraPath = new QComboBox;
     cameraPath->addItem("Fixed camera", int(CameraPath::Fixed));
