@@ -38,6 +38,8 @@ qt_add_resources(RubeGoldberg "viewer"
           resources/shaders/default.vert resources/shaders/default.frag
           resources/shaders/shadow.vert resources/shaders/shadow.frag
           resources/shaders/focus.vert resources/shaders/focus.frag
+          resources/shaders/blur.vert resources/shaders/blur.frag
+          resources/shaders/phong.vert resources/shaders/phong.frag
 )
 
 foreach(component geometry imaging rendering scene tools)
