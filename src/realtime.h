@@ -61,10 +61,10 @@ private:
     int m_rows = 0, m_wedges = 0;
     glm::mat4 m_lightVP{1.f};
     int m_shadowLight = -1;
-    std::unique_ptr<QOpenGLShaderProgram> m_lit, m_shadow, m_focus;
+    std::unique_ptr<QOpenGLShaderProgram> m_shadow, m_focus;
     GLuint m_vao = 0, m_vbo = 0;
     GLuint m_shadowFbo = 0, m_shadowDepth = 0;
-    GLuint m_sceneFbo = 0, m_color = 0, m_depth = 0;
+    GLuint m_litColor = 0, m_depth = 0;
     std::map<std::string, GLuint> m_textures;
     QSize m_targetSize;
     std::array<GLint, 5> m_first{};
@@ -81,4 +81,33 @@ private:
     int stepsPerSecond = 120;
     float simT = 0.0f;
     void stepSimulation();
+    //geometry pass
+    std::unique_ptr<QOpenGLShaderProgram> m_gBuffer; //uses default.vert, default.frag
+    GLuint m_gPosition = 0, m_gNormal = 0, m_gAlbedo = 0, m_gVelocity = 0, m_gSpecular = 0, m_gAmbient = 0; // texture 0, texture 1, texture 2, texture 3, etc.
+    GLuint m_gBufferFBO = 0;
+
+    //depth of field output
+    GLuint m_focusFBO = 0, m_focusColor = 0;
+
+    //deferred lighting
+    std::unique_ptr<QOpenGLShaderProgram> m_phong; //uses phong.vert, phong.frag
+    GLuint m_phongFBO = 0;
+
+    // motion blur + gbuffer toggles
+    std::unique_ptr<QOpenGLShaderProgram> m_blur; //uses blur.vert, blur.frag
+    //GLuint m_blurFBO = 0;
+    int m_gbuffView = 0;
+    std::vector<glm::mat4> m_prevCTM;
+    glm::mat4 m_prevVP;
+    GLint m_prevModel{}, m_prevViewProj{};
+    bool m_firstFrame = true;
+
+    // fxaa
+    //std::unique_ptr<QOpenGLShaderProgram> m_fxaa; //uses defaultFramebufferObject()
+
+
+
+
+
+
 };

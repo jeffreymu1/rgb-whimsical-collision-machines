@@ -6,6 +6,8 @@ uniform mat4 model, viewProjection;
 uniform mat3 normalMatrix;
 out vec3 worldPosition, worldNormal;
 out vec3 localPosition, localNormal;
+uniform mat4 prevViewProj, prevModel;
+out vec4 curr_clip_pos, prev_clip_pos;
 
 uniform mat4 lightVP;
 out vec4 lightPosition;
@@ -17,5 +19,8 @@ void main() {
     localNormal = normal;
     worldPosition = world.xyz;
     worldNormal = normalMatrix * normal;
-    gl_Position = viewProjection * world;
+
+    curr_clip_pos = viewProjection * world;
+    prev_clip_pos = prevViewProj * prevModel * vec4(position, 1);
+    gl_Position = curr_clip_pos;
 }
