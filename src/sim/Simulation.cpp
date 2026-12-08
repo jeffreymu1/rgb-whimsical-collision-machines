@@ -95,14 +95,20 @@ std::vector<Contact> checkForCollisions(std::vector<RenderShapeData>& primitives
         for (int j = i + 1; j < primitives.size(); j++) {
             RenderShapeData& p = primitives.at(i);
             RenderShapeData& m = primitives.at(j);
-            if (isColliding(p, m)) {
-                // Don't add cube - cube yet
-                if (!(p.primitive.type == PrimitiveType::PRIMITIVE_CUBE && m.primitive.type == PrimitiveType::PRIMITIVE_CUBE)) {
-                    collisions.push_back(Contact{&p, &m});
-                }
+            // Don't add collisions between immoveable objects
+            if (p.dynamics.mass <= 0 && m.dynamics.mass <=0) {
+                continue;
+            }
+            // Don't add collisions between box-box
+            else if (p.primitive.type == PrimitiveType::PRIMITIVE_CUBE && m.primitive.type == PrimitiveType::PRIMITIVE_CUBE) {
+                continue;
+            }
+            else if (isColliding(p, m)) {
+                collisions.push_back(Contact{&p, &m});
             }
         }
     }
+    std::cout << "LENGTH COLLISIONS: " << collisions.size() << std::endl;
     return collisions;
 }
 
