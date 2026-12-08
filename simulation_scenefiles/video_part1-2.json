@@ -1,0 +1,7817 @@
+{
+  "name": "default",
+  "globalData": {
+    "ambientCoeff": 1,
+    "diffuseCoeff": 1,
+    "specularCoeff": 1,
+    "transparentCoeff": 0
+  },
+  "cameraData": {
+    "position": [
+      0,
+      0,
+      5
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "heightAngle": 45,
+    "followTarget": "Rolling ball",
+    "followBehind": 8,
+    "followAbove": 5,
+    "bezierPoints": [
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        0,
+        5
+      ]
+    ],
+    "look": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "groups": [
+    {
+      "name": "Rolling ball",
+      "translate": [
+        -232.627,
+        37.544,
+        0
+      ],
+      "rotate": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.9,
+            0.15,
+            0.15
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.27,
+            0.045,
+            0.045
+          ],
+          "shininess": 1,
+          "mass": 0.5,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -9.8,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 0.0,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ramp2",
+      "translate": [
+        -74.121,
+        -10.33,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "scale": [
+        153.0,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.95,
+            0.65,
+            0.15
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.285,
+            0.195,
+            0.045
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "HitRamp2",
+      "translate": [
+        3.22,
+        -1.26,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        41
+      ],
+      "scale": [
+        3.34,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.6,
+            0.3,
+            0.75
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.18,
+            0.09,
+            0.225
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "FlatRamp1",
+      "translate": [
+        0.54,
+        0.51,
+        0
+      ],
+      "rotate": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "scale": [
+        2.67,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.25,
+            0.7,
+            0.3
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.075,
+            0.21,
+            0.09
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "Ramp1",
+      "translate": [
+        -117.205,
+        18.949,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -9
+      ],
+      "scale": [
+        235.82,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.2,
+            0.45,
+            0.85
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.06,
+            0.135,
+            0.255
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "Ramp3",
+      "translate": [
+        -76.693,
+        -28.906,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -6
+      ],
+      "scale": [
+        148.0,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.15,
+            0.7,
+            0.7
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.045,
+            0.21,
+            0.21
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "HitRamp3",
+      "translate": [
+        -151.548,
+        -20.097,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -41
+      ],
+      "scale": [
+        3.34,
+        0.08,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.9,
+            0.35,
+            0.6
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "ambient": [
+            0.27,
+            0.105,
+            0.18
+          ],
+          "shininess": 1,
+          "mass": -1.0
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 1",
+      "translate": [
+        -147.304,
+        -15.444,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 97.33,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 1",
+      "translate": [
+        -146.31,
+        -15.549,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 97.64,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 1",
+      "translate": [
+        -145.315,
+        -15.654,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 97.95,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 1",
+      "translate": [
+        -144.32,
+        -15.758,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 98.275,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 2",
+      "translate": [
+        -143.326,
+        -15.863,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 98.6,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 2",
+      "translate": [
+        -142.332,
+        -15.967,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 98.91,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 2",
+      "translate": [
+        -141.337,
+        -16.072,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 99.22,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 2",
+      "translate": [
+        -140.343,
+        -16.176,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 99.54,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 3",
+      "translate": [
+        -139.348,
+        -16.281,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 99.86,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 3",
+      "translate": [
+        -138.353,
+        -16.386,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 100.17,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 3",
+      "translate": [
+        -137.359,
+        -16.49,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 100.48,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 3",
+      "translate": [
+        -136.365,
+        -16.595,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 100.8,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 4",
+      "translate": [
+        -135.37,
+        -16.699,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 101.12,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 4",
+      "translate": [
+        -134.375,
+        -16.803,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 101.43,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 4",
+      "translate": [
+        -133.381,
+        -16.908,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 101.74,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 4",
+      "translate": [
+        -132.387,
+        -17.013,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 102.055,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 5",
+      "translate": [
+        -131.392,
+        -17.117,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 102.37,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 5",
+      "translate": [
+        -130.397,
+        -17.221,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 102.69,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 5",
+      "translate": [
+        -129.403,
+        -17.326,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 103.01,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 5",
+      "translate": [
+        -128.409,
+        -17.431,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 103.32,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 6",
+      "translate": [
+        -127.414,
+        -17.535,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 103.63,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 6",
+      "translate": [
+        -126.419,
+        -17.639,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 103.95,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 6",
+      "translate": [
+        -125.425,
+        -17.744,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 104.27,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 6",
+      "translate": [
+        -124.43,
+        -17.849,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 104.58,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 7",
+      "translate": [
+        -123.436,
+        -17.953,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 104.89,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 7",
+      "translate": [
+        -122.441,
+        -18.057,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 105.2,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 7",
+      "translate": [
+        -121.446,
+        -18.162,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 105.51,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 7",
+      "translate": [
+        -120.451,
+        -18.267,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 105.835,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 8",
+      "translate": [
+        -119.457,
+        -18.371,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 106.16,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 8",
+      "translate": [
+        -118.463,
+        -18.475,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 106.47,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 8",
+      "translate": [
+        -117.468,
+        -18.58,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 106.78,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 8",
+      "translate": [
+        -116.474,
+        -18.684,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 107.1,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 9",
+      "translate": [
+        -115.479,
+        -18.789,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 107.42,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 9",
+      "translate": [
+        -114.484,
+        -18.894,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 107.73,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 9",
+      "translate": [
+        -113.49,
+        -18.998,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 108.04,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 9",
+      "translate": [
+        -112.495,
+        -19.103,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 108.36,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 10",
+      "translate": [
+        -111.501,
+        -19.208,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 108.68,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 10",
+      "translate": [
+        -110.507,
+        -19.312,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 108.99,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 10",
+      "translate": [
+        -109.512,
+        -19.417,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 109.3,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 10",
+      "translate": [
+        -108.517,
+        -19.522,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 109.61,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 11",
+      "translate": [
+        -107.523,
+        -19.626,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 109.92,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 11",
+      "translate": [
+        -106.529,
+        -19.73,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 110.245,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 11",
+      "translate": [
+        -105.534,
+        -19.835,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 110.57,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 11",
+      "translate": [
+        -104.54,
+        -19.94,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 110.88,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 12",
+      "translate": [
+        -103.545,
+        -20.044,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 111.19,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 12",
+      "translate": [
+        -102.55,
+        -20.148,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 111.51,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 12",
+      "translate": [
+        -101.556,
+        -20.253,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 111.83,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 12",
+      "translate": [
+        -100.561,
+        -20.358,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 112.14,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 13",
+      "translate": [
+        -99.567,
+        -20.462,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 112.45,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 13",
+      "translate": [
+        -98.572,
+        -20.566,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 112.77,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 13",
+      "translate": [
+        -97.578,
+        -20.671,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 113.09,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 13",
+      "translate": [
+        -96.584,
+        -20.776,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 113.4,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 14",
+      "translate": [
+        -95.589,
+        -20.88,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 113.71,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 14",
+      "translate": [
+        -94.594,
+        -20.984,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 114.025,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 14",
+      "translate": [
+        -93.6,
+        -21.089,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 114.34,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 14",
+      "translate": [
+        -92.606,
+        -21.194,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 114.66,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 15",
+      "translate": [
+        -91.611,
+        -21.298,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 114.98,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 15",
+      "translate": [
+        -90.617,
+        -21.402,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 115.29,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 15",
+      "translate": [
+        -89.622,
+        -21.507,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 115.6,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 15",
+      "translate": [
+        -88.627,
+        -21.611,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 115.92,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 16",
+      "translate": [
+        -87.633,
+        -21.716,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 116.24,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 16",
+      "translate": [
+        -86.638,
+        -21.821,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 116.55,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 16",
+      "translate": [
+        -85.644,
+        -21.925,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 116.86,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 16",
+      "translate": [
+        -84.65,
+        -22.029,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 117.18,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 17",
+      "translate": [
+        -83.655,
+        -22.134,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 117.5,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 17",
+      "translate": [
+        -82.66,
+        -22.239,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 117.815,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 17",
+      "translate": [
+        -81.666,
+        -22.343,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 118.13,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 17",
+      "translate": [
+        -80.672,
+        -22.447,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 118.44,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 18",
+      "translate": [
+        -79.677,
+        -22.552,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 118.75,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 18",
+      "translate": [
+        -78.683,
+        -22.657,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 119.07,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 18",
+      "translate": [
+        -77.688,
+        -22.761,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 119.39,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 18",
+      "translate": [
+        -76.693,
+        -22.866,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 119.7,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 19",
+      "translate": [
+        -75.698,
+        -22.971,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 120.01,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 19",
+      "translate": [
+        -74.703,
+        -23.075,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 120.33,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 19",
+      "translate": [
+        -73.709,
+        -23.18,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 120.65,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 19",
+      "translate": [
+        -72.715,
+        -23.285,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 120.96,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 20",
+      "translate": [
+        -71.72,
+        -23.389,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 121.27,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 20",
+      "translate": [
+        -70.725,
+        -23.493,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 121.585,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 20",
+      "translate": [
+        -69.731,
+        -23.598,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 121.9,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 20",
+      "translate": [
+        -68.737,
+        -23.703,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 122.22,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 21",
+      "translate": [
+        -67.742,
+        -23.807,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 122.54,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 21",
+      "translate": [
+        -66.748,
+        -23.911,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 122.85,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 21",
+      "translate": [
+        -65.753,
+        -24.016,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 123.16,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 21",
+      "translate": [
+        -64.758,
+        -24.12,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 123.48,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 22",
+      "translate": [
+        -63.764,
+        -24.225,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 123.8,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 22",
+      "translate": [
+        -62.77,
+        -24.33,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 124.11,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 22",
+      "translate": [
+        -61.775,
+        -24.434,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 124.42,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 22",
+      "translate": [
+        -60.781,
+        -24.538,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 124.74,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 23",
+      "translate": [
+        -59.786,
+        -24.643,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 125.06,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 23",
+      "translate": [
+        -58.791,
+        -24.748,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 125.375,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 23",
+      "translate": [
+        -57.797,
+        -24.852,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 125.69,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 23",
+      "translate": [
+        -56.802,
+        -24.956,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 126.0,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 24",
+      "translate": [
+        -55.808,
+        -25.061,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 126.31,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 24",
+      "translate": [
+        -54.814,
+        -25.166,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 126.63,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 24",
+      "translate": [
+        -53.819,
+        -25.27,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 126.95,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 24",
+      "translate": [
+        -52.825,
+        -25.374,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 127.26,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 25",
+      "translate": [
+        -51.83,
+        -25.479,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 127.57,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 25",
+      "translate": [
+        -50.835,
+        -25.584,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 127.89,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 25",
+      "translate": [
+        -49.841,
+        -25.688,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 128.21,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 25",
+      "translate": [
+        -48.846,
+        -25.792,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 128.52,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 26",
+      "translate": [
+        -47.852,
+        -25.897,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 128.83,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 26",
+      "translate": [
+        -46.858,
+        -26.002,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 129.155,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 26",
+      "translate": [
+        -45.863,
+        -26.106,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 129.48,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 26",
+      "translate": [
+        -44.868,
+        -26.211,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 129.79,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 27",
+      "translate": [
+        -43.874,
+        -26.315,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 130.1,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 27",
+      "translate": [
+        -42.88,
+        -26.419,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 130.41,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 27",
+      "translate": [
+        -41.885,
+        -26.524,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 130.72,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 27",
+      "translate": [
+        -40.891,
+        -26.629,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 131.04,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 28",
+      "translate": [
+        -39.896,
+        -26.734,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 131.36,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 28",
+      "translate": [
+        -38.901,
+        -26.839,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 131.67,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 28",
+      "translate": [
+        -37.907,
+        -26.943,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 131.98,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 28",
+      "translate": [
+        -36.912,
+        -27.047,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 132.3,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 29",
+      "translate": [
+        -35.918,
+        -27.152,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 132.62,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 29",
+      "translate": [
+        -34.924,
+        -27.257,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 132.93,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 29",
+      "translate": [
+        -33.929,
+        -27.361,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 133.24,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 29",
+      "translate": [
+        -32.934,
+        -27.465,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 133.565,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 30",
+      "translate": [
+        -31.94,
+        -27.57,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 133.89,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 30",
+      "translate": [
+        -30.945,
+        -27.675,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 134.2,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 30",
+      "translate": [
+        -29.95,
+        -27.779,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 134.51,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 30",
+      "translate": [
+        -28.956,
+        -27.883,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 134.82,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 31",
+      "translate": [
+        -27.961,
+        -27.988,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 135.13,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 31",
+      "translate": [
+        -26.966,
+        -28.093,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 135.45,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 31",
+      "translate": [
+        -25.972,
+        -28.197,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 135.77,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 31",
+      "translate": [
+        -24.977,
+        -28.301,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 136.08,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 32",
+      "translate": [
+        -23.983,
+        -28.406,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 136.39,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 32",
+      "translate": [
+        -22.989,
+        -28.511,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 136.71,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 32",
+      "translate": [
+        -21.994,
+        -28.615,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 137.03,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 32",
+      "translate": [
+        -20.999,
+        -28.72,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 137.345,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 33",
+      "translate": [
+        -20.005,
+        -28.824,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 137.66,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 33",
+      "translate": [
+        -19.011,
+        -28.928,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 137.97,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 33",
+      "translate": [
+        -18.016,
+        -29.033,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 138.28,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 33",
+      "translate": [
+        -17.021,
+        -29.138,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 138.6,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 34",
+      "translate": [
+        -16.027,
+        -29.242,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 138.92,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 34",
+      "translate": [
+        -15.033,
+        -29.346,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 139.23,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 34",
+      "translate": [
+        -14.038,
+        -29.451,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 139.54,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 34",
+      "translate": [
+        -13.043,
+        -29.556,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 139.86,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 35",
+      "translate": [
+        -12.049,
+        -29.66,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 140.18,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 35",
+      "translate": [
+        -11.055,
+        -29.764,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 140.49,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 35",
+      "translate": [
+        -10.06,
+        -29.869,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 140.8,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cylinder 35",
+      "translate": [
+        -9.066,
+        -29.974,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [
+            0.55,
+            0.35,
+            0.9
+          ],
+          "ambient": [
+            0.165,
+            0.105,
+            0.27
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 141.125,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cone 36",
+      "translate": [
+        -8.071,
+        -30.078,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cone",
+          "diffuse": [
+            0.95,
+            0.85,
+            0.2
+          ],
+          "ambient": [
+            0.285,
+            0.255,
+            0.06
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 141.45,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling cube 36",
+      "translate": [
+        -7.076,
+        -30.183,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.3,
+            0.85,
+            0.4
+          ],
+          "ambient": [
+            0.09,
+            0.255,
+            0.12
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 141.76,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Falling sphere 36",
+      "translate": [
+        -6.082,
+        -30.288,
+        -2.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.95,
+            0.5,
+            0.1
+          ],
+          "ambient": [
+            0.285,
+            0.15,
+            0.03
+          ],
+          "specular": [
+            1,
+            1,
+            1
+          ],
+          "shininess": 1,
+          "mass": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -4.9,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 142.07,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lights",
+      "lights": [
+        {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "type": "point",
+          "attenuationCoeff": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "translate": [
+        1,
+        1,
+        2
+      ]
+    }
+  ]
+}
