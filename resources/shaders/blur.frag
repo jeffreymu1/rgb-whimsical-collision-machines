@@ -55,7 +55,10 @@ void main()
         // Get the initial color at this pixel
         vec3 color_sum = texture(color_texture, tex_coord).rgb;
 
-        vec2 velocity = texture(gVelocity, tex_coord).xy * 2;
+        vec2 velocity = texture(gVelocity, tex_coord).xy * 1;
+        float maxLen = 0.03;
+        float len = length(velocity);
+        if (len > maxLen) velocity *= maxLen / len;
 
         int g_numSamples = 32;
          // create velocity step sizes to increment texture coord

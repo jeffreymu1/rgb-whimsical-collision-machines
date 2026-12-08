@@ -379,6 +379,11 @@ void Realtime::uploadMaterialTextures() {
         }
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_LINEAR);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+        // anisotropic filtering to keep textures sharp at shallow angles (especially POV)
+        GLfloat maxAniso = 1.f;
+        glGetFloatv(0x84FF, &maxAniso);// GL_MAX_TEXTURE_MAX_ANISOTROPY_EXT
+        glTexParameterf(GL_TEXTURE_2D, 0x84FE, std::min(16.f, maxAniso));// GL_TEXTURE_MAX_ANISOTROPY_EXT
+        glTexParameterf(GL_TEXTURE_2D, GL_TEXTURE_LOD_BIAS, -1.0f);
         m_textures.emplace(map.filename, texture);
     }
     glBindTexture(GL_TEXTURE_2D, 0);

@@ -76,11 +76,7 @@
             0.15,
             0.15
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
+          "specular": [0.2, 0.2, 0.2],
           "ambient": [
             0.27,
             0.045,
@@ -88,6 +84,10 @@
           ],
           "shininess": 1,
           "mass": 0.5,
+          "textureFile": "resources/textures/marble.jpg",
+          "textureU": 1.0,
+          "textureV": 1.0,
+          "blend": 1.0,
           "forces": [
             {
               "type": "constant",
@@ -134,18 +134,14 @@
             0.65,
             0.15
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.285,
-            0.195,
-            0.045
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 153.0,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -175,18 +171,14 @@
             0.3,
             0.75
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.18,
-            0.09,
-            0.225
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 3.34,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -216,18 +208,14 @@
             0.7,
             0.3
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.075,
-            0.21,
-            0.09
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 2.67,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -257,18 +245,14 @@
             0.45,
             0.85
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.06,
-            0.135,
-            0.255
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 235.82,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -298,18 +282,14 @@
             0.7,
             0.7
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.045,
-            0.21,
-            0.21
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 148.0,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -339,18 +319,14 @@
             0.35,
             0.6
           ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "ambient": [
-            0.27,
-            0.105,
-            0.18
-          ],
+          "specular": [0.2, 0.2, 0.2],
+          "ambient": [0,0,0],
           "shininess": 1,
-          "mass": -1.0
+          "mass": -1.0,
+          "textureFile": "resources/textures/tile.png",
+          "textureU": 3.34,
+          "textureV": 1.0,
+          "blend": 1.0
         }
       ]
     },
@@ -375,9 +351,9 @@
             0.2
           ],
           "ambient": [
-            0.285,
-            0.255,
-            0.06
+            0.34,
+            0.09,
+            0.12
           ],
           "specular": [
             1,
@@ -7805,6 +7781,11 @@
             0,
             0
           ]
+        },
+        {
+          "type": "directional",
+          "color": [1, 1, 1],
+          "direction": [-0.3, -1, -0.4]
         }
       ],
       "translate": [
