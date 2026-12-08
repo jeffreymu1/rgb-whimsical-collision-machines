@@ -82,11 +82,11 @@
             0.2
           ],
           "ambient": [
-            0.27,
+            0.045,
             0.045,
             0.045
           ],
-          "shininess": 1,
+          "shininess": 25,
           "mass": 0.5,
           "textureFile": "resources/textures/marble.jpg",
           "textureU": 1.0,
