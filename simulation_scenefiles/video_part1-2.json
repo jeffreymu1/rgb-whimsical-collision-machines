@@ -76,7 +76,11 @@
             0.15,
             0.15
           ],
-          "specular": [0.2, 0.2, 0.2],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
           "ambient": [
             0.27,
             0.045,
@@ -134,8 +138,16 @@
             0.65,
             0.15
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
@@ -171,8 +183,16 @@
             0.3,
             0.75
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
@@ -208,8 +228,16 @@
             0.7,
             0.3
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
@@ -245,8 +273,16 @@
             0.45,
             0.85
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
@@ -259,8 +295,8 @@
     {
       "name": "Ramp3",
       "translate": [
-        -76.693,
-        -28.906,
+        -107.445,
+        -25.674,
         0
       ],
       "rotate": [
@@ -270,7 +306,7 @@
         -6
       ],
       "scale": [
-        148.0,
+        86.156,
         0.08,
         1
       ],
@@ -282,12 +318,20 @@
             0.7,
             0.7
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
-          "textureU": 148.0,
+          "textureU": 86.156,
           "textureV": 1.0,
           "blend": 1.0
         }
@@ -319,8 +363,16 @@
             0.35,
             0.6
           ],
-          "specular": [0.2, 0.2, 0.2],
-          "ambient": [0,0,0],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0,
+            0,
+            0
+          ],
           "shininess": 1,
           "mass": -1.0,
           "textureFile": "resources/textures/tile.png",
@@ -331,219 +383,11 @@
       ]
     },
     {
-      "name": "Falling cone 1",
+      "name": "Ramp3 spinner cone -z 1",
       "translate": [
-        -147.304,
-        -15.444,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.34,
-            0.09,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 97.33,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 1",
-      "translate": [
-        -146.31,
-        -15.549,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 97.64,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 1",
-      "translate": [
-        -145.315,
-        -15.654,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 97.95,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 1",
-      "translate": [
-        -144.32,
-        -15.758,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 98.275,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 2",
-      "translate": [
-        -143.326,
-        -15.863,
-        -2.0
+        -148.019,
+        -21.118,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -569,13 +413,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                0.85,
+                30.0,
+                7.03
+              ],
+              "pos(t)": [
+                -0.035,
+                -0.378,
+                0.167
+              ],
+              "t": 99.17284,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -583,7 +442,7 @@
                 0.0,
                 0.0
               ],
-              "t": 98.6,
+              "t": 99.92284,
               "isField": true
             }
           ]
@@ -591,11 +450,11 @@
       ]
     },
     {
-      "name": "Falling cube 2",
+      "name": "Ramp3 spinner cube -z 2",
       "translate": [
-        -142.332,
-        -15.967,
-        -2.0
+        -145.781,
+        -21.354,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -621,13 +480,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                1.55,
+                30.0,
+                -1.15
+              ],
+              "pos(t)": [
+                0.025,
+                -0.321,
+                -0.175
+              ],
+              "t": 99.68938,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -635,7 +509,7 @@
                 0.0,
                 0.0
               ],
-              "t": 98.91,
+              "t": 100.43938,
               "isField": true
             }
           ]
@@ -643,11 +517,11 @@
       ]
     },
     {
-      "name": "Falling sphere 2",
+      "name": "Ramp3 spinner sphere -z 3",
       "translate": [
-        -141.337,
-        -16.072,
-        -2.0
+        -143.544,
+        -21.589,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -673,13 +547,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.5,
+                30.0,
+                1.47
+              ],
+              "pos(t)": [
+                -0.11,
+                -0.227,
+                0.186
+              ],
+              "t": 100.21426,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -687,7 +576,7 @@
                 0.0,
                 0.0
               ],
-              "t": 99.22,
+              "t": 100.96426,
               "isField": true
             }
           ]
@@ -695,11 +584,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 2",
+      "name": "Ramp3 spinner cylinder -z 4",
       "translate": [
-        -140.343,
-        -16.176,
-        -2.0
+        -141.306,
+        -21.824,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -725,13 +614,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                3.04,
+                30.0,
+                0.21
+              ],
+              "pos(t)": [
+                0.322,
+                0.147,
+                0.162
+              ],
+              "t": 100.75579,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -739,7 +643,7 @@
                 0.0,
                 0.0
               ],
-              "t": 99.54,
+              "t": 101.50579,
               "isField": true
             }
           ]
@@ -747,11 +651,11 @@
       ]
     },
     {
-      "name": "Falling cone 3",
+      "name": "Ramp3 spinner cone -z 5",
       "translate": [
-        -139.348,
-        -16.281,
-        -2.0
+        -139.068,
+        -22.059,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -777,13 +681,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.61,
+                30.0,
+                -1.43
+              ],
+              "pos(t)": [
+                0.191,
+                -0.058,
+                0.398
+              ],
+              "t": 101.30566,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -791,7 +710,7 @@
                 0.0,
                 0.0
               ],
-              "t": 99.86,
+              "t": 102.05566,
               "isField": true
             }
           ]
@@ -799,11 +718,11 @@
       ]
     },
     {
-      "name": "Falling cube 3",
+      "name": "Ramp3 spinner cube -z 6",
       "translate": [
-        -138.353,
-        -16.386,
-        -2.0
+        -136.831,
+        -22.294,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -829,13 +748,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.05,
+                30.0,
+                6.96
+              ],
+              "pos(t)": [
+                0.234,
+                -0.089,
+                0.192
+              ],
+              "t": 101.86385,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -843,7 +777,7 @@
                 0.0,
                 0.0
               ],
-              "t": 100.17,
+              "t": 102.61385,
               "isField": true
             }
           ]
@@ -851,11 +785,11 @@
       ]
     },
     {
-      "name": "Falling sphere 3",
+      "name": "Ramp3 spinner sphere -z 7",
       "translate": [
-        -137.359,
-        -16.49,
-        -2.0
+        -134.593,
+        -22.529,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -881,13 +815,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -4.99,
+                30.0,
+                -1.12
+              ],
+              "pos(t)": [
+                -0.055,
+                0.094,
+                0.324
+              ],
+              "t": 102.43038,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -895,7 +844,7 @@
                 0.0,
                 0.0
               ],
-              "t": 100.48,
+              "t": 103.18038,
               "isField": true
             }
           ]
@@ -903,11 +852,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 3",
+      "name": "Ramp3 spinner cylinder -z 8",
       "translate": [
-        -136.365,
-        -16.595,
-        -2.0
+        -132.355,
+        -22.765,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -933,13 +882,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.64,
+                30.0,
+                7.24
+              ],
+              "pos(t)": [
+                0.043,
+                0.417,
+                -0.102
+              ],
+              "t": 103.01357,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -947,7 +911,7 @@
                 0.0,
                 0.0
               ],
-              "t": 100.8,
+              "t": 103.76357,
               "isField": true
             }
           ]
@@ -955,11 +919,11 @@
       ]
     },
     {
-      "name": "Falling cone 4",
+      "name": "Ramp3 spinner cone -z 9",
       "translate": [
-        -135.37,
-        -16.699,
-        -2.0
+        -130.118,
+        -23.0,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -985,13 +949,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                0.09,
+                30.0,
+                4.39
+              ],
+              "pos(t)": [
+                0.267,
+                0.396,
+                -0.183
+              ],
+              "t": 103.60509,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -999,7 +978,7 @@
                 0.0,
                 0.0
               ],
-              "t": 101.12,
+              "t": 104.35509,
               "isField": true
             }
           ]
@@ -1007,11 +986,11 @@
       ]
     },
     {
-      "name": "Falling cube 4",
+      "name": "Ramp3 spinner cube -z 10",
       "translate": [
-        -134.375,
-        -16.803,
-        -2.0
+        -127.88,
+        -23.235,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1037,13 +1016,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -5.89,
+                30.0,
+                -0.89
+              ],
+              "pos(t)": [
+                0.384,
+                0.182,
+                -0.449
+              ],
+              "t": 104.21328,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1051,7 +1045,7 @@
                 0.0,
                 0.0
               ],
-              "t": 101.43,
+              "t": 104.96328,
               "isField": true
             }
           ]
@@ -1059,11 +1053,11 @@
       ]
     },
     {
-      "name": "Falling sphere 4",
+      "name": "Ramp3 spinner sphere -z 11",
       "translate": [
-        -133.381,
-        -16.908,
-        -2.0
+        -125.642,
+        -23.47,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1089,13 +1083,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.91,
+                30.0,
+                -5.55
+              ],
+              "pos(t)": [
+                -0.127,
+                0.134,
+                0.034
+              ],
+              "t": 104.83813,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1103,7 +1112,7 @@
                 0.0,
                 0.0
               ],
-              "t": 101.74,
+              "t": 105.58813,
               "isField": true
             }
           ]
@@ -1111,11 +1120,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 4",
+      "name": "Ramp3 spinner cylinder -z 12",
       "translate": [
-        -132.387,
-        -17.013,
-        -2.0
+        -123.405,
+        -23.705,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1141,13 +1150,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                1.65,
+                30.0,
+                2.52
+              ],
+              "pos(t)": [
+                0.376,
+                -0.301,
+                0.432
+              ],
+              "t": 105.47964,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1155,7 +1179,7 @@
                 0.0,
                 0.0
               ],
-              "t": 102.055,
+              "t": 106.22964,
               "isField": true
             }
           ]
@@ -1163,11 +1187,11 @@
       ]
     },
     {
-      "name": "Falling cone 5",
+      "name": "Ramp3 spinner cone -z 13",
       "translate": [
-        -131.392,
-        -17.117,
-        -2.0
+        -121.167,
+        -23.941,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1193,13 +1217,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                7.16,
+                30.0,
+                -0.09
+              ],
+              "pos(t)": [
+                -0.249,
+                -0.256,
+                0.286
+              ],
+              "t": 106.13781,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1207,7 +1246,7 @@
                 0.0,
                 0.0
               ],
-              "t": 102.37,
+              "t": 106.88781,
               "isField": true
             }
           ]
@@ -1215,11 +1254,11 @@
       ]
     },
     {
-      "name": "Falling cube 5",
+      "name": "Ramp3 spinner cube -z 14",
       "translate": [
-        -130.397,
-        -17.221,
-        -2.0
+        -118.929,
+        -24.176,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1245,13 +1284,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                2.33,
+                30.0,
+                -4.0
+              ],
+              "pos(t)": [
+                -0.339,
+                -0.296,
+                -0.115
+              ],
+              "t": 106.81264,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1259,7 +1313,7 @@
                 0.0,
                 0.0
               ],
-              "t": 102.69,
+              "t": 107.56264,
               "isField": true
             }
           ]
@@ -1267,11 +1321,11 @@
       ]
     },
     {
-      "name": "Falling sphere 5",
+      "name": "Ramp3 spinner sphere -z 15",
       "translate": [
-        -129.403,
-        -17.326,
-        -2.0
+        -116.691,
+        -24.411,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1297,13 +1351,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.79,
+                30.0,
+                -5.51
+              ],
+              "pos(t)": [
+                0.393,
+                -0.065,
+                -0.226
+              ],
+              "t": 107.51247,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1311,7 +1380,7 @@
                 0.0,
                 0.0
               ],
-              "t": 103.01,
+              "t": 108.26247,
               "isField": true
             }
           ]
@@ -1319,11 +1388,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 5",
+      "name": "Ramp3 spinner cylinder -z 16",
       "translate": [
-        -128.409,
-        -17.431,
-        -2.0
+        -114.454,
+        -24.646,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1349,13 +1418,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.07,
+                30.0,
+                -2.06
+              ],
+              "pos(t)": [
+                0.013,
+                -0.479,
+                -0.187
+              ],
+              "t": 108.22897,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1363,7 +1447,7 @@
                 0.0,
                 0.0
               ],
-              "t": 103.32,
+              "t": 108.97897,
               "isField": true
             }
           ]
@@ -1371,11 +1455,11 @@
       ]
     },
     {
-      "name": "Falling cone 6",
+      "name": "Ramp3 spinner cone -z 17",
       "translate": [
-        -127.414,
-        -17.535,
-        -2.0
+        -112.216,
+        -24.881,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1401,13 +1485,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.86,
+                30.0,
+                -5.52
+              ],
+              "pos(t)": [
+                -0.298,
+                -0.424,
+                0.275
+              ],
+              "t": 108.97045,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1415,7 +1514,7 @@
                 0.0,
                 0.0
               ],
-              "t": 103.63,
+              "t": 109.72045,
               "isField": true
             }
           ]
@@ -1423,11 +1522,11 @@
       ]
     },
     {
-      "name": "Falling cube 6",
+      "name": "Ramp3 spinner cube -z 18",
       "translate": [
-        -126.419,
-        -17.639,
-        -2.0
+        -109.978,
+        -25.117,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1453,13 +1552,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.92,
+                30.0,
+                2.46
+              ],
+              "pos(t)": [
+                -0.49,
+                -0.171,
+                0.273
+              ],
+              "t": 109.74526,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1467,7 +1581,7 @@
                 0.0,
                 0.0
               ],
-              "t": 103.95,
+              "t": 110.49526,
               "isField": true
             }
           ]
@@ -1475,11 +1589,11 @@
       ]
     },
     {
-      "name": "Falling sphere 6",
+      "name": "Ramp3 spinner sphere -z 19",
       "translate": [
-        -125.425,
-        -17.744,
-        -2.0
+        -107.741,
+        -25.352,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1505,13 +1619,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.64,
+                30.0,
+                -4.21
+              ],
+              "pos(t)": [
+                0.269,
+                -0.03,
+                0.033
+              ],
+              "t": 110.53674,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1519,7 +1648,7 @@
                 0.0,
                 0.0
               ],
-              "t": 104.27,
+              "t": 111.28674,
               "isField": true
             }
           ]
@@ -1527,11 +1656,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 6",
+      "name": "Ramp3 spinner cylinder -z 20",
       "translate": [
-        -124.43,
-        -17.849,
-        -2.0
+        -105.503,
+        -25.587,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1557,13 +1686,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.62,
+                30.0,
+                -0.22
+              ],
+              "pos(t)": [
+                -0.261,
+                -0.34,
+                0.392
+              ],
+              "t": 111.32821,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1571,7 +1715,7 @@
                 0.0,
                 0.0
               ],
-              "t": 104.58,
+              "t": 112.07821,
               "isField": true
             }
           ]
@@ -1579,11 +1723,11 @@
       ]
     },
     {
-      "name": "Falling cone 7",
+      "name": "Ramp3 spinner cone -z 21",
       "translate": [
-        -123.436,
-        -17.953,
-        -2.0
+        -103.265,
+        -25.822,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1609,13 +1753,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.63,
+                30.0,
+                -1.41
+              ],
+              "pos(t)": [
+                -0.352,
+                0.195,
+                -0.34
+              ],
+              "t": 112.11968,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1623,7 +1782,7 @@
                 0.0,
                 0.0
               ],
-              "t": 104.89,
+              "t": 112.86968,
               "isField": true
             }
           ]
@@ -1631,11 +1790,11 @@
       ]
     },
     {
-      "name": "Falling cube 7",
+      "name": "Ramp3 spinner cube -z 22",
       "translate": [
-        -122.441,
-        -18.057,
-        -2.0
+        -101.028,
+        -26.057,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1661,13 +1820,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.89,
+                30.0,
+                7.45
+              ],
+              "pos(t)": [
+                0.492,
+                0.08,
+                0.467
+              ],
+              "t": 112.89449,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1675,7 +1849,7 @@
                 0.0,
                 0.0
               ],
-              "t": 105.2,
+              "t": 113.64449,
               "isField": true
             }
           ]
@@ -1683,11 +1857,11 @@
       ]
     },
     {
-      "name": "Falling sphere 7",
+      "name": "Ramp3 spinner sphere -z 23",
       "translate": [
-        -121.446,
-        -18.162,
-        -2.0
+        -98.79,
+        -26.293,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1713,13 +1887,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                7.02,
+                30.0,
+                -4.78
+              ],
+              "pos(t)": [
+                0.041,
+                0.106,
+                0.2
+              ],
+              "t": 113.67764,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1727,7 +1916,7 @@
                 0.0,
                 0.0
               ],
-              "t": 105.51,
+              "t": 114.42764,
               "isField": true
             }
           ]
@@ -1735,11 +1924,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 7",
+      "name": "Ramp3 spinner cylinder -z 24",
       "translate": [
-        -120.451,
-        -18.267,
-        -2.0
+        -96.552,
+        -26.528,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1765,13 +1954,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -7.33,
+                30.0,
+                -6.0
+              ],
+              "pos(t)": [
+                -0.022,
+                0.285,
+                0.436
+              ],
+              "t": 114.44411,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1779,7 +1983,7 @@
                 0.0,
                 0.0
               ],
-              "t": 105.835,
+              "t": 115.19411,
               "isField": true
             }
           ]
@@ -1787,11 +1991,11 @@
       ]
     },
     {
-      "name": "Falling cone 8",
+      "name": "Ramp3 spinner cone -z 25",
       "translate": [
-        -119.457,
-        -18.371,
-        -2.0
+        -94.315,
+        -26.763,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1817,13 +2021,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                0.6,
+                30.0,
+                4.22
+              ],
+              "pos(t)": [
+                -0.451,
+                0.482,
+                0.093
+              ],
+              "t": 115.21059,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1831,7 +2050,7 @@
                 0.0,
                 0.0
               ],
-              "t": 106.16,
+              "t": 115.96059,
               "isField": true
             }
           ]
@@ -1839,11 +2058,11 @@
       ]
     },
     {
-      "name": "Falling cube 8",
+      "name": "Ramp3 spinner cube -z 26",
       "translate": [
-        -118.463,
-        -18.475,
-        -2.0
+        -92.077,
+        -26.998,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1869,13 +2088,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.0,
+                30.0,
+                3.89
+              ],
+              "pos(t)": [
+                -0.471,
+                -0.204,
+                -0.489
+              ],
+              "t": 115.97707,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1883,7 +2117,7 @@
                 0.0,
                 0.0
               ],
-              "t": 106.47,
+              "t": 116.72707,
               "isField": true
             }
           ]
@@ -1891,11 +2125,11 @@
       ]
     },
     {
-      "name": "Falling sphere 8",
+      "name": "Ramp3 spinner sphere -z 27",
       "translate": [
-        -117.468,
-        -18.58,
-        -2.0
+        -89.839,
+        -27.233,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1921,13 +2155,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -5.52,
+                30.0,
+                -1.34
+              ],
+              "pos(t)": [
+                0.094,
+                0.044,
+                0.283
+              ],
+              "t": 116.73522,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1935,7 +2184,7 @@
                 0.0,
                 0.0
               ],
-              "t": 106.78,
+              "t": 117.48522,
               "isField": true
             }
           ]
@@ -1943,11 +2192,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 8",
+      "name": "Ramp3 spinner cylinder -z 28",
       "translate": [
-        -116.474,
-        -18.684,
-        -2.0
+        -87.602,
+        -27.468,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -1973,13 +2222,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.69,
+                30.0,
+                -4.41
+              ],
+              "pos(t)": [
+                -0.014,
+                0.204,
+                -0.244
+              ],
+              "t": 117.48504,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -1987,7 +2251,7 @@
                 0.0,
                 0.0
               ],
-              "t": 107.1,
+              "t": 118.23504,
               "isField": true
             }
           ]
@@ -1995,11 +2259,11 @@
       ]
     },
     {
-      "name": "Falling cone 9",
+      "name": "Ramp3 spinner cone -z 29",
       "translate": [
-        -115.479,
-        -18.789,
-        -2.0
+        -85.364,
+        -27.704,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2025,13 +2289,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.76,
+                30.0,
+                2.06
+              ],
+              "pos(t)": [
+                0.112,
+                -0.281,
+                0.477
+              ],
+              "t": 118.23486,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2039,7 +2318,7 @@
                 0.0,
                 0.0
               ],
-              "t": 107.42,
+              "t": 118.98486,
               "isField": true
             }
           ]
@@ -2047,11 +2326,11 @@
       ]
     },
     {
-      "name": "Falling cube 9",
+      "name": "Ramp3 spinner cube -z 30",
       "translate": [
-        -114.484,
-        -18.894,
-        -2.0
+        -83.126,
+        -27.939,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2077,13 +2356,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.37,
+                30.0,
+                -7.25
+              ],
+              "pos(t)": [
+                0.337,
+                0.104,
+                -0.288
+              ],
+              "t": 118.97634,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2091,7 +2385,7 @@
                 0.0,
                 0.0
               ],
-              "t": 107.73,
+              "t": 119.72634,
               "isField": true
             }
           ]
@@ -2099,11 +2393,11 @@
       ]
     },
     {
-      "name": "Falling sphere 9",
+      "name": "Ramp3 spinner sphere -z 31",
       "translate": [
-        -113.49,
-        -18.998,
-        -2.0
+        -80.889,
+        -28.174,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2129,13 +2423,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                0.65,
+                30.0,
+                0.95
+              ],
+              "pos(t)": [
+                0.039,
+                0.182,
+                -0.207
+              ],
+              "t": 119.71783,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2143,7 +2452,7 @@
                 0.0,
                 0.0
               ],
-              "t": 108.04,
+              "t": 120.46783,
               "isField": true
             }
           ]
@@ -2151,11 +2460,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 9",
+      "name": "Ramp3 spinner cylinder -z 32",
       "translate": [
-        -112.495,
-        -19.103,
-        -2.0
+        -78.651,
+        -28.409,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2181,13 +2490,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.84,
+                30.0,
+                6.8
+              ],
+              "pos(t)": [
+                0.361,
+                0.17,
+                0.341
+              ],
+              "t": 120.45931,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2195,7 +2519,7 @@
                 0.0,
                 0.0
               ],
-              "t": 108.36,
+              "t": 121.20931,
               "isField": true
             }
           ]
@@ -2203,11 +2527,11 @@
       ]
     },
     {
-      "name": "Falling cone 10",
+      "name": "Ramp3 spinner cone -z 33",
       "translate": [
-        -111.501,
-        -19.208,
-        -2.0
+        -76.413,
+        -28.644,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2233,13 +2557,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                3.59,
+                30.0,
+                3.92
+              ],
+              "pos(t)": [
+                0.254,
+                0.282,
+                0.394
+              ],
+              "t": 121.19247,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2247,7 +2586,7 @@
                 0.0,
                 0.0
               ],
-              "t": 108.68,
+              "t": 121.94247,
               "isField": true
             }
           ]
@@ -2255,11 +2594,11 @@
       ]
     },
     {
-      "name": "Falling cube 10",
+      "name": "Ramp3 spinner cube -z 34",
       "translate": [
-        -110.507,
-        -19.312,
-        -2.0
+        -74.176,
+        -28.88,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2285,13 +2624,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                3.17,
+                30.0,
+                -5.09
+              ],
+              "pos(t)": [
+                -0.354,
+                -0.292,
+                0.02
+              ],
+              "t": 121.91729,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2299,7 +2653,7 @@
                 0.0,
                 0.0
               ],
-              "t": 108.99,
+              "t": 122.66729,
               "isField": true
             }
           ]
@@ -2307,11 +2661,11 @@
       ]
     },
     {
-      "name": "Falling sphere 10",
+      "name": "Ramp3 spinner sphere -z 35",
       "translate": [
-        -109.512,
-        -19.417,
-        -2.0
+        -71.938,
+        -29.115,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2337,13 +2691,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.78,
+                30.0,
+                -2.44
+              ],
+              "pos(t)": [
+                -0.431,
+                0.451,
+                0.297
+              ],
+              "t": 122.64211,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2351,7 +2720,7 @@
                 0.0,
                 0.0
               ],
-              "t": 109.3,
+              "t": 123.39211,
               "isField": true
             }
           ]
@@ -2359,11 +2728,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 10",
+      "name": "Ramp3 spinner cylinder -z 36",
       "translate": [
-        -108.517,
-        -19.522,
-        -2.0
+        -69.7,
+        -29.35,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2389,13 +2758,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.3,
+                30.0,
+                3.33
+              ],
+              "pos(t)": [
+                0.012,
+                0.291,
+                -0.373
+              ],
+              "t": 123.36694,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2403,7 +2787,7 @@
                 0.0,
                 0.0
               ],
-              "t": 109.61,
+              "t": 124.11694,
               "isField": true
             }
           ]
@@ -2411,11 +2795,11 @@
       ]
     },
     {
-      "name": "Falling cone 11",
+      "name": "Ramp3 spinner cone -z 37",
       "translate": [
-        -107.523,
-        -19.626,
-        -2.0
+        -67.463,
+        -29.585,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2441,13 +2825,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.58,
+                30.0,
+                2.85
+              ],
+              "pos(t)": [
+                0.077,
+                0.095,
+                0.325
+              ],
+              "t": 124.08343,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2455,7 +2854,7 @@
                 0.0,
                 0.0
               ],
-              "t": 109.92,
+              "t": 124.83343,
               "isField": true
             }
           ]
@@ -2463,11 +2862,11 @@
       ]
     },
     {
-      "name": "Falling cube 11",
+      "name": "Ramp3 spinner cube -z 38",
       "translate": [
-        -106.529,
-        -19.73,
-        -2.0
+        -65.225,
+        -29.82,
+        -1.2
       ],
       "scale": [
         0.5,
@@ -2493,13 +2892,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.16,
+                30.0,
+                -4.56
+              ],
+              "pos(t)": [
+                -0.251,
+                -0.253,
+                0.497
+              ],
+              "t": 124.79159,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2507,7 +2921,7 @@
                 0.0,
                 0.0
               ],
-              "t": 110.245,
+              "t": 125.54159,
               "isField": true
             }
           ]
@@ -2515,11 +2929,11 @@
       ]
     },
     {
-      "name": "Falling sphere 11",
+      "name": "Ramp3 spinner sphere +z 1",
       "translate": [
-        -105.534,
-        -19.835,
-        -2.0
+        -148.019,
+        -21.118,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2545,13 +2959,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                3.45,
+                30.0,
+                -5.33
+              ],
+              "pos(t)": [
+                -0.077,
+                -0.01,
+                -0.307
+              ],
+              "t": 99.17284,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2559,7 +2988,7 @@
                 0.0,
                 0.0
               ],
-              "t": 110.57,
+              "t": 99.92284,
               "isField": true
             }
           ]
@@ -2567,11 +2996,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 11",
+      "name": "Ramp3 spinner cylinder +z 2",
       "translate": [
-        -104.54,
-        -19.94,
-        -2.0
+        -145.781,
+        -21.354,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2597,13 +3026,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -4.01,
+                30.0,
+                -1.08
+              ],
+              "pos(t)": [
+                0.052,
+                0.247,
+                0.063
+              ],
+              "t": 99.68938,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2611,7 +3055,7 @@
                 0.0,
                 0.0
               ],
-              "t": 110.88,
+              "t": 100.43938,
               "isField": true
             }
           ]
@@ -2619,11 +3063,11 @@
       ]
     },
     {
-      "name": "Falling cone 12",
+      "name": "Ramp3 spinner cone +z 3",
       "translate": [
-        -103.545,
-        -20.044,
-        -2.0
+        -143.544,
+        -21.589,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2649,13 +3093,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.53,
+                30.0,
+                2.62
+              ],
+              "pos(t)": [
+                -0.233,
+                0.215,
+                0.296
+              ],
+              "t": 100.21426,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2663,7 +3122,7 @@
                 0.0,
                 0.0
               ],
-              "t": 111.19,
+              "t": 100.96426,
               "isField": true
             }
           ]
@@ -2671,11 +3130,11 @@
       ]
     },
     {
-      "name": "Falling cube 12",
+      "name": "Ramp3 spinner cube +z 4",
       "translate": [
-        -102.55,
-        -20.148,
-        -2.0
+        -141.306,
+        -21.824,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2701,13 +3160,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.23,
+                30.0,
+                1.5
+              ],
+              "pos(t)": [
+                0.232,
+                -0.003,
+                0.285
+              ],
+              "t": 100.75579,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2715,7 +3189,7 @@
                 0.0,
                 0.0
               ],
-              "t": 111.51,
+              "t": 101.50579,
               "isField": true
             }
           ]
@@ -2723,11 +3197,11 @@
       ]
     },
     {
-      "name": "Falling sphere 12",
+      "name": "Ramp3 spinner sphere +z 5",
       "translate": [
-        -101.556,
-        -20.253,
-        -2.0
+        -139.068,
+        -22.059,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2753,13 +3227,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -7.45,
+                30.0,
+                0.8
+              ],
+              "pos(t)": [
+                0.472,
+                0.303,
+                0.125
+              ],
+              "t": 101.30566,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2767,7 +3256,7 @@
                 0.0,
                 0.0
               ],
-              "t": 111.83,
+              "t": 102.05566,
               "isField": true
             }
           ]
@@ -2775,11 +3264,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 12",
+      "name": "Ramp3 spinner cylinder +z 6",
       "translate": [
-        -100.561,
-        -20.358,
-        -2.0
+        -136.831,
+        -22.294,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2805,13 +3294,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -4.53,
+                30.0,
+                -3.37
+              ],
+              "pos(t)": [
+                0.473,
+                -0.014,
+                -0.281
+              ],
+              "t": 101.86385,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2819,7 +3323,7 @@
                 0.0,
                 0.0
               ],
-              "t": 112.14,
+              "t": 102.61385,
               "isField": true
             }
           ]
@@ -2827,11 +3331,11 @@
       ]
     },
     {
-      "name": "Falling cone 13",
+      "name": "Ramp3 spinner cone +z 7",
       "translate": [
-        -99.567,
-        -20.462,
-        -2.0
+        -134.593,
+        -22.529,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2857,13 +3361,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                7.93,
+                30.0,
+                -4.91
+              ],
+              "pos(t)": [
+                -0.031,
+                -0.182,
+                -0.159
+              ],
+              "t": 102.43038,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2871,7 +3390,7 @@
                 0.0,
                 0.0
               ],
-              "t": 112.45,
+              "t": 103.18038,
               "isField": true
             }
           ]
@@ -2879,11 +3398,11 @@
       ]
     },
     {
-      "name": "Falling cube 13",
+      "name": "Ramp3 spinner cube +z 8",
       "translate": [
-        -98.572,
-        -20.566,
-        -2.0
+        -132.355,
+        -22.765,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2909,13 +3428,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                7.18,
+                30.0,
+                -5.78
+              ],
+              "pos(t)": [
+                -0.3,
+                0.486,
+                0.489
+              ],
+              "t": 103.01357,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2923,7 +3457,7 @@
                 0.0,
                 0.0
               ],
-              "t": 112.77,
+              "t": 103.76357,
               "isField": true
             }
           ]
@@ -2931,11 +3465,11 @@
       ]
     },
     {
-      "name": "Falling sphere 13",
+      "name": "Ramp3 spinner sphere +z 9",
       "translate": [
-        -97.578,
-        -20.671,
-        -2.0
+        -130.118,
+        -23.0,
+        1.2
       ],
       "scale": [
         0.5,
@@ -2961,13 +3495,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.98,
+                30.0,
+                7.81
+              ],
+              "pos(t)": [
+                -0.395,
+                -0.473,
+                0.495
+              ],
+              "t": 103.60509,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -2975,7 +3524,7 @@
                 0.0,
                 0.0
               ],
-              "t": 113.09,
+              "t": 104.35509,
               "isField": true
             }
           ]
@@ -2983,11 +3532,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 13",
+      "name": "Ramp3 spinner cylinder +z 10",
       "translate": [
-        -96.584,
-        -20.776,
-        -2.0
+        -127.88,
+        -23.235,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3013,13 +3562,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -1.5,
+                30.0,
+                -5.68
+              ],
+              "pos(t)": [
+                -0.15,
+                -0.427,
+                0.094
+              ],
+              "t": 104.21328,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3027,7 +3591,7 @@
                 0.0,
                 0.0
               ],
-              "t": 113.4,
+              "t": 104.96328,
               "isField": true
             }
           ]
@@ -3035,11 +3599,11 @@
       ]
     },
     {
-      "name": "Falling cone 14",
+      "name": "Ramp3 spinner cone +z 11",
       "translate": [
-        -95.589,
-        -20.88,
-        -2.0
+        -125.642,
+        -23.47,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3065,13 +3629,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                2.68,
+                30.0,
+                1.71
+              ],
+              "pos(t)": [
+                0.275,
+                -0.32,
+                -0.327
+              ],
+              "t": 104.83813,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3079,7 +3658,7 @@
                 0.0,
                 0.0
               ],
-              "t": 113.71,
+              "t": 105.58813,
               "isField": true
             }
           ]
@@ -3087,11 +3666,11 @@
       ]
     },
     {
-      "name": "Falling cube 14",
+      "name": "Ramp3 spinner cube +z 12",
       "translate": [
-        -94.594,
-        -20.984,
-        -2.0
+        -123.405,
+        -23.705,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3117,13 +3696,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.97,
+                30.0,
+                4.47
+              ],
+              "pos(t)": [
+                -0.212,
+                0.028,
+                -0.446
+              ],
+              "t": 105.47964,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3131,7 +3725,7 @@
                 0.0,
                 0.0
               ],
-              "t": 114.025,
+              "t": 106.22964,
               "isField": true
             }
           ]
@@ -3139,11 +3733,11 @@
       ]
     },
     {
-      "name": "Falling sphere 14",
+      "name": "Ramp3 spinner sphere +z 13",
       "translate": [
-        -93.6,
-        -21.089,
-        -2.0
+        -121.167,
+        -23.941,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3169,13 +3763,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.16,
+                30.0,
+                5.78
+              ],
+              "pos(t)": [
+                0.429,
+                0.069,
+                0.257
+              ],
+              "t": 106.13781,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3183,7 +3792,7 @@
                 0.0,
                 0.0
               ],
-              "t": 114.34,
+              "t": 106.88781,
               "isField": true
             }
           ]
@@ -3191,11 +3800,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 14",
+      "name": "Ramp3 spinner cylinder +z 14",
       "translate": [
-        -92.606,
-        -21.194,
-        -2.0
+        -118.929,
+        -24.176,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3221,13 +3830,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.03,
+                30.0,
+                -5.5
+              ],
+              "pos(t)": [
+                0.233,
+                0.494,
+                0.01
+              ],
+              "t": 106.81264,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3235,7 +3859,7 @@
                 0.0,
                 0.0
               ],
-              "t": 114.66,
+              "t": 107.56264,
               "isField": true
             }
           ]
@@ -3243,11 +3867,11 @@
       ]
     },
     {
-      "name": "Falling cone 15",
+      "name": "Ramp3 spinner cone +z 15",
       "translate": [
-        -91.611,
-        -21.298,
-        -2.0
+        -116.691,
+        -24.411,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3273,13 +3897,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                6.95,
+                30.0,
+                2.84
+              ],
+              "pos(t)": [
+                0.001,
+                0.408,
+                -0.427
+              ],
+              "t": 107.51247,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3287,7 +3926,7 @@
                 0.0,
                 0.0
               ],
-              "t": 114.98,
+              "t": 108.26247,
               "isField": true
             }
           ]
@@ -3295,11 +3934,11 @@
       ]
     },
     {
-      "name": "Falling cube 15",
+      "name": "Ramp3 spinner cube +z 16",
       "translate": [
-        -90.617,
-        -21.402,
-        -2.0
+        -114.454,
+        -24.646,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3325,13 +3964,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                1.46,
+                30.0,
+                1.27
+              ],
+              "pos(t)": [
+                0.448,
+                0.088,
+                -0.095
+              ],
+              "t": 108.22897,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3339,7 +3993,7 @@
                 0.0,
                 0.0
               ],
-              "t": 115.29,
+              "t": 108.97897,
               "isField": true
             }
           ]
@@ -3347,11 +4001,11 @@
       ]
     },
     {
-      "name": "Falling sphere 15",
+      "name": "Ramp3 spinner sphere +z 17",
       "translate": [
-        -89.622,
-        -21.507,
-        -2.0
+        -112.216,
+        -24.881,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3377,13 +4031,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -5.3,
+                30.0,
+                1.02
+              ],
+              "pos(t)": [
+                0.044,
+                -0.032,
+                -0.491
+              ],
+              "t": 108.97045,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3391,7 +4060,7 @@
                 0.0,
                 0.0
               ],
-              "t": 115.6,
+              "t": 109.72045,
               "isField": true
             }
           ]
@@ -3399,11 +4068,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 15",
+      "name": "Ramp3 spinner cylinder +z 18",
       "translate": [
-        -88.627,
-        -21.611,
-        -2.0
+        -109.978,
+        -25.117,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3429,13 +4098,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                4.18,
+                30.0,
+                2.99
+              ],
+              "pos(t)": [
+                -0.011,
+                -0.285,
+                -0.039
+              ],
+              "t": 109.74526,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3443,7 +4127,7 @@
                 0.0,
                 0.0
               ],
-              "t": 115.92,
+              "t": 110.49526,
               "isField": true
             }
           ]
@@ -3451,11 +4135,11 @@
       ]
     },
     {
-      "name": "Falling cone 16",
+      "name": "Ramp3 spinner cone +z 19",
       "translate": [
-        -87.633,
-        -21.716,
-        -2.0
+        -107.741,
+        -25.352,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3481,13 +4165,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.16,
+                30.0,
+                3.07
+              ],
+              "pos(t)": [
+                0.099,
+                -0.472,
+                -0.483
+              ],
+              "t": 110.53674,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3495,7 +4194,7 @@
                 0.0,
                 0.0
               ],
-              "t": 116.24,
+              "t": 111.28674,
               "isField": true
             }
           ]
@@ -3503,11 +4202,11 @@
       ]
     },
     {
-      "name": "Falling cube 16",
+      "name": "Ramp3 spinner cube +z 20",
       "translate": [
-        -86.638,
-        -21.821,
-        -2.0
+        -105.503,
+        -25.587,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3533,13 +4232,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -6.56,
+                30.0,
+                0.96
+              ],
+              "pos(t)": [
+                0.46,
+                0.001,
+                -0.27
+              ],
+              "t": 111.32821,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3547,7 +4261,7 @@
                 0.0,
                 0.0
               ],
-              "t": 116.55,
+              "t": 112.07821,
               "isField": true
             }
           ]
@@ -3555,11 +4269,11 @@
       ]
     },
     {
-      "name": "Falling sphere 16",
+      "name": "Ramp3 spinner sphere +z 21",
       "translate": [
-        -85.644,
-        -21.925,
-        -2.0
+        -103.265,
+        -25.822,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3585,13 +4299,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.69,
+                30.0,
+                -0.32
+              ],
+              "pos(t)": [
+                -0.281,
+                0.113,
+                0.183
+              ],
+              "t": 112.11968,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3599,7 +4328,7 @@
                 0.0,
                 0.0
               ],
-              "t": 116.86,
+              "t": 112.86968,
               "isField": true
             }
           ]
@@ -3607,11 +4336,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 16",
+      "name": "Ramp3 spinner cylinder +z 22",
       "translate": [
-        -84.65,
-        -22.029,
-        -2.0
+        -101.028,
+        -26.057,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3637,13 +4366,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                5.63,
+                30.0,
+                -2.8
+              ],
+              "pos(t)": [
+                0.095,
+                0.295,
+                0.244
+              ],
+              "t": 112.89449,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3651,7 +4395,7 @@
                 0.0,
                 0.0
               ],
-              "t": 117.18,
+              "t": 113.64449,
               "isField": true
             }
           ]
@@ -3659,11 +4403,11 @@
       ]
     },
     {
-      "name": "Falling cone 17",
+      "name": "Ramp3 spinner cone +z 23",
       "translate": [
-        -83.655,
-        -22.134,
-        -2.0
+        -98.79,
+        -26.293,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3689,13 +4433,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -1.4,
+                30.0,
+                2.17
+              ],
+              "pos(t)": [
+                0.236,
+                0.154,
+                0.017
+              ],
+              "t": 113.67764,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3703,7 +4462,7 @@
                 0.0,
                 0.0
               ],
-              "t": 117.5,
+              "t": 114.42764,
               "isField": true
             }
           ]
@@ -3711,11 +4470,11 @@
       ]
     },
     {
-      "name": "Falling cube 17",
+      "name": "Ramp3 spinner cube +z 24",
       "translate": [
-        -82.66,
-        -22.239,
-        -2.0
+        -96.552,
+        -26.528,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3741,13 +4500,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                2.43,
+                30.0,
+                -2.65
+              ],
+              "pos(t)": [
+                0.237,
+                0.331,
+                -0.276
+              ],
+              "t": 114.44411,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3755,7 +4529,7 @@
                 0.0,
                 0.0
               ],
-              "t": 117.815,
+              "t": 115.19411,
               "isField": true
             }
           ]
@@ -3763,11 +4537,11 @@
       ]
     },
     {
-      "name": "Falling sphere 17",
+      "name": "Ramp3 spinner sphere +z 25",
       "translate": [
-        -81.666,
-        -22.343,
-        -2.0
+        -94.315,
+        -26.763,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3793,13 +4567,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.43,
+                30.0,
+                -3.68
+              ],
+              "pos(t)": [
+                -0.289,
+                0.421,
+                -0.117
+              ],
+              "t": 115.21059,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3807,7 +4596,7 @@
                 0.0,
                 0.0
               ],
-              "t": 118.13,
+              "t": 115.96059,
               "isField": true
             }
           ]
@@ -3815,11 +4604,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 17",
+      "name": "Ramp3 spinner cylinder +z 26",
       "translate": [
-        -80.672,
-        -22.447,
-        -2.0
+        -92.077,
+        -26.998,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3845,13 +4634,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -4.99,
+                30.0,
+                -3.06
+              ],
+              "pos(t)": [
+                -0.348,
+                0.385,
+                0.416
+              ],
+              "t": 115.97707,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3859,7 +4663,7 @@
                 0.0,
                 0.0
               ],
-              "t": 118.44,
+              "t": 116.72707,
               "isField": true
             }
           ]
@@ -3867,11 +4671,11 @@
       ]
     },
     {
-      "name": "Falling cone 18",
+      "name": "Ramp3 spinner cone +z 27",
       "translate": [
-        -79.677,
-        -22.552,
-        -2.0
+        -89.839,
+        -27.233,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3897,13 +4701,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                6.23,
+                30.0,
+                2.74
+              ],
+              "pos(t)": [
+                0.444,
+                -0.123,
+                0.247
+              ],
+              "t": 116.73522,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3911,7 +4730,7 @@
                 0.0,
                 0.0
               ],
-              "t": 118.75,
+              "t": 117.48522,
               "isField": true
             }
           ]
@@ -3919,11 +4738,11 @@
       ]
     },
     {
-      "name": "Falling cube 18",
+      "name": "Ramp3 spinner cube +z 28",
       "translate": [
-        -78.683,
-        -22.657,
-        -2.0
+        -87.602,
+        -27.468,
+        1.2
       ],
       "scale": [
         0.5,
@@ -3949,13 +4768,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                2.72,
+                30.0,
+                7.75
+              ],
+              "pos(t)": [
+                -0.071,
+                -0.464,
+                -0.32
+              ],
+              "t": 117.48504,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -3963,7 +4797,7 @@
                 0.0,
                 0.0
               ],
-              "t": 119.07,
+              "t": 118.23504,
               "isField": true
             }
           ]
@@ -3971,11 +4805,11 @@
       ]
     },
     {
-      "name": "Falling sphere 18",
+      "name": "Ramp3 spinner sphere +z 29",
       "translate": [
-        -77.688,
-        -22.761,
-        -2.0
+        -85.364,
+        -27.704,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4001,13 +4835,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -0.38,
+                30.0,
+                -3.21
+              ],
+              "pos(t)": [
+                -0.428,
+                -0.13,
+                -0.172
+              ],
+              "t": 118.23486,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4015,7 +4864,7 @@
                 0.0,
                 0.0
               ],
-              "t": 119.39,
+              "t": 118.98486,
               "isField": true
             }
           ]
@@ -4023,11 +4872,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 18",
+      "name": "Ramp3 spinner cylinder +z 30",
       "translate": [
-        -76.693,
-        -22.866,
-        -2.0
+        -83.126,
+        -27.939,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4053,13 +4902,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                7.8,
+                30.0,
+                -6.21
+              ],
+              "pos(t)": [
+                -0.095,
+                0.121,
+                -0.407
+              ],
+              "t": 118.97634,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4067,7 +4931,7 @@
                 0.0,
                 0.0
               ],
-              "t": 119.7,
+              "t": 119.72634,
               "isField": true
             }
           ]
@@ -4075,11 +4939,11 @@
       ]
     },
     {
-      "name": "Falling cone 19",
+      "name": "Ramp3 spinner cone +z 31",
       "translate": [
-        -75.698,
-        -22.971,
-        -2.0
+        -80.889,
+        -28.174,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4105,13 +4969,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -3.95,
+                30.0,
+                -1.16
+              ],
+              "pos(t)": [
+                0.452,
+                -0.264,
+                0.336
+              ],
+              "t": 119.71783,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4119,7 +4998,7 @@
                 0.0,
                 0.0
               ],
-              "t": 120.01,
+              "t": 120.46783,
               "isField": true
             }
           ]
@@ -4127,11 +5006,11 @@
       ]
     },
     {
-      "name": "Falling cube 19",
+      "name": "Ramp3 spinner cube +z 32",
       "translate": [
-        -74.703,
-        -23.075,
-        -2.0
+        -78.651,
+        -28.409,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4157,13 +5036,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.42,
+                30.0,
+                6.32
+              ],
+              "pos(t)": [
+                -0.453,
+                -0.388,
+                -0.339
+              ],
+              "t": 120.45931,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4171,7 +5065,7 @@
                 0.0,
                 0.0
               ],
-              "t": 120.33,
+              "t": 121.20931,
               "isField": true
             }
           ]
@@ -4179,11 +5073,11 @@
       ]
     },
     {
-      "name": "Falling sphere 19",
+      "name": "Ramp3 spinner sphere +z 33",
       "translate": [
-        -73.709,
-        -23.18,
-        -2.0
+        -76.413,
+        -28.644,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4209,13 +5103,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -1.59,
+                30.0,
+                2.74
+              ],
+              "pos(t)": [
+                -0.493,
+                0.122,
+                -0.352
+              ],
+              "t": 121.19247,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4223,7 +5132,7 @@
                 0.0,
                 0.0
               ],
-              "t": 120.65,
+              "t": 121.94247,
               "isField": true
             }
           ]
@@ -4231,11 +5140,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 19",
+      "name": "Ramp3 spinner cylinder +z 34",
       "translate": [
-        -72.715,
-        -23.285,
-        -2.0
+        -74.176,
+        -28.88,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4261,13 +5170,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                1.85,
+                30.0,
+                -1.52
+              ],
+              "pos(t)": [
+                -0.351,
+                -0.243,
+                0.384
+              ],
+              "t": 121.91729,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4275,7 +5199,7 @@
                 0.0,
                 0.0
               ],
-              "t": 120.96,
+              "t": 122.66729,
               "isField": true
             }
           ]
@@ -4283,11 +5207,11 @@
       ]
     },
     {
-      "name": "Falling cone 20",
+      "name": "Ramp3 spinner cone +z 35",
       "translate": [
-        -71.72,
-        -23.389,
-        -2.0
+        -71.938,
+        -29.115,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4313,13 +5237,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                0.06,
+                30.0,
+                2.07
+              ],
+              "pos(t)": [
+                0.065,
+                -0.034,
+                0.417
+              ],
+              "t": 122.64211,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4327,7 +5266,7 @@
                 0.0,
                 0.0
               ],
-              "t": 121.27,
+              "t": 123.39211,
               "isField": true
             }
           ]
@@ -4335,11 +5274,11 @@
       ]
     },
     {
-      "name": "Falling cube 20",
+      "name": "Ramp3 spinner cube +z 36",
       "translate": [
-        -70.725,
-        -23.493,
-        -2.0
+        -69.7,
+        -29.35,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4365,13 +5304,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                1.99,
+                30.0,
+                5.31
+              ],
+              "pos(t)": [
+                -0.177,
+                0.146,
+                0.427
+              ],
+              "t": 123.36694,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4379,7 +5333,7 @@
                 0.0,
                 0.0
               ],
-              "t": 121.585,
+              "t": 124.11694,
               "isField": true
             }
           ]
@@ -4387,11 +5341,11 @@
       ]
     },
     {
-      "name": "Falling sphere 20",
+      "name": "Ramp3 spinner sphere +z 37",
       "translate": [
-        -69.731,
-        -23.598,
-        -2.0
+        -67.463,
+        -29.585,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4417,13 +5371,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
+            {
+              "type": "impulse",
+              "f(t)": [
+                -2.06,
+                30.0,
+                -3.92
+              ],
+              "pos(t)": [
+                -0.292,
+                -0.406,
+                0.47
+              ],
+              "t": 124.08343,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -4431,7 +5400,7 @@
                 0.0,
                 0.0
               ],
-              "t": 121.9,
+              "t": 124.83343,
               "isField": true
             }
           ]
@@ -4439,11 +5408,11 @@
       ]
     },
     {
-      "name": "Falling cylinder 20",
+      "name": "Ramp3 spinner cylinder +z 38",
       "translate": [
-        -68.737,
-        -23.703,
-        -2.0
+        -65.225,
+        -29.82,
+        1.2
       ],
       "scale": [
         0.5,
@@ -4469,3289 +5438,28 @@
             1
           ],
           "shininess": 1,
-          "mass": 1.0,
+          "mass": 0.5,
           "forces": [
             {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 122.22,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 21",
-      "translate": [
-        -67.742,
-        -23.807,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 122.54,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 21",
-      "translate": [
-        -66.748,
-        -23.911,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 122.85,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 21",
-      "translate": [
-        -65.753,
-        -24.016,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 123.16,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 21",
-      "translate": [
-        -64.758,
-        -24.12,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 123.48,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 22",
-      "translate": [
-        -63.764,
-        -24.225,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 123.8,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 22",
-      "translate": [
-        -62.77,
-        -24.33,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 124.11,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 22",
-      "translate": [
-        -61.775,
-        -24.434,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 124.42,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 22",
-      "translate": [
-        -60.781,
-        -24.538,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 124.74,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 23",
-      "translate": [
-        -59.786,
-        -24.643,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 125.06,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 23",
-      "translate": [
-        -58.791,
-        -24.748,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 125.375,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 23",
-      "translate": [
-        -57.797,
-        -24.852,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 125.69,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 23",
-      "translate": [
-        -56.802,
-        -24.956,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 126.0,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 24",
-      "translate": [
-        -55.808,
-        -25.061,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 126.31,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 24",
-      "translate": [
-        -54.814,
-        -25.166,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 126.63,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 24",
-      "translate": [
-        -53.819,
-        -25.27,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 126.95,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 24",
-      "translate": [
-        -52.825,
-        -25.374,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 127.26,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 25",
-      "translate": [
-        -51.83,
-        -25.479,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 127.57,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 25",
-      "translate": [
-        -50.835,
-        -25.584,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 127.89,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 25",
-      "translate": [
-        -49.841,
-        -25.688,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 128.21,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 25",
-      "translate": [
-        -48.846,
-        -25.792,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 128.52,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 26",
-      "translate": [
-        -47.852,
-        -25.897,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 128.83,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 26",
-      "translate": [
-        -46.858,
-        -26.002,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 129.155,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 26",
-      "translate": [
-        -45.863,
-        -26.106,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 129.48,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 26",
-      "translate": [
-        -44.868,
-        -26.211,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 129.79,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 27",
-      "translate": [
-        -43.874,
-        -26.315,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 130.1,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 27",
-      "translate": [
-        -42.88,
-        -26.419,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 130.41,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 27",
-      "translate": [
-        -41.885,
-        -26.524,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 130.72,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 27",
-      "translate": [
-        -40.891,
-        -26.629,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 131.04,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 28",
-      "translate": [
-        -39.896,
-        -26.734,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 131.36,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 28",
-      "translate": [
-        -38.901,
-        -26.839,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 131.67,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 28",
-      "translate": [
-        -37.907,
-        -26.943,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 131.98,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 28",
-      "translate": [
-        -36.912,
-        -27.047,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 132.3,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 29",
-      "translate": [
-        -35.918,
-        -27.152,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 132.62,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 29",
-      "translate": [
-        -34.924,
-        -27.257,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 132.93,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 29",
-      "translate": [
-        -33.929,
-        -27.361,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 133.24,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 29",
-      "translate": [
-        -32.934,
-        -27.465,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 133.565,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 30",
-      "translate": [
-        -31.94,
-        -27.57,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 133.89,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 30",
-      "translate": [
-        -30.945,
-        -27.675,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 134.2,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 30",
-      "translate": [
-        -29.95,
-        -27.779,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 134.51,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 30",
-      "translate": [
-        -28.956,
-        -27.883,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 134.82,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 31",
-      "translate": [
-        -27.961,
-        -27.988,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 135.13,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 31",
-      "translate": [
-        -26.966,
-        -28.093,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 135.45,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 31",
-      "translate": [
-        -25.972,
-        -28.197,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 135.77,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 31",
-      "translate": [
-        -24.977,
-        -28.301,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 136.08,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 32",
-      "translate": [
-        -23.983,
-        -28.406,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 136.39,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 32",
-      "translate": [
-        -22.989,
-        -28.511,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 136.71,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 32",
-      "translate": [
-        -21.994,
-        -28.615,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 137.03,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 32",
-      "translate": [
-        -20.999,
-        -28.72,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 137.345,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 33",
-      "translate": [
-        -20.005,
-        -28.824,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 137.66,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 33",
-      "translate": [
-        -19.011,
-        -28.928,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 137.97,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 33",
-      "translate": [
-        -18.016,
-        -29.033,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 138.28,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 33",
-      "translate": [
-        -17.021,
-        -29.138,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 138.6,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 34",
-      "translate": [
-        -16.027,
-        -29.242,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 138.92,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 34",
-      "translate": [
-        -15.033,
-        -29.346,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 139.23,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 34",
-      "translate": [
-        -14.038,
-        -29.451,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 139.54,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 34",
-      "translate": [
-        -13.043,
-        -29.556,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 139.86,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 35",
-      "translate": [
-        -12.049,
-        -29.66,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 140.18,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 35",
-      "translate": [
-        -11.055,
-        -29.764,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 140.49,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 35",
-      "translate": [
-        -10.06,
-        -29.869,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 140.8,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cylinder 35",
-      "translate": [
-        -9.066,
-        -29.974,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cylinder",
-          "diffuse": [
-            0.55,
-            0.35,
-            0.9
-          ],
-          "ambient": [
-            0.165,
-            0.105,
-            0.27
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 141.125,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cone 36",
-      "translate": [
-        -8.071,
-        -30.078,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cone",
-          "diffuse": [
-            0.95,
-            0.85,
-            0.2
-          ],
-          "ambient": [
-            0.285,
-            0.255,
-            0.06
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
-              "f(t)": [
-                0.0,
-                -4.9,
-                0.0
-              ],
-              "pos(t)": [
-                0.0,
-                0.0,
-                0.0
-              ],
-              "t": 141.45,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling cube 36",
-      "translate": [
-        -7.076,
-        -30.183,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "cube",
-          "diffuse": [
-            0.3,
-            0.85,
-            0.4
-          ],
-          "ambient": [
-            0.09,
-            0.255,
-            0.12
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
-            {
-              "type": "constant",
+              "type": "impulse",
               "f(t)": [
-                0.0,
-                -4.9,
-                0.0
+                -4.05,
+                30.0,
+                -1.3
               ],
               "pos(t)": [
-                0.0,
-                0.0,
-                0.0
+                -0.353,
+                -0.471,
+                -0.34
               ],
-              "t": 141.76,
-              "isField": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Falling sphere 36",
-      "translate": [
-        -6.082,
-        -30.288,
-        -2.0
-      ],
-      "scale": [
-        0.5,
-        0.5,
-        0.5
-      ],
-      "primitives": [
-        {
-          "type": "sphere",
-          "diffuse": [
-            0.95,
-            0.5,
-            0.1
-          ],
-          "ambient": [
-            0.285,
-            0.15,
-            0.03
-          ],
-          "specular": [
-            1,
-            1,
-            1
-          ],
-          "shininess": 1,
-          "mass": 1.0,
-          "forces": [
+              "t": 124.79159,
+              "isField": false
+            },
             {
               "type": "constant",
               "f(t)": [
                 0.0,
-                -4.9,
+                -14.7,
                 0.0
               ],
               "pos(t)": [
@@ -7759,7 +5467,7 @@
                 0.0,
                 0.0
               ],
-              "t": 142.07,
+              "t": 125.54159,
               "isField": true
             }
           ]
@@ -7784,8 +5492,16 @@
         },
         {
           "type": "directional",
-          "color": [1, 1, 1],
-          "direction": [-0.3, -1, -0.4]
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "direction": [
+            -0.3,
+            -1,
+            -0.4
+          ]
         }
       ],
       "translate": [
