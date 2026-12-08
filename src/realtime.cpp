@@ -762,4 +762,8 @@ void Realtime::stepSimulation() {
     if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
     if (m_path != CameraPath::Fixed) ++m_pathSteps;
     simT = simT + 1.f/ float(stepsPerSecond);
+
+    if ((abs(int(simT) - simT) < 1.f/ float(stepsPerSecond)) && int(simT) % 5 == 0) {
+        std::cout << simT << std::endl;
+    }
 }
