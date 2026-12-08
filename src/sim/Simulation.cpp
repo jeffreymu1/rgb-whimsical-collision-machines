@@ -108,7 +108,7 @@ std::vector<Contact> checkForCollisions(std::vector<RenderShapeData>& primitives
             }
         }
     }
-    std::cout << "LENGTH COLLISIONS: " << collisions.size() << std::endl;
+    // std::cout << "LENGTH COLLISIONS: " << collisions.size() << std::endl;
     return collisions;
 }
 
