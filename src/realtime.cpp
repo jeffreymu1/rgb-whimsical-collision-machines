@@ -23,7 +23,7 @@
 #include <limits>
 #include <utility>
 
-constexpr int shadowSize = 2048; // change if needed
+constexpr int shadowSize = 8192; // change if needed
 
 static std::unique_ptr<QOpenGLShaderProgram> loadProgram(const QString &name) {
     auto program = std::make_unique<QOpenGLShaderProgram>();
