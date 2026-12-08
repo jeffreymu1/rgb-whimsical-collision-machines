@@ -77,25 +77,25 @@ void MainWindow::initialize() {
     p1Slider->setTickInterval(1);
     p1Slider->setMinimum(1);
     p1Slider->setMaximum(25);
-    p1Slider->setValue(1);
+    p1Slider->setValue(25);
 
     p1Box = new QSpinBox();
     p1Box->setMinimum(1);
     p1Box->setMaximum(25);
     p1Box->setSingleStep(1);
-    p1Box->setValue(1);
+    p1Box->setValue(25);
 
     p2Slider = new QSlider(Qt::Orientation::Horizontal); // Parameter 2 slider
     p2Slider->setTickInterval(1);
     p2Slider->setMinimum(1);
     p2Slider->setMaximum(25);
-    p2Slider->setValue(1);
+    p2Slider->setValue(25);
 
     p2Box = new QSpinBox();
     p2Box->setMinimum(1);
     p2Box->setMaximum(25);
     p2Box->setSingleStep(1);
-    p2Box->setValue(1);
+    p2Box->setValue(25);
 
     // Adds the slider and number box to the parameter layouts
     l1->addWidget(p1Slider);
@@ -191,8 +191,8 @@ void MainWindow::initialize() {
     connectUIElements();
 
     // Set default values of 5 for tesselation parameters
-    onValChangeP1(5);
-    onValChangeP2(5);
+    onValChangeP1(25);
+    onValChangeP2(25);
 
     // Set default values for near and far planes
     onValChangeNearBox(0.1f);
