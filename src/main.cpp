@@ -7,6 +7,7 @@
 #include <QFileInfo>
 #include <QLabel>
 #include <QSurfaceFormat>
+#include <QStandardItemModel>
 #include <iostream>
 #include <utility>
 
@@ -18,7 +19,9 @@ void MainWindow::init_rgb_view(QVBoxLayout *sidebar) {
 
     cameraPath = new QComboBox;
     cameraPath->addItem("Fixed camera", int(CameraPath::Fixed));
-    cameraPath->addItem("Scene orbiit", int(CameraPath::Orbit));
+    cameraPath->addItem("Scene orbit", int(CameraPath::Orbit));
+    cameraPath->addItem("follow ball", int(CameraPath::FollowBall));
+    cameraPath->addItem("besier", int(CameraPath::Bezier));
     sidebar->insertWidget(sidebar->indexOf(ec1), new QLabel("Camera path"));
     sidebar->insertWidget(sidebar->indexOf(ec1), cameraPath);
     auto *playback = new QHBoxLayout;
@@ -56,6 +59,8 @@ void MainWindow::onUploadFile() {
     if (!(glm::dot(axis, axis) > 0.f && camera.heightAngle > 0.f && camera.heightAngle < glm::pi<float>())) return;
     
     realtime->setScene(std::move(scene));
+    auto *model = static_cast<QStandardItemModel *>(cameraPath->model());
+    model->item(cameraPath->findData(int(CameraPath::FollowBall)))->setEnabled(realtime->hasFollowBall());
     cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::Fixed)));
     cameraPath->setEnabled(true);
     pauseAnimation->setChecked(false);

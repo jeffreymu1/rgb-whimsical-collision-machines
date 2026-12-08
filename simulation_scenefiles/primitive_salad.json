@@ -7,6 +7,7 @@
     "transparentCoeff": 0
   },
   "cameraData": {
+    "followTarget": "Large green sphere",
     "position": [10, 4.1, 16],
     "up": [0, 1, 0],
     "heightAngle": 49.5,
@@ -5846,6 +5847,7 @@
         {
           "groups": [
             {
+              "name": "Large green sphere",
               "translate": [0, 0, 0],
               "scale": [3, 3, 3],
               "primitives": [

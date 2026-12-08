@@ -8,6 +8,7 @@
     "transparentCoeff": 0
   },
   "cameraData": {
+    "followTarget": "Falling ball",
     "position": [
       0,
       0,
@@ -28,6 +29,7 @@
   "groups": [
     {
       
+      "name": "Falling ball",
       "translate": [
         0,
         3.05,

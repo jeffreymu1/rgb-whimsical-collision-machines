@@ -1,7 +1,7 @@
 {
   "name": "Last Train",
   "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
-  "cameraData": {"position": [3.2, 2.7, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.5387},
+  "cameraData": {"followTarget": "Rightmost lower carriage", "position": [3.2, 2.7, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.5387},
   "groups": [
     {"name": "Stage", "translate": [0, -2.7, 0], "scale": [10.8, 0.33, 2.2], "primitives": [{"type": "cube", "ambient": [0.161, 0.235, 0.314], "diffuse": [0.161, 0.235, 0.314], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Viaduct", "translate": [0, -2.25, -0.78], "scale": [10, 0.21, 0.65], "primitives": [{"type": "cube", "ambient": [0.722, 0.471, 0.322], "diffuse": [0.722, 0.471, 0.322], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
@@ -22,7 +22,7 @@
     {"name": "Buffer", "translate": [4.85, 1.1, 0], "scale": [0.27, 1.1, 0.75], "primitives": [{"type": "cube", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Carriage", "translate": [-3.6, -1.6, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [0.992, 0.506, 0.482], "diffuse": [0.992, 0.506, 0.482], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [1.65, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Carriage", "translate": [-2.78, -1.6, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
-    {"name": "Carriage", "translate": [-1.96, -1.6, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
+    {"name": "Rightmost lower carriage", "translate": [-1.96, -1.6, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
     {"name": "Carriage", "translate": [3.6, 1.1, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [0.325, 0.8, 0.827], "diffuse": [0.325, 0.8, 0.827], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [-1.65, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Carriage", "translate": [2.78, 1.1, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
     {"name": "Carriage", "translate": [1.96, 1.1, 0], "scale": [0.7, 0.7, 0.7], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},

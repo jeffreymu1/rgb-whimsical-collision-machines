@@ -1,7 +1,7 @@
 {
   "name": "Antigravity Duet",
   "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
-  "cameraData": {"position": [1.5, 1.1, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.1078},
+  "cameraData": {"followTarget": "Center note", "position": [1.5, 1.1, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.1078},
   "groups": [
     {"name": "Painted backdrop", "translate": [0, 0, -1.54], "scale": [11, 8.3, 0.22], "primitives": [{"type": "cube", "ambient": [0.224, 0.216, 0.333], "diffuse": [0.224, 0.216, 0.333], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Bookend", "translate": [-5.1, 0, 0], "scale": [0.23, 7.6, 1.25], "primitives": [{"type": "cube", "ambient": [0.224, 0.216, 0.333], "diffuse": [0.224, 0.216, 0.333], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
@@ -18,7 +18,7 @@
     {"name": "Scale mark", "translate": [-1.39, -0.8, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Scale mark", "translate": [-1.39, 0.8, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Scale mark", "translate": [-1.39, 2.55, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
-    {"name": "Note", "translate": [0, 2.95, 0], "scale": [0.58, 0.58, 0.58], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -3.14, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Center note", "translate": [0, 2.95, 0], "scale": [0.58, 0.58, 0.58], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -3.14, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Scale mark", "translate": [0.51, -2.55, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Scale mark", "translate": [0.51, -0.8, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Scale mark", "translate": [0.51, 0.8, -1.34], "scale": [0.26, 0.065, 0.12], "primitives": [{"type": "cube", "ambient": [0.659, 0.549, 0.663], "diffuse": [0.659, 0.549, 0.663], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},

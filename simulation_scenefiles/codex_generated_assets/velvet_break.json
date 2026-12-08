@@ -1,7 +1,7 @@
 {
   "name": "Velvet Break",
   "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
-  "cameraData": {"position": [0.9, 13, 7.5], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.04},
+  "cameraData": {"followTarget": "Cue", "position": [0.9, 13, 7.5], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.04},
   "groups": [
     {"name": "Slate", "translate": [0, -1.18, 0], "scale": [10.9, 0.35, 8.25], "primitives": [{"type": "cube", "diffuse": [0.082, 0.239, 0.227], "ambient": [0.082, 0.239, 0.227], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Cushion", "translate": [0, 0, -4], "scale": [10.7, 0.65, 0.26], "primitives": [{"type": "cube", "diffuse": [0.686, 0.459, 0.282], "ambient": [0.686, 0.459, 0.282], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},

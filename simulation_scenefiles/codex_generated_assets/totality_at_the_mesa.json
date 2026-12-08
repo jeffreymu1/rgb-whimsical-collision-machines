@@ -1,7 +1,7 @@
 {
   "name": "Totality at the Mesa",
   "globalData": {"ambientCoeff": 0.035, "diffuseCoeff": 0.86, "specularCoeff": 0.27},
-  "cameraData": {"position": [0, 0.85, 15], "focus": [0, 0.85, 0], "up": [0, 1, 0], "heightAngle": 35, "focalLength": 15.0},
+  "cameraData": {"followTarget": "Transiting moon", "position": [0, 0.85, 15], "focus": [0, 0.85, 0], "up": [0, 1, 0], "heightAngle": 35, "focalLength": 15.0},
   "groups": [
     {"translate": [0, 4, 7], "lights": [{"type": "point", "color": [0.95, 0.9, 0.82], "attenuationCoeff": [1, 0.045, 0.014]}]},
     {"lights": [{"type": "directional", "direction": [0.35, -0.45, -1], "color": [1.0, 0.87843, 0.63922]}]},

@@ -1,7 +1,7 @@
 {
   "name": "Autumn Canopy",
   "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
-  "cameraData": {"position": [1, 2, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.1555},
+  "cameraData": {"followTarget": "Center windfall", "position": [1, 2, 16], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 16.1555},
   "groups": [
     {"name": "Painted backdrop", "translate": [0, 0, -1.54], "scale": [11, 8.3, 0.22], "primitives": [{"type": "cube", "ambient": [0.349, 0.267, 0.271], "diffuse": [0.349, 0.267, 0.271], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Bookend", "translate": [-5.1, 0, 0], "scale": [0.23, 7.6, 1.25], "primitives": [{"type": "cube", "ambient": [0.349, 0.267, 0.271], "diffuse": [0.349, 0.267, 0.271], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
@@ -22,7 +22,7 @@
     {"name": "Crown", "translate": [3.68, 0.115, -1.32], "scale": [1.156, 1.156, 1.156], "primitives": [{"type": "sphere", "ambient": [0.733, 0.455, 0.329], "diffuse": [0.733, 0.455, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Windfall", "translate": [-3.82, 3.15, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [0.922, 0.522, 0.396], "diffuse": [0.922, 0.522, 0.396], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Windfall", "translate": [-1.1, 2.97, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
-    {"name": "Windfall", "translate": [0.3, 3.15, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Center windfall", "translate": [0.3, 3.15, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Windfall", "translate": [2.1, 2.97, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [0.922, 0.522, 0.396], "diffuse": [0.922, 0.522, 0.396], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Windfall", "translate": [3.9, 3.15, 0], "scale": [0.48, 0.48, 0.48], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0.24, -3.4, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"lights": [{"type": "directional", "direction": [-0.65, -1, -0.8], "color": [0.93, 0.87, 0.79]}]},

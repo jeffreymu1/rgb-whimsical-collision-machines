@@ -1,7 +1,7 @@
 {
   "name": "Eclipse Theatre",
   "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
-  "cameraData": {"position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
+  "cameraData": {"followTarget": "Rear transit", "position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
   "groups": [
     {"name": "Back panel", "translate": [0, 0, -1.16], "scale": [10.9, 8.25, 0.3], "primitives": [{"type": "cube", "diffuse": [0.149, 0.129, 0.224], "ambient": [0.149, 0.129, 0.224], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Rail", "translate": [0, -3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.624, 0.4, 0.365], "ambient": [0.624, 0.4, 0.365], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
@@ -12,7 +12,7 @@
     {"name": "Backdrop medallion", "translate": [-1, 1.85, -0.98], "scale": [1.25, 1.25, 1.25], "primitives": [{"type": "sphere", "diffuse": [0.396, 0.275, 0.4], "ambient": [0.396, 0.275, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Backdrop medallion", "translate": [2, 1.25, -0.98], "scale": [0.83, 0.83, 0.83], "primitives": [{"type": "sphere", "diffuse": [0.396, 0.275, 0.4], "ambient": [0.396, 0.275, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Backdrop medallion", "translate": [3, -1.5, -0.98], "scale": [1.05, 1.05, 1.05], "primitives": [{"type": "sphere", "diffuse": [0.396, 0.275, 0.4], "ambient": [0.396, 0.275, 0.4], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
-    {"name": "Transit", "translate": [-3.65, 0.15, -0.12], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [2.1, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Rear transit", "translate": [-3.65, 0.15, -0.12], "scale": [0.55, 0.55, 0.55], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.941, 0.729], "ambient": [1.0, 0.941, 0.729], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [2.1, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Wing stop", "translate": [-5.24, 0.25, 1.12], "scale": [0.22, 2.0, 0.8], "primitives": [{"type": "cube", "diffuse": [0.624, 0.4, 0.365], "ambient": [0.624, 0.4, 0.365], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Wing stop", "translate": [5.24, 0.25, 1.12], "scale": [0.22, 2.0, 0.8], "primitives": [{"type": "cube", "diffuse": [0.624, 0.4, 0.365], "ambient": [0.624, 0.4, 0.365], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Transit", "translate": [3.4, 0.25, 1.12], "scale": [0.88, 0.88, 0.88], "primitives": [{"type": "sphere", "diffuse": [1.0, 0.749, 0.439], "ambient": [1.0, 0.749, 0.439], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": 1, "forces": [{"type": "constant", "f(t)": [-2.2, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},

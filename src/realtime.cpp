@@ -15,6 +15,7 @@
 #include <QMouseEvent>
 #include <QDebug>
 #include <QImage>
+#include <glm/gtc/constants.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/type_ptr.hpp>
 #include <algorithm>
@@ -280,7 +281,20 @@ std::tuple<glm::vec3, glm::mat4, glm::mat4> Realtime::extractTRS(glm::mat4 ctm) 
     return std::tuple<glm::vec3, glm::mat4, glm::mat4>{t,r,s};
 }
 
+static double horizontalYaw(glm::dvec3 direction, double fallback) {
+    return direction.x == 0 && direction.z == 0 ? fallback : std::atan2(direction.x, -direction.z);
+}
+
+void Realtime::updateYaw(glm::vec3 momentum) {
+    const double target = horizontalYaw(momentum, m_followYaw);
+    const double turn = std::remainder(target - m_followYaw, glm::two_pi<double>());
+    const double halfLife = m_scene.cameraData.followTurnT;
+    const double blend = halfLife == 0 ? 1.0 : 1.0 - std::exp2(-1.0 / stepsPerSecond / halfLife);
+    m_followYaw += blend * turn;
+}
+
 void Realtime::addRigidBodyDynamics() {
+    m_followYaw = horizontalYaw(m_scene.cameraData.look, 0);
     for (auto &p : m_scene.shapes) {
 
         // Reset CTM (handles resetting scene dynamics without reloading)
@@ -465,16 +479,30 @@ void Realtime::renderShadowMap() {
 
 SceneCameraData Realtime::currentCamera() const {
     auto camera = m_scene.cameraData;
-    if (m_path == CameraPath::Fixed) return camera;
+    const auto *ball = m_scene.followBall();
+    if (m_path == CameraPath::Fixed || (m_path == CameraPath::FollowBall && !ball)) return camera;
     const double seconds = double(m_pathSteps) / stepsPerSecond;
-    const glm::vec3 eye = camera.pos;
     const glm::vec3 target = camera.pos + camera.look;
-    const CameraShot shot = primitiveOrbit(eye, target, seconds);
+    const glm::vec3 subject = ball ? glm::vec3(ball->ctm[3]) : target;
+    CameraShot shot;
+    if (m_path == CameraPath::FollowBall) {
+        const float diameter = glm::length(glm::vec3(ball->initial_ctm[0]));
+        const glm::vec3 heading(std::sin(m_followYaw), 0, -std::cos(m_followYaw));
+        const glm::vec3 offset = glm::vec3(0, camera.followAbove, 0) - camera.followBehind * heading;
+        shot = {subject + diameter * offset, subject};
+    } else if (m_path == CameraPath::Bezier) {
+        const float t = float(std::min(seconds / camera.bezierT, 1.0));
+        shot = {bezierPoint(camera.bezierPoints, t), subject};
+    } else {
+        shot = primitiveOrbit(camera.pos, target, seconds);
+    }
     camera.pos = glm::vec4(shot.eye, 1);
-    camera.look = glm::vec4(shot.target - shot.eye, 0);
+    if (shot.target != shot.eye) camera.look = glm::vec4(shot.target - shot.eye, 0);
     // taking care of edge case where vertical direction is parallel to world up
     if (camera.look.x != 0.f || camera.look.z != 0.f)
         camera.up = glm::vec4(0, 1, 0, 0);
+    else if (camera.up.x == 0.f && camera.up.z == 0.f)
+        camera.up = glm::vec4(0, 0, 1, 0);
     return camera;
 }
 
@@ -577,6 +605,7 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 void Realtime::stepSimulation() {
     if (m_paused || m_sceneChanged) return;
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
+    if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
     if (m_path != CameraPath::Fixed) ++m_pathSteps;
     // simT = simT + 1.f/ float(stepsPerSecond);
 }

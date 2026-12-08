@@ -1,7 +1,7 @@
 {
   "name": "Kingfisher Drop",
   "globalData": {"ambientCoeff": 0.026, "diffuseCoeff": 0.92, "specularCoeff": 0.52},
-  "cameraData": {"position": [1.16, 1.18, 14.5], "focus": [0, 0, -0.22], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 14.6},
+  "cameraData": {"position": [1.16, 1.18, 14.5], "focus": [0, 0, -0.22], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 14.6, "followTarget": "Kingfisher"},
   "templateGroups": [
     {"name": "Deep ocean", "primitives": [{"type": "cube", "diffuse": [0.039, 0.135, 0.178], "ambient": [0.039, 0.135, 0.178], "specular": [0.07, 0.11, 0.12], "shininess": 28, "mass": -1}]},
     {"name": "Petrol enamel", "primitives": [{"type": "cube", "diffuse": [0.052, 0.3, 0.31], "ambient": [0.052, 0.3, 0.31], "specular": [0.14, 0.26, 0.28], "shininess": 46, "mass": -1}]},

@@ -1,7 +1,7 @@
 {
   "name": "Curling House",
   "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
-  "cameraData": {"position": [0.5, 13.6, 8], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 15.7864},
+  "cameraData": {"followTarget": "Delivery stone", "position": [0.5, 13.6, 8], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 15.7864},
   "groups": [
     {"name": "Pool", "translate": [0, -0.96, 0], "scale": [11, 0.45, 8], "primitives": [{"type": "cube", "ambient": [0.424, 0.624, 0.643], "diffuse": [0.424, 0.624, 0.643], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Bank", "translate": [0, 0, -3.85], "scale": [10.8, 0.68, 0.25], "primitives": [{"type": "cube", "ambient": [0.424, 0.624, 0.643], "diffuse": [0.424, 0.624, 0.643], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
@@ -50,7 +50,7 @@
     {"name": "Target ring", "translate": [2.3384, -0.68, -0.7027], "scale": [0.356, 0.045, 0.09], "primitives": [{"type": "cube", "ambient": [0.8, 0.412, 0.333], "diffuse": [0.8, 0.412, 0.333], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, -25.7143]},
     {"name": "Target ring", "translate": [2.6098, -0.68, -0.4863], "scale": [0.356, 0.045, 0.09], "primitives": [{"type": "cube", "ambient": [0.8, 0.412, 0.333], "diffuse": [0.8, 0.412, 0.333], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, -51.4286]},
     {"name": "Target ring", "translate": [2.7604, -0.68, -0.1736], "scale": [0.356, 0.045, 0.09], "primitives": [{"type": "cube", "ambient": [0.8, 0.412, 0.333], "diffuse": [0.8, 0.412, 0.333], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 1, 0, -77.1429]},
-    {"name": "Stone", "translate": [-4.2, 0, 0.05], "scale": [0.72, 0.72, 0.72], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [2.6, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Delivery stone", "translate": [-4.2, 0, 0.05], "scale": [0.72, 0.72, 0.72], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [2.6, 0, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Stone", "translate": [0.75, 0, 0.28], "scale": [0.72, 0.72, 0.72], "primitives": [{"type": "sphere", "ambient": [0.992, 0.506, 0.482], "diffuse": [0.992, 0.506, 0.482], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
     {"name": "Stone", "translate": [2.4, 0, 0.8], "scale": [0.72, 0.72, 0.72], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},
     {"name": "Stone", "translate": [2.6, 0, -1.1], "scale": [0.72, 0.72, 0.72], "primitives": [{"type": "sphere", "ambient": [0.325, 0.8, 0.827], "diffuse": [0.325, 0.8, 0.827], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1}]},

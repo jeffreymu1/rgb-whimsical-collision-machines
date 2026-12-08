@@ -18,6 +18,13 @@ CameraShot primitiveOrbit(glm::vec3 eye, glm::vec3 target, double seconds) {
     return {target + offset, target};
 }
 
+glm::vec3 bezierPoint(const std::array<glm::vec3, 4> &points, float t) {
+    const auto ab = glm::mix(points[0], points[1], t);
+    const auto bc = glm::mix(points[1], points[2], t);
+    const auto cd = glm::mix(points[2], points[3], t);
+    return glm::mix(glm::mix(ab, bc, t), glm::mix(bc, cd, t), t);
+}
+
 float pathFocusHalfWidth(float focusDistance) {
 
     return glm::max(0.40f, 0.30f * (focusDistance - 5.f));

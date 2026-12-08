@@ -19,6 +19,7 @@ public:
     void finish();
     void setScene(RenderData scene);
     void settingsChanged() { update(); }
+    bool hasFollowBall() const { return m_scene.followBallIndex.has_value(); }
     void setCameraPath(CameraPath path);
     void setPaused(bool paused) { m_paused = paused; }
     void resetAnimation();
@@ -40,6 +41,7 @@ private:
     void moveCamera(float seconds);
     void takeCameraControl();
     SceneCameraData currentCamera() const;
+    void updateYaw(glm::vec3 momentum);
     void uploadMeshes();
     void uploadLights();
     void uploadMaterialTextures();
@@ -52,6 +54,7 @@ private:
     RenderData m_scene{};
     bool m_sceneChanged = true;
     CameraPath m_path = CameraPath::Fixed;
+    double m_followYaw = 0;
     QSet<int> m_keys;
     QPointF m_mousePosition;
     QElapsedTimer m_movementClock;

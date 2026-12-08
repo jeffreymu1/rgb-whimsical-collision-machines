@@ -1,7 +1,7 @@
 {
   "name": "Incline Derby",
   "globalData": {"ambientCoeff": 0.045, "diffuseCoeff": 0.89, "specularCoeff": 0.43},
-  "cameraData": {"position": [2.2, 2.5, 17], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 17.3231},
+  "cameraData": {"followTarget": "Left racer", "position": [2.2, 2.5, 17], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 37, "focalLength": 17.3231},
   "groups": [
     {"name": "Painted backdrop", "translate": [0, 0, -1.54], "scale": [11, 8.3, 0.22], "primitives": [{"type": "cube", "ambient": [0.161, 0.275, 0.357], "diffuse": [0.161, 0.275, 0.357], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Bookend", "translate": [-5.1, 0, 0], "scale": [0.23, 7.6, 1.25], "primitives": [{"type": "cube", "ambient": [0.161, 0.275, 0.357], "diffuse": [0.161, 0.275, 0.357], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
@@ -9,7 +9,7 @@
     {"name": "Stage", "translate": [0, -3.8, 0], "scale": [10.8, 0.33, 2.2], "primitives": [{"type": "cube", "ambient": [0.161, 0.275, 0.357], "diffuse": [0.161, 0.275, 0.357], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Lintel", "translate": [0, 3.8, 0], "scale": [10, 0.2, 1], "primitives": [{"type": "cube", "ambient": [0.161, 0.275, 0.357], "diffuse": [0.161, 0.275, 0.357], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},
     {"name": "Start ramp", "translate": [-2.7, 2.05, 0], "scale": [4.3, 0.2, 0.85], "primitives": [{"type": "cube", "ambient": [0.992, 0.506, 0.482], "diffuse": [0.992, 0.506, 0.482], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 0, 1, -9]},
-    {"name": "Racer", "translate": [-4.05, 2.7438, 0], "scale": [0.59, 0.59, 0.59], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.2, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
+    {"name": "Left racer", "translate": [-4.05, 2.7438, 0], "scale": [0.59, 0.59, 0.59], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.2, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Start ramp", "translate": [2.45, 2.05, 0], "scale": [4.3, 0.2, 0.85], "primitives": [{"type": "cube", "ambient": [0.325, 0.8, 0.827], "diffuse": [0.325, 0.8, 0.827], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}], "rotate": [0, 0, 1, -21]},
     {"name": "Racer", "translate": [1.1, 3.0482, 0], "scale": [0.59, 0.59, 0.59], "primitives": [{"type": "sphere", "ambient": [1.0, 0.941, 0.8], "diffuse": [1.0, 0.941, 0.8], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": 1, "forces": [{"type": "constant", "f(t)": [0, -4.2, 0], "pos(t)": [0, 0, 0], "t": 0, "isField": true}]}]},
     {"name": "Finish bumper", "translate": [-2.7, -2.05, 0], "scale": [0.83, 0.83, 0.83], "primitives": [{"type": "sphere", "ambient": [0.914, 0.686, 0.329], "diffuse": [0.914, 0.686, 0.329], "specular": [0.46, 0.46, 0.46], "shininess": 36, "mass": -1}]},

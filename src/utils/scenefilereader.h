@@ -46,7 +46,7 @@ private:
     mutable std::map<std::string, SceneNode *> m_templates;
 
     SceneGlobalData m_globalData;
-    SceneCameraData m_cameraData;
+    SceneCameraData m_cameraData{};
 
     SceneNode *m_root;
     std::vector<SceneNode *> m_nodes;

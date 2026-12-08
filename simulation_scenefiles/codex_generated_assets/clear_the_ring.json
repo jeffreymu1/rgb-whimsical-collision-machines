@@ -1,7 +1,7 @@
 {
   "name": "Clear the Ring",
   "globalData": {"ambientCoeff": 0.035, "diffuseCoeff": 0.86, "specularCoeff": 0.27},
-  "cameraData": {"position": [6.5, 2.9, 13.5], "focus": [0, 0.1, 0], "up": [0, 1, 0], "heightAngle": 38, "focalLength": 15.2427},
+  "cameraData": {"followTarget": "Red jumper", "position": [6.5, 2.9, 13.5], "focus": [0, 0.1, 0], "up": [0, 1, 0], "heightAngle": 38, "focalLength": 15.2427},
   "groups": [
     {"translate": [0, 4, 7], "lights": [{"type": "point", "color": [0.95, 0.9, 0.82], "attenuationCoeff": [1, 0.045, 0.014]}]},
     {"lights": [{"type": "directional", "direction": [-0.6, -1, -0.7], "color": [1.0, 0.9451, 0.87451]}]},

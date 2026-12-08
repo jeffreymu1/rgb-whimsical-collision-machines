@@ -1,7 +1,7 @@
 {
   "name": "Prism Split",
   "globalData": {"ambientCoeff": 0.027, "diffuseCoeff": 0.9, "specularCoeff": 0.48},
-  "cameraData": {"position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
+  "cameraData": {"followTarget": "White beam", "position": [0.45, 0.7, 15.4], "focus": [0, 0, 0], "up": [0, 1, 0], "heightAngle": 36, "focalLength": 15.42},
   "groups": [
     {"name": "Back panel", "translate": [0, 0, -1.16], "scale": [10.9, 8.25, 0.3], "primitives": [{"type": "cube", "diffuse": [0.141, 0.137, 0.243], "ambient": [0.141, 0.137, 0.243], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},
     {"name": "Rail", "translate": [0, -3.95, 0], "scale": [10.68, 0.22, 0.66], "primitives": [{"type": "cube", "diffuse": [0.459, 0.427, 0.604], "ambient": [0.459, 0.427, 0.604], "specular": [0.48, 0.46, 0.4], "shininess": 38, "mass": -1}]},

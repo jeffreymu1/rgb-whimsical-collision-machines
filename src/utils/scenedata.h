@@ -1,5 +1,6 @@
 #pragma once
 
+#include <array>
 #include <vector>
 #include <string>
 
@@ -82,6 +83,13 @@ struct SceneCameraData {
     glm::vec4 up;
 
     float heightAngle; // The height angle of the camera in RADIANS
+
+    std::array<glm::vec3, 4> bezierPoints;
+    double bezierT = 8;
+    std::string followTarget;
+    float followBehind = 5; // camera dist behind the ball in balls diameter units
+    float followAbove = 1; // camera dist in height above the ball in balls diameter units
+    double followTurnT = 0.75; // seconds it takes to do half of the remaining turn
 
     float aperture;    // Only applicable for depth of field
     float focalLength; // Only applicable for depth of field
@@ -166,6 +174,7 @@ struct SceneTransformation {
 
 // Struct which represents a node in the scene graph/tree, to be parsed by the student's `SceneParser`.
 struct SceneNode {
+    std::string name;
     std::vector<SceneTransformation*> transformations; // Note the order of transformations described in lab 5
     std::vector<ScenePrimitive*> primitives;
     std::vector<SceneLight*> lights;
