@@ -24,7 +24,7 @@
 #include <utility>
 
 constexpr int shadowSize = 8192; // change if needed
-constexpr float demoOS = 9;
+constexpr float demoOS = 13;
 
 static std::unique_ptr<QOpenGLShaderProgram> loadProgram(const QString &name) {
     auto program = std::make_unique<QOpenGLShaderProgram>();
@@ -569,7 +569,7 @@ SceneCameraData Realtime::currentCamera() const {
     const glm::vec3 subject = ball ? glm::vec3(ball->ctm[3]) : target;
     CameraShot shot;
     if (m_useDH && m_path == CameraPath::FollowBall && simT >= demoOS) {
-        const float orbitTime = simT - demoOS;
+        const float orbitTime = simT - demoOS + 4.00;
         shot = primitiveOrbit({53, 0, -22}, {17, -32, 10}, -0.8 * orbitTime);
         const auto direction = glm::normalize(shot.eye - shot.target);
         const float distance = glm::mix(58.f, 26.f, glm::smoothstep(2.f, 15.f, orbitTime));
