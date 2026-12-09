@@ -74,6 +74,8 @@ struct SceneLightData {
     float angle;    // Only applicable to spot lights, in RADIANS
 
     float width, height; // No longer supported (area lights)
+
+    bool castsShadow = false;
 };
 
 // Struct which contains data for the camera of a scene

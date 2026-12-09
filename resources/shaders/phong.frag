@@ -15,7 +15,7 @@ struct Light {
     vec3 color, position, direction, attenuation;
     vec2 angles;
 };
-uniform Light lights[32];
+uniform Light lights[50];
 uniform int lightCount;
 uniform vec3 eye;
 uniform int shadowLight;
