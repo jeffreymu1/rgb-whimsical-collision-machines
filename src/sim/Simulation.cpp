@@ -159,7 +159,7 @@ void stepSolver(std::vector<RenderShapeData>& primitives, float simT, int stepsP
         float dv = 0.0f;
         if (p1.dynamics.mass > 0) dv = std::max(dv, glm::length(impulseForce) / p1.dynamics.mass);
         if (p2.dynamics.mass > 0) dv = std::max(dv, glm::length(impulseForce) / p2.dynamics.mass);
-        std::cout << "dv: " << dv << std::endl;
+        //std::cout << "dv: " << dv << std::endl;
         if (dv > 1.5f) {
             g_hitThisStep = true;
         }

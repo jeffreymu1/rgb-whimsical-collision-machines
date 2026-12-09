@@ -1,7 +1,7 @@
 {
   "name": "final_scene",
   "globalData": {
-    "ambientCoeff": 0.0,
+    "ambientCoeff": 1.0,
     "diffuseCoeff": 0.1,
     "specularCoeff": 0.3,
     "transparentCoeff": 0
@@ -50,6 +50,241 @@
     ]
   },
   "groups": [
+    {
+      "name": "Room",
+      "groups": [
+        {
+          "name": "Room floor",
+          "translate": [
+            21,
+            -47.645,
+            22.5
+          ],
+          "scale": [
+            102,
+            1,
+            75
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.5,
+                0.4,
+                0.3
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1,
+              "textureFile": "resources/textures/bamboo.jpg",
+              "textureU": 25,
+              "textureV": 18,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room ceiling",
+          "translate": [
+            21,
+            25.5,
+            22.5
+          ],
+          "scale": [
+            102,
+            1,
+            75
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.25,
+                0.25,
+                0.27
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "Room wall -x",
+          "translate": [
+            -30.5,
+            -11.0725,
+            22.5
+          ],
+          "scale": [
+            1,
+            72.145,
+            75
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 18,
+              "textureV": 18,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall +x",
+          "translate": [
+            72.5,
+            -11.0725,
+            22.5
+          ],
+          "scale": [
+            1,
+            72.145,
+            75
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 18,
+              "textureV": 18,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall -z",
+          "translate": [
+            21,
+            -11.0725,
+            -15.5
+          ],
+          "scale": [
+            102,
+            72.145,
+            1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 25,
+              "textureV": 18,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall +z",
+          "translate": [
+            21,
+            -11.0725,
+            60.5
+          ],
+          "scale": [
+            102,
+            72.145,
+            1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [
+                0.22,
+                0.21,
+                0.2
+              ],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 25,
+              "textureV": 18,
+              "blend": 1.0
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Rolling ball",
       "translate": [
@@ -386,30 +621,26 @@
       "name": "Lights",
       "lights": [
         {
-          "color": [
-            1,
-            1,
-            1
-          ],
           "type": "point",
-          "attenuationCoeff": [
-            0,
-            0,
-            0
-          ]
+          "color": [0.5, 0.45, 0.38],
+          "attenuationCoeff": [1, 0, 0.002]
         },
         {
           "type": "directional",
           "color": [
-            0.7,
-            0.65,
-            0.55
+            0.6,
+            0.55,
+            0.48
           ],
           "direction": [
             -0.3,
             -1,
             -0.4
           ]
+        },
+        { "type": "directional",
+          "color": [0.3, 0.29, 0.27],
+          "direction": [-0.6, -0.4, 0.6]
         }
       ],
       "translate": [
@@ -447,11 +678,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -548,11 +775,7 @@
                 0.5104,
                 0.1584
               ],
-              "ambient": [
-                0.1425,
-                0.087,
-                0.027
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -610,11 +833,7 @@
                 0.8008,
                 0.6072
               ],
-              "ambient": [
-                0.1485,
-                0.1365,
-                0.1035
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -672,11 +891,7 @@
                 0.5544,
                 0.5192
               ],
-              "ambient": [
-                0.0105,
-                0.0945,
-                0.0885
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -734,11 +949,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -796,11 +1007,7 @@
                 0.8008,
                 0.6072
               ],
-              "ambient": [
-                0.1485,
-                0.1365,
-                0.1035
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -858,11 +1065,7 @@
                 0.5104,
                 0.1584
               ],
-              "ambient": [
-                0.1425,
-                0.087,
-                0.027
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -920,11 +1123,7 @@
                 0.8008,
                 0.6072
               ],
-              "ambient": [
-                0.1485,
-                0.1365,
-                0.1035
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -982,11 +1181,7 @@
                 0.8008,
                 0.6072
               ],
-              "ambient": [
-                0.1485,
-                0.1365,
-                0.1035
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1044,11 +1239,7 @@
                 0.5544,
                 0.5192
               ],
-              "ambient": [
-                0.0105,
-                0.0945,
-                0.0885
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1106,11 +1297,7 @@
                 0.5544,
                 0.5192
               ],
-              "ambient": [
-                0.0105,
-                0.0945,
-                0.0885
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1168,11 +1355,7 @@
                 0.5544,
                 0.5192
               ],
-              "ambient": [
-                0.0105,
-                0.0945,
-                0.0885
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1230,11 +1413,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1292,11 +1471,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1354,11 +1529,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -1416,11 +1587,7 @@
                 0.1056,
                 0.0484
               ],
-              "ambient": [
-                0.1485,
-                0.018,
-                0.0083
-              ],
+              "ambient": [0, 0, 0],
               "specular": [
                 0.2544,
                 0.2496,
@@ -3418,8 +3585,8 @@
               "type": "point",
               "color": [
                 1,
-                0.53,
-                0.33
+                0.8,
+                0.6
               ],
               "attenuationCoeff": [
                 1,

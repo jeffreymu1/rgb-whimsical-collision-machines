@@ -443,6 +443,7 @@ void Realtime::fitShadowCamera() {
     glm::mat4 view = glm::lookAt(-dir, glm::vec3(0), up);
     glm::vec3 lo(std::numeric_limits<float>::max()), hi(-lo);
     for (const auto &shape : m_scene.shapes) {
+        if (shape.primitive.mass == -2.f) continue;
         auto localToLight = view * shape.ctm;
         for (int x : {-1, 1}) for (int y : {-1, 1}) for (int z : {-1, 1}) {
             glm::vec3 p(localToLight * glm::vec4(x*.5f, y*.5f, z*.5f, 1));
@@ -531,6 +532,7 @@ void Realtime::drawShapes(bool depthOnly) {
     const auto &global = m_scene.globalData;
     for (size_t j = 0; j < m_scene.shapes.size(); j++) {
         const auto &shape = m_scene.shapes[j];
+        if (depthOnly && shape.primitive.mass <= -2.f) continue;
         //skip
         if (shape.primitive.type == PrimitiveType::PRIMITIVE_MESH) continue;
         int i = int(shape.primitive.type);
@@ -603,7 +605,8 @@ SceneCameraData Realtime::currentCamera() const {
     } else if (m_path == CameraPath::Bezier) {
         const float t = float(std::min(seconds / camera.bezierT, 1.0));
         shot = {bezierPoint(camera.bezierPoints, t), subject};
-    } else {
+    }
+    else {
         shot = primitiveOrbit(camera.pos, target, seconds);
     }
     camera.pos = glm::vec4(shot.eye, 1);
@@ -797,4 +800,8 @@ void Realtime::stepSimulation() {
     if ((abs(int(simT) - simT) < 1.f/ float(stepsPerSecond)) && int(simT) % 5 == 0) {
         std::cout << simT << std::endl;
     }
+}
+
+bool Realtime::noShadow(const RenderShapeData &s) {
+    return s.primitive.mass == -2.f;
 }

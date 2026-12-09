@@ -3,7 +3,7 @@
 #include <glm/glm.hpp>
 #include <array>
 
-enum class CameraPath { Orbit, Fixed, FollowBall, Bezier };
+enum class CameraPath { Orbit, Fixed, FollowBall, Bezier};
 
 struct CameraShot {
     glm::vec3 eye;

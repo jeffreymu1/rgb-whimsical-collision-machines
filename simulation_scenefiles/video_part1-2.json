@@ -49,7 +49,218 @@
       -1
     ]
   },
-  "groups": [
+  "groups": [{
+      "name": "Room",
+      "scale": [45, 45, 45],
+      "groups": [
+        {
+          "name": "Room floor",
+          "translate": [
+            -115,
+            -33.5,
+            0
+          ],
+          "scale": [
+            270,
+            1,
+            30
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.5,
+                0.4,
+                0.3
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1,
+              "textureFile": "resources/textures/bamboo.jpg",
+              "textureU": 60,
+              "textureV": 7,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room ceiling",
+          "translate": [
+            -115,
+            45.5,
+            0
+          ],
+          "scale": [
+            270,
+            1,
+            30
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.25,
+                0.25,
+                0.27
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "Room wall -x",
+          "translate": [
+            -250.5,
+            6.0,
+            0
+          ],
+          "scale": [
+            1,
+            78,
+            30
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 7,
+              "textureV": 17,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall +x",
+          "translate": [
+            20.5,
+            6.0,
+            0
+          ],
+          "scale": [
+            1,
+            78,
+            30
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 7,
+              "textureV": 17,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall -z",
+          "translate": [
+            -115,
+            6.0,
+            -15.5
+          ],
+          "scale": [
+            270,
+            78,
+            1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 60,
+              "textureV": 17,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Room wall +z",
+          "translate": [
+            -115,
+            6.0,
+            15.5
+          ],
+          "scale": [
+            270,
+            78,
+            1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -2,
+              "diffuse": [
+                0.35,
+                0.36,
+                0.4
+              ],
+              "specular": [
+                0,
+                0,
+                0
+              ],
+              "ambient": [0.22, 0.21, 0.2],
+              "shininess": 1,
+              "textureFile": "resources/textures/white_tile.jpg",
+              "textureU": 60,
+              "textureV": 17,
+              "blend": 1.0
+            }
+          ]
+        }
+      ]
+    },
     {
       "name": "Scene root",
       "scale": [
@@ -151,13 +362,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 153.0,
               "textureV": 1.0,
@@ -196,13 +403,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 3.34,
               "textureV": 1.0,
@@ -241,13 +444,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 2.67,
               "textureV": 1.0,
@@ -286,13 +485,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 235.82,
               "textureV": 1.0,
@@ -331,13 +526,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 86.156,
               "textureV": 1.0,
@@ -376,13 +567,9 @@
                 0.2,
                 0.2
               ],
-              "ambient": [
-                0,
-                0,
-                0
-              ],
+              "ambient": [0.08, 0.08, 0.08],
               "shininess": 1,
-              "mass": -1.0,
+              "mass": -3.0,
               "textureFile": "resources/textures/tile.png",
               "textureU": 3.34,
               "textureV": 1.0,
@@ -7767,11 +7954,7 @@
           "lights": [
             {
               "type": "directional",
-              "color": [
-                0.55,
-                0.5,
-                0.45
-              ],
+              "color": [0.55, 0.5, 0.45],
               "direction": [
                 0.4,
                 -1,
@@ -7780,11 +7963,7 @@
             },
             {
               "type": "directional",
-              "color": [
-                0.12,
-                0.15,
-                0.22
-              ],
+              "color": [0.3, 0.29, 0.27],
               "direction": [
                 -0.6,
                 -0.4,
