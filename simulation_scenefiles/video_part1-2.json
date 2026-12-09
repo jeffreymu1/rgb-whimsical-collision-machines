@@ -1,9 +1,9 @@
 {
   "name": "default",
   "globalData": {
-    "ambientCoeff": 1,
-    "diffuseCoeff": 1,
-    "specularCoeff": 1,
+    "ambientCoeff": 1.0,
+    "diffuseCoeff": 1.0,
+    "specularCoeff": 1.0,
     "transparentCoeff": 0
   },
   "cameraData": {
@@ -5485,37 +5485,47 @@
         {
           "name": "Lights",
           "lights": [
-            {
-              "color": [
-                1,
-                1,
-                1
-              ],
-              "type": "point",
-              "attenuationCoeff": [
-                0,
-                0,
-                0
-              ]
-            },
-            {
-              "type": "directional",
-              "color": [
-                1,
-                1,
-                1
-              ],
-              "direction": [
-                -0.3,
-                -1,
-                -0.4
-              ]
-            }
+            { "type": "directional", "color": [0.55, 0.5, 0.45], "direction": [0.4, -1, -0.5] },
+            { "type": "directional", "color": [0.12, 0.15, 0.22], "direction": [-0.6, -0.4, 0.6] }
           ],
-          "translate": [
-            1,
-            1,
-            2
+          "groups": [
+            { "name": "R1 lamp a", "translate": [-200, 35, 2], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R1 lamp b", "translate": [-130, 24, -2], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R1 lamp c", "translate": [-50, 11.3, 2], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R1 fill 1", "translate": [-46.73, 10.79, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 2", "translate": [-43.47, 10.27, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 3", "translate": [-40.20, 9.75, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 4", "translate": [-36.93, 9.24, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 5", "translate": [-33.67, 8.72, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 6", "translate": [-30.40, 8.20, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 7", "translate": [-27.13, 7.68, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 8", "translate": [-23.87, 7.17, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 9", "translate": [-20.60, 6.65, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 10", "translate": [-17.33, 6.13, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 11", "translate": [-14.07, 5.61, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 12", "translate": [-10.80, 5.10, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 13", "translate": [-7.53, 4.58, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 14", "translate": [-4.27, 4.06, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R1 fill 15", "translate": [-1.00, 3.54, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.0005] }] },
+            { "name": "R2 lamp a", "translate": [-120, -12, -2], "lights": [{ "type": "point", "color": [0.45, 0.42, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 lamp b", "translate": [-30, -2.7, 2], "lights": [{ "type": "point", "color": [0.45, 0.42, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 1", "translate": [-145.00, -14.78, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 2", "translate": [-105.00, -10.58, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 3", "translate": [-90.00, -9.00, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 4", "translate": [-75.00, -7.42, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 5", "translate": [-60.00, -5.85, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 6", "translate": [-45.00, -4.27, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 7", "translate": [-15.00, -1.12, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R2 fill 8", "translate": [0.00, 0.46, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "HitRamp3 accent", "translate": [-150, -17, 2], "lights": [{ "type": "point", "color": [0.6, 0.2, 0.45], "attenuationCoeff": [1, 0, 0.00008] }] },
+            { "name": "R3 lamp a", "translate": [-125, -20.5, 0], "lights": [{ "type": "point", "color": [0.45, 0.4, 0.3], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 spinner accent", "translate": [-85, -25, 0], "lights": [{ "type": "point", "color": [0.2, 0.4, 0.6], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 1", "translate": [-145.00, -18.73, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 2", "translate": [-135.00, -19.78, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 3", "translate": [-115.00, -21.88, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 4", "translate": [-105.00, -22.93, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 5", "translate": [-95.00, -23.98, -1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] },
+            { "name": "R3 fill 6", "translate": [-70.00, -26.61, 1.5], "lights": [{ "type": "point", "color": [0.5, 0.45, 0.38], "attenuationCoeff": [1, 0, 0.00004] }] }
           ]
         }
       ]
