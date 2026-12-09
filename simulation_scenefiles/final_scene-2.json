@@ -1,9 +1,9 @@
 {
   "name": "final_scene",
   "globalData": {
-    "ambientCoeff": 1,
-    "diffuseCoeff": 1,
-    "specularCoeff": 1,
+    "ambientCoeff": 0.0,
+    "diffuseCoeff": 0.1,
+    "specularCoeff": 0.3,
     "transparentCoeff": 0
   },
   "cameraData": {
@@ -139,9 +139,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -184,9 +184,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -229,9 +229,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -274,9 +274,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -319,9 +319,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -364,9 +364,9 @@
             0.18
           ],
           "specular": [
-            0.25,
-            0.27,
-            0.27
+            0,
+            0,
+            0
           ],
           "ambient": [
             0.078,
@@ -400,11 +400,7 @@
         },
         {
           "type": "directional",
-          "color": [
-            1,
-            1,
-            1
-          ],
+          "color": [0.7, 0.65, 0.55],
           "direction": [
             -0.3,
             -1,
@@ -515,9 +511,9 @@
                 0.024
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1484,9 +1480,9 @@
                 0.024
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1529,9 +1525,9 @@
                 0.1035
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1568,9 +1564,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -1609,9 +1605,9 @@
                 0.0885
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1654,9 +1650,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -1695,9 +1691,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -1736,9 +1732,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1775,9 +1771,9 @@
                 0.024
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1820,9 +1816,9 @@
                 0.1035
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1859,9 +1855,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -1900,9 +1896,9 @@
                 0.0885
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -1939,9 +1935,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -1974,9 +1970,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2015,9 +2011,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2056,9 +2052,9 @@
                 0.0885
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2095,9 +2091,9 @@
                 0.0885
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "forces": [
@@ -2172,9 +2168,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2207,9 +2203,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2242,9 +2238,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2277,9 +2273,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2312,9 +2308,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55
             }
@@ -2347,9 +2343,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2386,9 +2382,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2425,9 +2421,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2464,9 +2460,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2503,9 +2499,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2542,9 +2538,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2581,9 +2577,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2620,9 +2616,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2659,9 +2655,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2698,9 +2694,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2737,9 +2733,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2776,9 +2772,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2815,9 +2811,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2854,9 +2850,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2893,9 +2889,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -2932,9 +2928,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -2971,9 +2967,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -3010,9 +3006,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3049,9 +3045,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3088,9 +3084,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -3127,9 +3123,9 @@
                 0.0585
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3166,9 +3162,9 @@
                 0.045
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -3205,9 +3201,9 @@
                 0.027
               ],
               "specular": [
-                0.2544,
-                0.2496,
-                0.2352
+                0,
+                0,
+                0
               ],
               "shininess": 55,
               "textureFile": "resources/textures/wood.jpg",
@@ -3244,9 +3240,9 @@
                 0.048
               ],
               "specular": [
-                0.192,
-                0.1968,
-                0.1728
+                0,
+                0,
+                0
               ],
               "shininess": 32,
               "textureFile": "resources/textures/wood.jpg",
@@ -3289,9 +3285,9 @@
                 0.048
               ],
               "specular": [
-                0.192,
-                0.1968,
-                0.1728
+                0,
+                0,
+                0
               ],
               "shininess": 32,
               "textureFile": "resources/textures/wood.jpg",
@@ -3334,9 +3330,9 @@
                 0.027
               ],
               "specular": [
-                0.192,
-                0.1968,
-                0.1728
+                0,
+                0,
+                0
               ],
               "shininess": 32,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3373,9 +3369,9 @@
                 0.048
               ],
               "specular": [
-                0.192,
-                0.1968,
-                0.1728
+                0,
+                0,
+                0
               ],
               "shininess": 32,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3412,9 +3408,9 @@
                 0.012
               ],
               "specular": [
-                0.3024,
-                0.2976,
-                0.2688
+                0,
+                0,
+                0
               ],
               "shininess": 58,
               "forces": [
@@ -3509,9 +3505,9 @@
                 0.048
               ],
               "specular": [
-                0.3024,
-                0.2976,
-                0.2688
+                0,
+                0,
+                0
               ],
               "shininess": 58,
               "textureFile": "resources/textures/gray_fabric.jpg",
@@ -3548,9 +3544,9 @@
                 0.048
               ],
               "specular": [
-                0.3024,
-                0.2976,
-                0.2688
+                0,
+                0,
+                0
               ],
               "shininess": 58
             }
