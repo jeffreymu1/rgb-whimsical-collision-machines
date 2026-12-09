@@ -152,7 +152,7 @@ void MainWindow::initialize() {
     ec1->setChecked(false);
 
     ec2 = new QCheckBox();
-    ec2->setText(QStringLiteral("Shakes"));
+    ec2->setText(QStringLiteral("Texture"));
     ec2->setChecked(false);
 
     ec3 = new QCheckBox();

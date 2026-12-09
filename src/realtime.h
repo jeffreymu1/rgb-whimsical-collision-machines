@@ -109,6 +109,7 @@ private:
     float m_shakeTime = 0.f;
     int m_beat = 0;
     bool noShadow(const RenderShapeData &s);
+    bool m_toggleShake = false;
 
 
 
