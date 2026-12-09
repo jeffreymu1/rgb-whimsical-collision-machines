@@ -1,0 +1,3606 @@
+{
+  "name": "final_scene",
+  "globalData": {
+    "ambientCoeff": 1,
+    "diffuseCoeff": 1,
+    "specularCoeff": 1,
+    "transparentCoeff": 0
+  },
+  "cameraData": {
+    "position": [
+      0,
+      0,
+      5
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "heightAngle": 45,
+    "followTarget": "Rolling ball",
+    "followBehind": 12,
+    "followAbove": 7,
+    "bezierPoints": [
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        0,
+        5
+      ]
+    ],
+    "look": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "groups": [
+    {
+      "name": "Rolling ball",
+      "translate": [
+        -0.82,
+        11.576,
+        0
+      ],
+      "rotate": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "primitives": [
+        {
+          "type": "sphere",
+          "diffuse": [
+            0.9,
+            0.15,
+            0.15
+          ],
+          "specular": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "ambient": [
+            0.045,
+            0.045,
+            0.045
+          ],
+          "shininess": 25,
+          "mass": 0.5,
+          "textureFile": "resources/textures/marble.jpg",
+          "textureU": 1.0,
+          "textureV": 1.0,
+          "blend": 1.0,
+          "forces": [
+            {
+              "type": "constant",
+              "f(t)": [
+                0.0,
+                -9.8,
+                0.0
+              ],
+              "pos(t)": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "t": 0.0,
+              "isField": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paddle1",
+      "translate": [
+        -1.1,
+        3.806,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -30
+      ],
+      "scale": [
+        2.5,
+        0.18,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 2.5,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Paddle2",
+      "translate": [
+        9.57,
+        0.766,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        29
+      ],
+      "scale": [
+        4.0,
+        0.18,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 2.5,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Paddle3",
+      "translate": [
+        -1.1,
+        -0.594,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -31
+      ],
+      "scale": [
+        2.5,
+        0.13,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 2.5,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Paddle4",
+      "translate": [
+        8,
+        -9,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        30
+      ],
+      "scale": [
+        2.5,
+        0.18,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 2.5,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Bumper1",
+      "translate": [
+        2.5,
+        -0.194,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        42
+      ],
+      "scale": [
+        1.0,
+        0.12,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 1.0,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Bumper2",
+      "translate": [
+        -16,
+        -20,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        1,
+        -42
+      ],
+      "scale": [
+        1.0,
+        0.12,
+        1
+      ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [
+            0.78,
+            0.48,
+            0.18
+          ],
+          "specular": [
+            0.25,
+            0.27,
+            0.27
+          ],
+          "ambient": [
+            0.078,
+            0.048,
+            0.018
+          ],
+          "shininess": 32,
+          "mass": -1.0,
+          "textureFile": "resources/textures/bark.png",
+          "textureU": 1.0,
+          "textureV": 1.0,
+          "blend": 0.32
+        }
+      ]
+    },
+    {
+      "name": "Lights",
+      "lights": [
+        {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "type": "point",
+          "attenuationCoeff": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "directional",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "direction": [
+            -0.3,
+            -1,
+            -0.4
+          ]
+        }
+      ],
+      "translate": [
+        0.9,
+        4.806,
+        2
+      ]
+    },
+    {
+      "name": "Jeffrey machine",
+      "translate": [
+        25,
+        -34.71667,
+        8
+      ],
+      "groups": [
+        {
+          "name": "Inlet marble",
+          "translate": [
+            -26,
+            11.71667,
+            -8
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 6,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -58.8,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_9.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.472,
+            -0.553,
+            0.6865,
+            115.6
+          ]
+        },
+        {
+          "name": "Inlet platform",
+          "translate": [
+            -26,
+            10.55667,
+            -8
+          ],
+          "scale": [
+            2.4,
+            0.32,
+            2.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.66,
+                0.3432,
+                0.1408
+              ],
+              "ambient": [
+                0.1125,
+                0.0585,
+                0.024
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Impact relay 1",
+          "translate": [
+            -0.9,
+            4.69767,
+            -8
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 6,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -58.8,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_1.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.1499,
+            0.3932,
+            0.9072,
+            292.9
+          ]
+        },
+        {
+          "name": "Impact relay 2",
+          "translate": [
+            2.35,
+            4.69767,
+            -8
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 6,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -58.8,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.5407,
+            0.8219,
+            -0.1794,
+            45.6
+          ]
+        },
+        {
+          "name": "Impact relay 3",
+          "translate": [
+            5.66,
+            4.69767,
+            -8
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 6,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -58.8,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_9.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.4413,
+            0.5629,
+            0.6988,
+            61.7
+          ]
+        },
+        {
+          "name": "Copper knocker",
+          "translate": [
+            9.2,
+            0.49667,
+            8
+          ],
+          "scale": [
+            1.56,
+            1.56,
+            1.56
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 4,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -39.2,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_3.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.075,
+            0.9707,
+            -0.2283,
+            160.4
+          ]
+        },
+        {
+          "name": "Porcelain drop weight",
+          "translate": [
+            9.2,
+            -0.05333,
+            10.85
+          ],
+          "scale": [
+            2,
+            2,
+            2
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 4,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -39.2,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.5745,
+            0.6983,
+            -0.4269,
+            114.8
+          ]
+        },
+        {
+          "name": "Break rack 1-1",
+          "translate": [
+            -9.8,
+            -4.32233,
+            12.8
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_1.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.4062,
+            0.7198,
+            -0.563,
+            115.5
+          ]
+        },
+        {
+          "name": "Break rack 2-1",
+          "translate": [
+            -10.67899,
+            -4.32233,
+            12.2925
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.7932,
+            -0.2136,
+            0.5703,
+            216.5
+          ]
+        },
+        {
+          "name": "Break rack 2-2",
+          "translate": [
+            -10.67899,
+            -4.32233,
+            13.3075
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_9.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.8747,
+            0.0833,
+            0.4775,
+            172.2
+          ]
+        },
+        {
+          "name": "Break rack 3-1",
+          "translate": [
+            -11.55798,
+            -4.32233,
+            11.785
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_9.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.7356,
+            0.3373,
+            0.5875,
+            327.9
+          ]
+        },
+        {
+          "name": "Break rack 3-2",
+          "translate": [
+            -11.55798,
+            -4.32233,
+            12.8
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_1.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.8759,
+            0.1075,
+            0.4704,
+            297.7
+          ]
+        },
+        {
+          "name": "Break rack 3-3",
+          "translate": [
+            -11.55798,
+            -4.32233,
+            13.815
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.6941,
+            -0.3629,
+            -0.6217,
+            82.4
+          ]
+        },
+        {
+          "name": "Break rack 4-1",
+          "translate": [
+            -12.43697,
+            -4.32233,
+            11.2775
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_3.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.1018,
+            0.6194,
+            -0.7785,
+            79.7
+          ]
+        },
+        {
+          "name": "Break rack 4-2",
+          "translate": [
+            -12.43697,
+            -4.32233,
+            12.2925
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_1.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.5428,
+            0.0097,
+            0.8398,
+            190.3
+          ]
+        },
+        {
+          "name": "Break rack 4-3",
+          "translate": [
+            -12.43697,
+            -4.32233,
+            13.3075
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0.8187,
+            0.4797,
+            0.3155,
+            36.5
+          ]
+        },
+        {
+          "name": "Break rack 4-4",
+          "translate": [
+            -12.43697,
+            -4.32233,
+            14.3225
+          ],
+          "scale": [
+            0.96,
+            0.96,
+            0.96
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": 1.65,
+              "diffuse": [
+                0.8712,
+                0.1056,
+                0.0484
+              ],
+              "ambient": [
+                0.1485,
+                0.018,
+                0.0083
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -16.17,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ],
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.984,
+            0.178,
+            0.0096,
+            199.8
+          ]
+        },
+        {
+          "name": "Long maple descent",
+          "translate": [
+            -14.3506,
+            7.04488,
+            -8
+          ],
+          "scale": [
+            22.13594,
+            0.32,
+            2.7
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.66,
+                0.3432,
+                0.1408
+              ],
+              "ambient": [
+                0.1125,
+                0.0585,
+                0.024
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 7.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            -18.43495
+          ]
+        },
+        {
+          "name": "Relay bridge",
+          "translate": [
+            3.0,
+            3.53667,
+            -8
+          ],
+          "scale": [
+            13.6,
+            0.32,
+            2.8
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 5.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Brass turning cushion",
+          "translate": [
+            10.2,
+            4.74667,
+            -8
+          ],
+          "scale": [
+            5.4,
+            2.1,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            0,
+            1,
+            0,
+            -45
+          ]
+        },
+        {
+          "name": "Cross-room spillway",
+          "translate": [
+            9.2,
+            1.14249,
+            -0.49277
+          ],
+          "scale": [
+            4.5,
+            0.32,
+            16.0854
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 5.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            1,
+            0,
+            0,
+            15.50504
+          ]
+        },
+        {
+          "name": "Spillway raised rim -1",
+          "translate": [
+            6.98,
+            1.35733,
+            0.60723
+          ],
+          "scale": [
+            0.2,
+            0.32,
+            13.80231
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            1,
+            0,
+            0,
+            15.50504
+          ]
+        },
+        {
+          "name": "Spillway raised rim 1",
+          "translate": [
+            11.42,
+            1.35733,
+            0.60723
+          ],
+          "scale": [
+            0.2,
+            0.32,
+            13.80231
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            1,
+            0,
+            0,
+            15.50504
+          ]
+        },
+        {
+          "name": "Knocker tongue",
+          "translate": [
+            9.2,
+            -0.40333,
+            8.2
+          ],
+          "scale": [
+            2.45,
+            0.24,
+            2.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Return chute",
+          "translate": [
+            2.23176,
+            -2.93515,
+            12.8
+          ],
+          "scale": [
+            20.40594,
+            0.32,
+            5.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.66,
+                0.3432,
+                0.1408
+              ],
+              "ambient": [
+                0.1125,
+                0.0585,
+                0.024
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 7.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            11.4476
+          ]
+        },
+        {
+          "name": "Drop weight shelf",
+          "translate": [
+            9.2,
+            -1.21533,
+            10.9
+          ],
+          "scale": [
+            3.7,
+            0.32,
+            2.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.8712,
+                0.8008,
+                0.6072
+              ],
+              "ambient": [
+                0.1485,
+                0.1365,
+                0.1035
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Exit cushion",
+          "translate": [
+            9.2,
+            0.04667,
+            14.55
+          ],
+          "scale": [
+            6,
+            2.4,
+            0.32
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            0,
+            1,
+            0,
+            42.5
+          ]
+        },
+        {
+          "name": "Exit shelf",
+          "translate": [
+            9.2,
+            -1.41333,
+            13.2
+          ],
+          "scale": [
+            4.1,
+            0.32,
+            3.5
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Outer guard",
+          "translate": [
+            12.32,
+            -1.55333,
+            12.5
+          ],
+          "scale": [
+            0.3,
+            3.5,
+            5.8
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Return brass lip -1",
+          "translate": [
+            2.23176,
+            -2.58515,
+            10.16
+          ],
+          "scale": [
+            20.40594,
+            0.32,
+            0.26
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            11.4476
+          ]
+        },
+        {
+          "name": "Return brass lip 1",
+          "translate": [
+            2.23176,
+            -2.58515,
+            15.44
+          ],
+          "scale": [
+            20.40594,
+            0.32,
+            0.26
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            11.4476
+          ]
+        },
+        {
+          "name": "Break table",
+          "translate": [
+            -10.35,
+            -4.96333,
+            12.8
+          ],
+          "scale": [
+            5.1,
+            0.32,
+            5.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Sorting rocker",
+          "translate": [
+            -13.8,
+            -8.20333,
+            12.8
+          ],
+          "scale": [
+            14,
+            0.32,
+            8
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": 100000000,
+              "diffuse": [
+                0.0616,
+                0.5544,
+                0.5192
+              ],
+              "ambient": [
+                0.0105,
+                0.0945,
+                0.0885
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    68056200.0,
+                    0,
+                    0
+                  ],
+                  "pos(t)": [
+                    0.4,
+                    0,
+                    0
+                  ],
+                  "t": 0,
+                  "isField": false
+                },
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    -68056200.0,
+                    0,
+                    0
+                  ],
+                  "pos(t)": [
+                    -0.4,
+                    0,
+                    0
+                  ],
+                  "t": 0,
+                  "isField": false
+                }
+              ],
+              "textureFile": "resources/textures/pool_felt.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            4.5
+          ]
+        },
+        {
+          "name": "Hopper end",
+          "translate": [
+            -20.8,
+            -7.85333,
+            12.8
+          ],
+          "scale": [
+            0.22,
+            3.5,
+            8.2
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Hopper rim",
+          "translate": [
+            -13.8,
+            -8.17333,
+            8.8
+          ],
+          "scale": [
+            14,
+            2.55,
+            0.22
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Hopper end",
+          "translate": [
+            -6.8,
+            -7.85333,
+            12.8
+          ],
+          "scale": [
+            0.22,
+            3.5,
+            8.2
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Hopper rim",
+          "translate": [
+            -13.8,
+            -8.17333,
+            16.8
+          ],
+          "scale": [
+            14,
+            2.55,
+            0.22
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Rocker fulcrum",
+          "translate": [
+            -13.8,
+            -10.25333,
+            12.8
+          ],
+          "scale": [
+            1.15,
+            3.95,
+            6.2
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 1 foot",
+          "translate": [
+            -22.8,
+            -12.26333,
+            -8
+          ],
+          "scale": [
+            1.65,
+            0.33,
+            3.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 1 standard -1",
+          "translate": [
+            -22.8,
+            -1.19666,
+            -9.15
+          ],
+          "scale": [
+            0.3,
+            21.81333,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 7.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 1 standard 1",
+          "translate": [
+            -22.8,
+            -1.19666,
+            -6.85
+          ],
+          "scale": [
+            0.3,
+            21.81333,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 7.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 1 saddle",
+          "translate": [
+            -22.8,
+            9.58,
+            -8
+          ],
+          "scale": [
+            0.48,
+            0.26,
+            2.6
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 2 foot",
+          "translate": [
+            -6.8,
+            -12.26333,
+            -8
+          ],
+          "scale": [
+            1.65,
+            0.33,
+            3.4
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 2 standard -1",
+          "translate": [
+            -6.8,
+            -3.86333,
+            -9.15
+          ],
+          "scale": [
+            0.3,
+            16.48,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 5.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 2 standard 1",
+          "translate": [
+            -6.8,
+            -3.86333,
+            -6.85
+          ],
+          "scale": [
+            0.3,
+            16.48,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 5.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Maple trestle 2 saddle",
+          "translate": [
+            -6.8,
+            4.24667,
+            -8
+          ],
+          "scale": [
+            0.48,
+            0.26,
+            2.6
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Relay trestle foot",
+          "translate": [
+            5.2,
+            -12.26333,
+            -8
+          ],
+          "scale": [
+            1.65,
+            0.33,
+            3.5
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Relay trestle standard -1",
+          "translate": [
+            5.2,
+            -4.36333,
+            -9.2
+          ],
+          "scale": [
+            0.3,
+            15.48,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 5.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Relay trestle standard 1",
+          "translate": [
+            5.2,
+            -4.36333,
+            -6.8
+          ],
+          "scale": [
+            0.3,
+            15.48,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 5.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Relay trestle saddle",
+          "translate": [
+            5.2,
+            3.24667,
+            -8
+          ],
+          "scale": [
+            0.48,
+            0.26,
+            2.7
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Near trestle foot",
+          "translate": [
+            -5.8,
+            -12.26333,
+            12.8
+          ],
+          "scale": [
+            1.65,
+            0.33,
+            6.1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Near trestle standard -1",
+          "translate": [
+            -5.8,
+            -8.41083,
+            10.3
+          ],
+          "scale": [
+            0.3,
+            7.385,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 2.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Near trestle standard 1",
+          "translate": [
+            -5.8,
+            -8.41083,
+            15.3
+          ],
+          "scale": [
+            0.3,
+            7.385,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 2.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Near trestle saddle",
+          "translate": [
+            -5.8,
+            -4.84833,
+            12.8
+          ],
+          "scale": [
+            0.48,
+            0.26,
+            5.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Far trestle foot",
+          "translate": [
+            10.2,
+            -12.26333,
+            12.8
+          ],
+          "scale": [
+            1.65,
+            0.33,
+            6.1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Far trestle standard -1",
+          "translate": [
+            10.2,
+            -6.78833,
+            10.3
+          ],
+          "scale": [
+            0.3,
+            10.63,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 4.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Far trestle standard 1",
+          "translate": [
+            10.2,
+            -6.78833,
+            15.3
+          ],
+          "scale": [
+            0.3,
+            10.63,
+            0.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 4.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Far trestle saddle",
+          "translate": [
+            10.2,
+            -1.60333,
+            12.8
+          ],
+          "scale": [
+            0.48,
+            0.26,
+            5.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Turn pier",
+          "translate": [
+            9.2,
+            -4.65333,
+            -6
+          ],
+          "scale": [
+            1.15,
+            14.55,
+            1.3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.0396,
+                0.2728,
+                0.3432
+              ],
+              "ambient": [
+                0.0067,
+                0.0465,
+                0.0585
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 5.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Turn pier shoe",
+          "translate": [
+            9.2,
+            -12.15333,
+            -6
+          ],
+          "scale": [
+            3,
+            0.35,
+            3
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1584,
+                0.2288,
+                0.264
+              ],
+              "ambient": [
+                0.027,
+                0.039,
+                0.045
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Bearing housing",
+          "translate": [
+            9.2,
+            -1.75333,
+            8
+          ],
+          "scale": [
+            2.2,
+            0.24,
+            1.9
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.836,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.1425,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.2544,
+                0.2496,
+                0.2352
+              ],
+              "shininess": 55,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "High trestle knee",
+          "translate": [
+            -19.8,
+            6.02167,
+            -9.16
+          ],
+          "scale": [
+            6.7307,
+            0.26,
+            0.35
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1408,
+                0.2464,
+                0.2816
+              ],
+              "ambient": [
+                0.024,
+                0.042,
+                0.048
+              ],
+              "specular": [
+                0.192,
+                0.1968,
+                0.1728
+              ],
+              "shininess": 32,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 2.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            26.9457
+          ]
+        },
+        {
+          "name": "Low trestle knee",
+          "translate": [
+            -5.05,
+            2.37167,
+            -9.16
+          ],
+          "scale": [
+            3.9589,
+            0.26,
+            0.35
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1408,
+                0.2464,
+                0.2816
+              ],
+              "ambient": [
+                0.024,
+                0.042,
+                0.048
+              ],
+              "specular": [
+                0.192,
+                0.1968,
+                0.1728
+              ],
+              "shininess": 32,
+              "textureFile": "resources/textures/wood.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            0,
+            0,
+            1,
+            27.8597
+          ]
+        },
+        {
+          "name": "Bank plate stand",
+          "translate": [
+            10.42,
+            3.74667,
+            -8.12
+          ],
+          "scale": [
+            0.5,
+            1.64,
+            0.5
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.66,
+                0.4136,
+                0.1584
+              ],
+              "ambient": [
+                0.1125,
+                0.0705,
+                0.027
+              ],
+              "specular": [
+                0.192,
+                0.1968,
+                0.1728
+              ],
+              "shininess": 32,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Knocker bracket",
+          "translate": [
+            9.2,
+            -1.30333,
+            8
+          ],
+          "scale": [
+            0.66,
+            1.38,
+            0.55
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1408,
+                0.2464,
+                0.2816
+              ],
+              "ambient": [
+                0.024,
+                0.042,
+                0.048
+              ],
+              "specular": [
+                0.192,
+                0.1968,
+                0.1728
+              ],
+              "shininess": 32,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Finish knockdown target",
+          "translate": [
+            -14.6,
+            -6.15333,
+            18.7
+          ],
+          "scale": [
+            1.55,
+            2.25,
+            0.23
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": 2.2,
+              "diffuse": [
+                0.836,
+                0.1496,
+                0.0704
+              ],
+              "ambient": [
+                0.1425,
+                0.0255,
+                0.012
+              ],
+              "specular": [
+                0.3024,
+                0.2976,
+                0.2688
+              ],
+              "shininess": 58,
+              "forces": [
+                {
+                  "type": "constant",
+                  "f(t)": [
+                    0,
+                    -21.56,
+                    0
+                  ],
+                  "pos(t)": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "isField": true,
+                  "t": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Finish target bearing",
+          "translate": [
+            -14.6,
+            -7.57893,
+            18.7
+          ],
+          "scale": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "primitives": [
+            {
+              "type": "sphere",
+              "mass": -1,
+              "diffuse": [
+                0.792,
+                0.5104,
+                0.1584
+              ],
+              "ambient": [
+                0.135,
+                0.087,
+                0.027
+              ],
+              "specular": [
+                0.3024,
+                0.2976,
+                0.2688
+              ],
+              "shininess": 58,
+              "textureFile": "resources/textures/pool_ball_8.png",
+              "textureU": 1.0,
+              "textureV": 1.0,
+              "blend": 1.0
+            }
+          ],
+          "rotate": [
+            -0.8102,
+            -0.5656,
+            0.1542,
+            294.0
+          ]
+        },
+        {
+          "name": "Finish target stand",
+          "translate": [
+            -14.6,
+            -9.95333,
+            18.7
+          ],
+          "scale": [
+            0.3,
+            4.64,
+            0.34
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1144,
+                0.2552,
+                0.2816
+              ],
+              "ambient": [
+                0.0195,
+                0.0435,
+                0.048
+              ],
+              "specular": [
+                0.3024,
+                0.2976,
+                0.2688
+              ],
+              "shininess": 58,
+              "textureFile": "resources/textures/gray_fabric.jpg",
+              "textureU": 1.0,
+              "textureV": 2.0,
+              "blend": 1.0
+            }
+          ]
+        },
+        {
+          "name": "Finish target foot",
+          "translate": [
+            -14.6,
+            -12.35333,
+            18.7
+          ],
+          "scale": [
+            1.55,
+            0.32,
+            1.15
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "mass": -1,
+              "diffuse": [
+                0.1144,
+                0.2552,
+                0.2816
+              ],
+              "ambient": [
+                0.0195,
+                0.0435,
+                0.048
+              ],
+              "specular": [
+                0.3024,
+                0.2976,
+                0.2688
+              ],
+              "shininess": 58
+            }
+          ]
+        },
+        {
+          "translate": [
+            -12.8,
+            8.69667,
+            9
+          ],
+          "lights": [
+            {
+              "type": "point",
+              "color": [
+                0.46,
+                0.75,
+                1
+              ],
+              "attenuationCoeff": [
+                1,
+                0.012,
+                0.0014
+              ]
+            }
+          ]
+        },
+        {
+          "translate": [
+            16.2,
+            3.69667,
+            6
+          ],
+          "lights": [
+            {
+              "type": "point",
+              "color": [
+                1,
+                0.53,
+                0.33
+              ],
+              "attenuationCoeff": [
+                1,
+                0.014,
+                0.002
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
