@@ -24,6 +24,7 @@
 #include <utility>
 
 constexpr int shadowSize = 8192; // change if needed
+constexpr float demoOS = 9;
 
 static std::unique_ptr<QOpenGLShaderProgram> loadProgram(const QString &name) {
     auto program = std::make_unique<QOpenGLShaderProgram>();
@@ -58,8 +59,9 @@ Realtime::Realtime(QWidget *parent) : QOpenGLWidget(parent) {
     simTimer->start(int(1000/stepsPerSecond));
 }
 
-void Realtime::setScene(RenderData scene) { // entry point for upload
+void Realtime::setScene(RenderData scene, bool useDH) { // entry point for upload
     m_scene = std::move(scene);
+    m_useDH = useDH;
     m_paused = false;
     m_sceneChanged = true;
     m_firstFrame = true;
@@ -325,6 +327,7 @@ void Realtime::updateYaw(glm::vec3 momentum) {
 }
 
 void Realtime::addRigidBodyDynamics() {
+    m_demoS = 0;
     m_followYaw = horizontalYaw(m_scene.cameraData.look, 0);
     for (auto &p : m_scene.shapes) {
 
@@ -566,7 +569,14 @@ SceneCameraData Realtime::currentCamera() const {
     const glm::vec3 target = camera.pos + camera.look;
     const glm::vec3 subject = ball ? glm::vec3(ball->ctm[3]) : target;
     CameraShot shot;
-    if (m_path == CameraPath::FollowBall) {
+    if (m_useDH && m_path == CameraPath::FollowBall && simT >= demoOS) {
+        const float orbitTime = simT - demoOS;
+        shot = primitiveOrbit({53, 0, -22}, {17, -32, 10}, -0.8 * orbitTime);
+        const auto direction = glm::normalize(shot.eye - shot.target);
+        const float distance = glm::mix(58.f, 26.f, glm::smoothstep(2.f, 15.f, orbitTime));
+        shot.target = glm::mix(shot.target, glm::vec3(11, -41, 21), glm::smoothstep(6.f, 12.f, orbitTime));
+        shot.eye = shot.target + distance * direction;
+    } else if (m_path == CameraPath::FollowBall) {
         const float diameter = glm::length(glm::vec3(ball->initial_ctm[0]));
         const glm::vec3 heading(std::sin(m_followYaw), 0, -std::cos(m_followYaw));
         const glm::vec3 offset = glm::vec3(0, camera.followAbove, 0) - camera.followBehind * heading;
@@ -595,11 +605,11 @@ void Realtime::paintGL() {
         m_shadowLight = -1;
         uploadMaterialTextures();
         uploadLights();
+        fitShadowCamera();
     }
     const bool meshesChanged = m_rows != settings.shapeParameter1 || m_wedges != settings.shapeParameter2;
     if (meshesChanged) uploadMeshes();
     if (settings.extraCredit1 && m_shadowLight >= 0) {
-        fitShadowCamera();
         renderShadowMap();
     }
 
@@ -758,6 +768,11 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 
 void Realtime::stepSimulation() {
     if (m_paused || m_sceneChanged) return;
+    if (m_useDH) {
+        m_demoS += 9;
+        if (m_demoS < 20) return;
+        m_demoS -= 20;
+    }
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
     if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
     if (m_path != CameraPath::Fixed) ++m_pathSteps;

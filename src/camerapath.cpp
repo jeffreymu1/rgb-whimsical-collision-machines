@@ -12,8 +12,9 @@ CameraShot primitiveOrbit(glm::vec3 eye, glm::vec3 target, double seconds) {
     const glm::vec3 d = eye - target;
     const std::array<glm::vec3, 4> offsets{{d, {d.z, d.y, -d.x}, {-d.x, d.y, -d.z}, {-d.z, d.y, d.x}}};
     const double quarter = std::fmod(seconds, 24.0) / 6.0;
-    const int i = static_cast<int>(quarter);
-    const glm::vec3 offset = spline(offsets[(i+3)%4], offsets[i], offsets[(i+1)%4], offsets[(i+2)%4], float(quarter-i));
+    const int segment = static_cast<int>(std::floor(quarter));
+    const int i = (segment + 4) % 4;
+    const glm::vec3 offset = spline(offsets[(i+3)%4], offsets[i], offsets[(i+1)%4], offsets[(i+2)%4], float(quarter-segment));
 
     return {target + offset, target};
 }

@@ -17,7 +17,7 @@ public:
     explicit Realtime(QWidget *parent = nullptr);
     ~Realtime() override;
     void finish();
-    void setScene(RenderData scene);
+    void setScene(RenderData scene, bool useDH = false);
     void settingsChanged() { update(); }
     bool hasFollowBall() const { return m_scene.followBallIndex.has_value(); }
     void setCameraPath(CameraPath path);
@@ -55,6 +55,8 @@ private:
     bool m_sceneChanged = true;
     CameraPath m_path = CameraPath::Fixed;
     double m_followYaw = 0;
+    bool m_useDH = false;
+    unsigned m_demoS = 0;
     QSet<int> m_keys;
     QPointF m_mousePosition;
     QElapsedTimer m_movementClock;
