@@ -19,7 +19,6 @@ public:
     void finish();
     void setScene(RenderData scene, bool useDH = false);
     void settingsChanged() { update(); }
-    bool hasFollowBall() const { return m_scene.followBallIndex.has_value(); }
     void setCameraPath(CameraPath path);
     void setPaused(bool paused) { m_paused = paused; }
     void resetAnimation();
@@ -56,7 +55,6 @@ private:
     CameraPath m_path = CameraPath::Fixed;
     double m_followYaw = 0;
     bool m_useDH = false;
-    unsigned m_demoS = 0;
     QSet<int> m_keys;
     QPointF m_mousePosition;
     QElapsedTimer m_movementClock;

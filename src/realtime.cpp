@@ -327,7 +327,6 @@ void Realtime::updateYaw(glm::vec3 momentum) {
 }
 
 void Realtime::addRigidBodyDynamics() {
-    m_demoS = 0;
     m_followYaw = horizontalYaw(m_scene.cameraData.look, 0);
     for (auto &p : m_scene.shapes) {
 
@@ -768,11 +767,6 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
 
 void Realtime::stepSimulation() {
     if (m_paused || m_sceneChanged) return;
-    if (m_useDH) {
-        m_demoS += 9;
-        if (m_demoS < 20) return;
-        m_demoS -= 20;
-    }
     stepSolver(m_scene.shapes, simT, stepsPerSecond);
     if (const auto *ball = m_scene.followBall()) updateYaw(ball->dynamics.P);
     if (m_path != CameraPath::Fixed) ++m_pathSteps;

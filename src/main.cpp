@@ -7,7 +7,6 @@
 #include <QFileInfo>
 #include <QLabel>
 #include <QSurfaceFormat>
-#include <QStandardItemModel>
 #include <iostream>
 #include <utility>
 
@@ -61,9 +60,8 @@ void MainWindow::onUploadFile() {
     if (!(glm::dot(axis, axis) > 0.f && camera.heightAngle > 0.f && camera.heightAngle < glm::pi<float>())) return;
     
     realtime->setScene(std::move(scene), QFileInfo(file).fileName() == "final_scene-2.json");
-    auto *model = static_cast<QStandardItemModel *>(cameraPath->model());
-    model->item(cameraPath->findData(int(CameraPath::FollowBall)))->setEnabled(realtime->hasFollowBall());
-    cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::Fixed)));
+    cameraPath->setCurrentIndex(cameraPath->findData(int(CameraPath::FollowBall)));
+    realtime->setCameraPath(CameraPath::FollowBall);
     cameraPath->setEnabled(true);
     pauseAnimation->setChecked(false);
     pauseAnimation->setEnabled(true);
