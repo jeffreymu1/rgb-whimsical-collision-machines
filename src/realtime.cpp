@@ -391,7 +391,7 @@ void Realtime::uploadMaterialTextures() {
 
 void Realtime::uploadLights() {
     m_phong->bind();
-    int count = std::min<int>(8, m_scene.lights.size());
+    int count = std::min<int>(32, m_scene.lights.size());
     m_phong->setUniformValue("lightCount", count);
     for (int i = 0; i < count; ++i) {
         const auto &light = m_scene.lights[i];
