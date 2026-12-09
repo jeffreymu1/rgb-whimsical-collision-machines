@@ -25,6 +25,15 @@
 | **besier** | The camera moves along a cubic Bezier curve while looking at the marble. |
 | **fixed camera** | use camera position and viewing direction defined in the scene file. |
 
+## Key controls
+
+| Key | What does it do? |
+| --- | --- |
+| **R** | Resets the simulation |
+| **W,A,S,D** | Translates camera position |
+
 ## Collaboration/References
 
-We used [Project 5 viewer](rendering/realtime/src/mainwindow.cpp) as the frontend, from the Brown CS1230 course. Used Codex to help assemble the original machine and additional demo scenes and paths from the existing primitives, as well as to organize documentation. Also checked out *Physically Based Rendering*, 4th ed., “Bounding Volume Hierarchies.”
+We used [Project 5 viewer](rendering/realtime/src/mainwindow.cpp) as the frontend, from the Brown CS1230 course. Used Codex to help assemble the original machine and additional demo scenes and paths from the existing primitives, as well as to organize documentation. Claude was also used to efficiently edit applied forces and locations of primitives in large scenefiles. Also checked out *Physically Based Rendering*, 4th ed., “Bounding Volume Hierarchies.”
+
+Rigid body physics simulation primarily references the [Baraff SIGGRAPH course notes](https://www.cs.cmu.edu/~baraff/sigcourse/notesd1.pdf), and a simplified version of the [impulse based collision handling](https://www.cs.cmu.edu/~baraff/sigcourse/notesd2.pdf) was implemented using analytical checks between sphere-sphere and sphere-box primitive pairs for collision detection. Collision handling is not currently implemented between other pairs of primitive types.
