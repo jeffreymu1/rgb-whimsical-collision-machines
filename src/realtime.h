@@ -105,6 +105,9 @@ private:
     // fxaa
     //std::unique_ptr<QOpenGLShaderProgram> m_fxaa; //uses defaultFramebufferObject()
 
+    //collission shake
+    float m_shakeTime = 0.f;
+    int m_beat = 0;
 
 
 

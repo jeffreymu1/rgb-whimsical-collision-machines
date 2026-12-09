@@ -44,10 +44,15 @@ Realtime::Realtime(QWidget *parent) : QOpenGLWidget(parent) {
     m_movementClock.start();
     connect(frameTimer, &QTimer::timeout, this, [this] {
         const float seconds = m_movementClock.restart() / 1000.f;
-        if (!m_scene.shapes.empty() && !m_keys.isEmpty()) moveCamera(seconds);
         // update path playback repaint wo keyboard input, this needs to happen
         // if (m_path != CameraPath::Fixed) update();
+        if (g_hitThisStep) {
+            m_shakeTime = 0.05f;
+            g_hitThisStep = false;
+        }
+        m_shakeTime = std::max(0.f, m_shakeTime - seconds);
 
+        if (!m_scene.shapes.empty() && !m_keys.isEmpty()) moveCamera(seconds);
         // always update, for simulation
         update();
     });
@@ -84,6 +89,10 @@ void Realtime::resetAnimation() {
     addRigidBodyDynamics();
     simT = 0.f;
     m_pathSteps = 0;
+    //reset collision beats
+    m_shakeTime = 0.f;
+    g_hitThisStep = false;
+
     update();
 }
 
@@ -126,6 +135,16 @@ void Realtime::keyPressEvent(QKeyEvent *event) {
         m_gbuffView = (m_gbuffView + 1) % 6;
         update();
         return;
+
+    //custom brainrot section
+    case Qt::Key_B: {
+        int cycle[] = {0, 2, 3, 4}; // lit, position, normal, albedo
+        m_beat = (m_beat + 1) % 4;
+        m_gbuffView = cycle[m_beat];
+        m_shakeTime = 0.05f;
+        update();
+        return;
+    }
 
     default:
         QOpenGLWidget::keyPressEvent(event);
@@ -528,7 +547,8 @@ void Realtime::drawShapes(bool depthOnly) {
             glUniform3fv(m_specular, 1, glm::value_ptr(global.ks * mat.cSpecular));
             glUniform1f(m_shininess, mat.shininess);
             auto texture = m_textures.find(mat.textureMap.filename);
-            bool textured = settings.extraCredit2 && mat.textureMap.isUsed && texture != m_textures.end();
+            //bool textured = settings.extraCredit2 && mat.textureMap.isUsed && texture != m_textures.end();
+            bool textured = mat.textureMap.isUsed && texture != m_textures.end();
             glUniform1f(m_blend, textured ? std::clamp(mat.blend, 0.f, 1.f) : 0.f);
             if (textured) {
                 glBindTexture(GL_TEXTURE_2D, texture->second);
@@ -738,6 +758,8 @@ void Realtime::renderFrame(const SceneCameraData &camera, float focusDistance, f
     m_blur->setUniformValue("toggleAlbedo", m_gbuffView == 4);
     m_blur->setUniformValue("toggleSpec",   m_gbuffView == 5);
     m_blur->setUniformValue("toggleBlur",   settings.extraCredit4);
+    m_blur->setUniformValue("shake", (settings.extraCredit2 && m_shakeTime > 0.f) ? 1.f : 0.f);
+    m_blur->setUniformValue("time", simT);
     GLuint textures[6] = {m_focusColor, m_depth, m_gPosition, m_gNormal, m_gAlbedo, m_gVelocity};
 
     for (int i = 0; i < std::size(textures); i++) {

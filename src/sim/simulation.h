@@ -14,4 +14,6 @@ std::vector<Contact> checkForCollisions(std::vector<RenderShapeData> &primitives
 void updateFromODE(RenderShapeData& p);
 void stepSolver(std::vector<RenderShapeData>& primitives, float simT, int stepsPerSecond);
 
+inline bool g_hitThisStep = false;
+
 #endif // SIMULATION_H

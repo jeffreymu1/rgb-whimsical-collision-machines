@@ -155,6 +155,15 @@ void stepSolver(std::vector<RenderShapeData>& primitives, float simT, int stepsP
             n = getContactNormalSphere(p2, cp2);
             impulseForce = getJ(p1, p2, cp1, cp2, n);
         }
+        // collision boolean
+        float dv = 0.0f;
+        if (p1.dynamics.mass > 0) dv = std::max(dv, glm::length(impulseForce) / p1.dynamics.mass);
+        if (p2.dynamics.mass > 0) dv = std::max(dv, glm::length(impulseForce) / p2.dynamics.mass);
+        std::cout << "dv: " << dv << std::endl;
+        if (dv > 1.5f) {
+            g_hitThisStep = true;
+        }
+
 
         // Add impulse to p1
         if (p1.dynamics.mass > 0) {
