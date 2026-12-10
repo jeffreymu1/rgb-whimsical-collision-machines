@@ -10,11 +10,21 @@
 
 ## Rendering controls
 
-| Sidebar | What is it? |
+| Checkbox | What is it? |
 | --- | --- |
-| **Extra Credit 1** | Toggle directional shadows |
-| **Extra Credit 2** | Toggle material textures |
-| **Extra Credit 3** | Toggle depth of field |
+| **Shadow** | Toggle directional shadows |
+| **Texture** | Toggle material textures |
+| **DOF** | Toggle depth of field |
+| **Blur** | Toggle motion blur |
+
+| Key | What is it? |
+| --- | --- |
+| **T=0** | Linear depth |
+| **T=1** | World position |
+| **T=2** | World normal |
+| **T=3** | Albedo |
+| **T=4** | Specular |
+| **V** | Screen shaking|
 
 ## Camera controls
 
@@ -25,7 +35,7 @@
 | **besier** | The camera moves along a cubic Bezier curve while looking at the marble. |
 | **fixed camera** | use camera position and viewing direction defined in the scene file. |
 
-## Key controls
+## Simulation controls
 
 | Key | What does it do? |
 | --- | --- |
